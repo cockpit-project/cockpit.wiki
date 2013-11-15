@@ -4,11 +4,7 @@
 
 ### Tentative Design
 
-https://github.com/cockpit-project/cockpit-design/blob/master/add-system/add-a-system-steps.png
-
-()
-
-![alt text](https://raw.github.com/cockpit-project/cockpit-design/master/add-system/add-a-system-steps.png "Logo Title Text 1")
+![alt text](https://raw.github.com/cockpit-project/cockpit-design/master/add-system/add-a-system-steps.png "Mockup")
 
 ### Relevant Art
 
