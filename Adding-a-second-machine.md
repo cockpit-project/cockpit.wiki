@@ -6,7 +6,7 @@
 
 https://github.com/cockpit-project/cockpit-design/blob/master/add-system/add-a-system-steps.png
 
-https://raw.github.com/cockpit-project/cockpit-design/master/add-system/add-a-system-steps.png
+(https://raw.github.com/cockpit-project/cockpit-design/master/add-system/add-a-system-steps.png)
 
 ### Relevant Art
 
