@@ -6,6 +6,8 @@
 
 https://github.com/cockpit-project/cockpit-design/blob/master/add-system/add-a-system-steps.png
 
+
+
 ### Relevant Art
 
 http://technet.microsoft.com/en-us/library/hh831453.aspx#BKMK_add
