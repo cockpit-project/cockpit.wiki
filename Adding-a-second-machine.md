@@ -4,10 +4,12 @@
 
 ### Tentative Design
 
+* First step would be using OpenSLP or similar to find systems on the network, but also allow for searching or input of ip-address or hostname.
+
 * The behavior differs if your current machine is part of a domain already or not.
   If you are part of a domain (see https://github.com/cockpit-project/cockpit/wiki/Initial-setup), we make the assumption that the machine you want to add is also part of a domain.
 
-* First step would be using OpenSLP or similar to find systems on the network, but also allow for searching or input of ip-address or hostname.
+
 
 ![alt text](https://raw.github.com/cockpit-project/cockpit-design/master/add-system/add-a-system-steps.png "Mockup")
 
