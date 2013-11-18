@@ -12,6 +12,7 @@
 
 ### See Also
 
+[GNOME Disks design page](https://live.gnome.org/Design/Apps/Disks)
 
 
 * [[GNOME Disks design page](https://live.gnome.org/Design/Apps/Disks) GNOME Disks design page] and [http://davidz25.blogspot.co.uk/2012/03/simpler-faster-better.html screenshots]
