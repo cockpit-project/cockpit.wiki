@@ -9,6 +9,13 @@
 * The behavior differs if your current machine is part of a domain already or not.
   If you are part of a domain (see https://github.com/cockpit-project/cockpit/wiki/Initial-setup), we make the assumption that the machine you want to add is also part of a domain.
 
+* In the Domain case:
+ * Allows to set hostname, but default to the existing
+ * Allows to select OA using autocomplete
+* In non-domain-case:
+ * Tries with local username+pass and uses that for credentials
+ * If that fails, pops up a login box and offers to sync user+pass
+ * If authentication can not be determined, show a warning.
 
 
 ![alt text](https://raw.github.com/cockpit-project/cockpit-design/master/add-system/add-a-system-steps.png "Mockup")
