@@ -12,7 +12,9 @@
 
 ### See Also
 
-* [https://live.gnome.org/Design/Apps/Disks GNOME Disks design page] and [http://davidz25.blogspot.co.uk/2012/03/simpler-faster-better.html screenshots]
+
+
+* [[GNOME Disks design page](https://live.gnome.org/Design/Apps/Disks) GNOME Disks design page] and [http://davidz25.blogspot.co.uk/2012/03/simpler-faster-better.html screenshots]
 * [http://post-office.corp.redhat.com/archives/scc-internal/2012-March/msg00040.html Storage in RHSC (part 1: goals, roadmap)]
 * [http://post-office.corp.redhat.com/archives/scc-internal/2012-March/msg00041.html Storage in RHSC (part 2: high-level design)]
 * [http://www.youtube.com/watch?v=G3lMVOEOhxc  Add NFS Datastore for VMware vSphere]
