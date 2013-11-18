@@ -5,7 +5,7 @@
 ### Tentative Design
 
 * The behavior differs if your current machine is part of a domain already or not.
-  If you are part of a domain, we make the assumption that the machine you want to add is also part of a domain.
+  If you are part of a domain (see https://github.com/cockpit-project/cockpit/wiki/Initial-setup), we make the assumption that the machine you want to add is also part of a domain.
 
 * First step would be using OpenSLP or similar to find systems on the network, but also allow for searching or input of ip-address or hostname.
 
@@ -18,3 +18,5 @@ http://technet.microsoft.com/en-us/library/hh831453.aspx#BKMK_add
 ### Comments
 
 ### See Also
+
+https://github.com/cockpit-project/cockpit/wiki/Initial-setup
