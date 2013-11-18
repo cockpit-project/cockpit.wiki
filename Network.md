@@ -16,6 +16,7 @@
 ### Relevant Art
 
 * [OpenMediaVault - Network interface bonding ](http://www.youtube.com/watch?v=28ODeVFSiSo)
+* [VSphere NIC teaming](http://youtu.be/Hx9FAo7_H2k)
 
 ### Comments
 
