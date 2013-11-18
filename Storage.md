@@ -9,6 +9,7 @@
 ### Relevant Art
 
 ### Comments
+* Currently missing a good way to show load perfomance on a individual disk.
 
 ### See Also
 
