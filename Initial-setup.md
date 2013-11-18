@@ -9,8 +9,11 @@ Initial provisioning of the machine before it's ready to join the other machines
 
 ### Relevant Art
 GNOME: https://wiki.gnome.org/GnomeOS/Design/Whiteboards/InitialSetup
+
 Windows 8: https://wiki.gnome.org/GnomeOS/Design/Whiteboards/InitialSetup/Windows8
+
 OSX: https://wiki.gnome.org/GnomeOS/Design/Whiteboards/InitialSetup/OS-X-Lion
+
 iOS: https://wiki.gnome.org/GnomeOS/Design/Whiteboards/InitialSetup/iOS5
 
 ### Comments
