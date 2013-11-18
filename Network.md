@@ -1,7 +1,7 @@
 ### Objectives
 
-* change bonding
-* change ip-address
+* Bonding
+* Change ip-address
 * VPN
 * vlans
 
@@ -15,6 +15,10 @@
 
 ### Relevant Art
 
+* [OpenMediaVault - Network interface bonding ](http://www.youtube.com/watch?v=28ODeVFSiSo)
+
 ### Comments
 
 ### See Also
+
+http://en.wikipedia.org/wiki/Virtual_LAN
