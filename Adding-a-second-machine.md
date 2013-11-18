@@ -13,7 +13,7 @@
  * Allows to set hostname, but default to the existing
  * Allows to select OA using autocomplete
 
-**In non-domain-case:**
+* **In non-domain-case:**
  * Tries with local username+pass and uses that for credentials
  * If that fails, pops up a login box and offers to sync user+pass
  * If authentication can not be determined, show a warning.
