@@ -7,7 +7,7 @@ Initial provisioning of the machine before it's ready to join the other machines
 
 ### Tentative Design
 
-![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/initial-setup/initial-setup.png=
+![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/initial-setup/initial-setup.png "Mockup")
 
 ### Relevant Art
 GNOME: https://wiki.gnome.org/GnomeOS/Design/Whiteboards/InitialSetup
