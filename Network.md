@@ -17,7 +17,7 @@
 
 * [OpenMediaVault - Network interface bonding ](http://www.youtube.com/watch?v=28ODeVFSiSo)
 * [VSphere NIC teaming](http://youtu.be/Hx9FAo7_H2k) and [screenshot](https://communities.vmware.com/servlet/JiveServlet/showImage/2-2080020-21083/vSphere_ip_hash_config.JPG)
-* [Windows Server 2012 network teaming](http://youtu.be/e6ormnQ6PWA) and [this](http://youtu.be/DgoJv4dMJL8)
+* [Windows Server 2012 network teaming](http://youtu.be/DgoJv4dMJL8)
 
 ### Comments
 
