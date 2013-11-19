@@ -25,3 +25,4 @@
 
 * http://en.wikipedia.org/wiki/Virtual_LAN
 * [Open filer GUI Interface & Bonded Network Interfaces](http://youtu.be/2x5ji-wAqys?t=4m18s)
+* http://wiki.openwrt.org/doc/networking/network.interfaces
