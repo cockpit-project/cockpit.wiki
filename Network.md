@@ -26,6 +26,6 @@
 * http://en.wikipedia.org/wiki/Virtual_LAN
 * [Open filer GUI Interface & Bonded Network Interfaces](http://youtu.be/2x5ji-wAqys?t=4m18s)
 * http://www.cisco.com/en/US/docs/ios/12_2/switch/configuration/guide/xcfvl.html
-* http://www.youtube.com/watch?v=2hUUaG4o3DA
+* [VLAN Concepts](http://www.youtube.com/watch?v=2hUUaG4o3DA)
 * [VPN from Eli](http://www.youtube.com/watch?v=q4P4BjjXghQ)
 * [How to set up a VPN Server on Windows Server 2012 ](http://www.youtube.com/watch?v=9qbpxKRb-94)
