@@ -18,6 +18,7 @@
  * If that fails, pops up a login box and offers to sync user+pass
  * If authentication can not be determined, show a warning.
 
+![dashboard](https://raw.github.com/cockpit-project/cockpit-design/master/add-system/dashboard.png "Mockup")
 
 ![alt text](https://raw.github.com/cockpit-project/cockpit-design/master/add-system/add-a-system-steps.png "Mockup")
 
