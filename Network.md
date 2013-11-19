@@ -26,3 +26,4 @@
 * http://en.wikipedia.org/wiki/Virtual_LAN
 * [Open filer GUI Interface & Bonded Network Interfaces](http://youtu.be/2x5ji-wAqys?t=4m18s)
 * http://www.cisco.com/en/US/docs/ios/12_2/switch/configuration/guide/xcfvl.html
+* http://www.youtube.com/watch?v=2hUUaG4o3DA
