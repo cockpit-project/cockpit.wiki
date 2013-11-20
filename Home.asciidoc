@@ -3,3 +3,5 @@ Welcome to the cockpit wiki!
 ## Design
 
 * https://github.com/cockpit-project/cockpit/wiki/Adding-a-second-machine
+
+https://github.com/cockpit-project/cockpit/wiki/Initial-setup[Initial setup]
