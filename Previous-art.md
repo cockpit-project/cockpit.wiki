@@ -14,6 +14,8 @@ Monitoring:
 [JBOSS](https://docs.jboss.org/author/display/RHQ/d3+Charts)
 [OP5](http://www.op5.com/)
 
+## Screenshots
+https://github.com/cockpit-project/cockpit-design/tree/master/relevant-art
 
 ## Less relevant but still useful
 * A collection of system settings/control center UIs - https://live.gnome.org/Design/Apps/Settings
