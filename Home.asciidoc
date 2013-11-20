@@ -1,6 +1,7 @@
 Welcome to the cockpit wiki!
 
 ## Design
+
 * [Add second system](https://github.com/cockpit-project/cockpit/wiki/Adding-a-second-machine)
 * [Initial setup](https://github.com/cockpit-project/cockpit/wiki/Initial-setup)
 * [Storage](https://github.com/cockpit-project/cockpit/wiki/Storage)
@@ -9,13 +10,3 @@ Welcome to the cockpit wiki!
 * [Search](https://github.com/cockpit-project/cockpit-design/tree/master/search)
 * [Shutdown/reboot](https://github.com/cockpit-project/cockpit-design/tree/master/shutdown-reboot)
 * [Users](https://github.com/cockpit-project/cockpit-design/tree/master/users)
-
-* [Storage Management with an LVM GUI](http://www.linux-mag.com/id/7796/)
-* [Storage Pools and Snapshots with Logical Volume Management](http://www.linux-mag.com/id/7454/)
-* [Enterprise Volume Management System](http://evms.sourceforge.net/gui_screen/)
-* [KDE Volume and Partition Manager](http://sourceforge.net/projects/kvpm/)
-* [Manage Storage Spaces and Storage Pools in Windows Server 2012](http://www.youtube.com/watch?v=oF1VoIftDMs)
-* [A Beginner's Guide To LVM](http://www.howtoforge.com/linux_lvm)
-* [I Can't Believe This is Butter! A tour of btrfs. - Avi Miller](http://www.youtube.com/watch?v=hxWuaozpe2I)
-* [Why You Need ZFS](http://www.youtube.com/watch?v=6F9bscdqRpo)
-* [Vcenter Storage](http://pubs.vmware.com/vsphere-51/index.jsp#com.vmware.vsphere.storage.doc/GUID-8AE88758-20C1-4873-99C7-181EF9ACFA70.html)
