@@ -2,7 +2,7 @@ Welcome to the cockpit wiki!
 
 ## Design
 
-# Specific areas
+### Specific areas
 * [Add a second machine](https://github.com/cockpit-project/cockpit/wiki/Adding-a-second-machine)
 * [Initial setup](https://github.com/cockpit-project/cockpit/wiki/Initial-setup)
 * [Shutdown/reboot](https://github.com/cockpit-project/cockpit-design/tree/master/shutdown-reboot)
@@ -11,7 +11,7 @@ Welcome to the cockpit wiki!
 * [Journal](https://github.com/cockpit-project/cockpit-design/tree/master/journal)
 * [Users](https://github.com/cockpit-project/cockpit-design/tree/master/users)
 
-# Navigation
+### Navigation
 * [Search](https://github.com/cockpit-project/cockpit-design/tree/master/search)
 
 
