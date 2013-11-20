@@ -2,4 +2,4 @@ Welcome to the cockpit wiki!
 
 ## Design
 
-* [Add second system]("https://github.com/cockpit-project/cockpit/wiki/Adding-a-second-machine")
+* https://github.com/cockpit-project/cockpit/wiki/Adding-a-second-machine
