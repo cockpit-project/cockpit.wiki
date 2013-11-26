@@ -24,6 +24,11 @@ A managed system must
  - have the SSH port open
  - allow login of certain users with the same credentials as the managing server.
 
+A managed system may benefit from
+ - being able to retrieve packages from RHN/RHUI/Satellite/yum repo
+ - being registered in a FreeIPA/RHIdM domain for SSH key management/server certificate dispatch
+ - being registered in a Red Hat Satellite to offer Cockpit from Satellite (wish list) 
+
 ### Approach
 
 We will have a utility to setup a managing server.  Setting up a
