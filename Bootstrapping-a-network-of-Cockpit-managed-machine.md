@@ -1,15 +1,17 @@
 ### Terms
 
-"Management server": Any machine running cockpit-ws and cockpit-agent.
-                     A management server manages itself and zero or
-                     more "managed systems".
+"Managing server": Any machine running cockpit-ws and cockpit-agent.
+                   A managing server manages itself and zero or
+                   more "managed systems".
 
 "Managed system": Any machine running cockpit-agent that is to be
-                  managed by one or more external management servers.
+                  managed by one or more external managing servers.
+
+Note: It may be that the managing and managed server are the same server. It is almost always the case that the managed server itself is able to be a managing server. ie: cockpit does not present a different experience between the two in it's default experience.
 
 ### Requirements
 
-A management server must
+A managing server must
 
  - have the "cockpit" package
  - have a valid certificate for HTTPS
@@ -20,18 +22,17 @@ A managed system must
 
  - have the "cockpit" package
  - have the SSH port open
- - allow login of certain users with the same credentials as the
-   management server.
+ - allow login of certain users with the same credentials as the managing server.
 
 ### Approach
 
-We will have a utility to setup a management server.  Setting up a
+We will have a utility to setup a managing server.  Setting up a
 managed system must work from within Cockpit with the default OS
 installation, which we might need to tweak.
 
 ### Implementation
 
-Setup of a management server:
+Setup of a managing server:
 
  - A certificate is acquired by either joining a domain, by letting
    people import it explicitly, or by generating a self-signed one.
@@ -55,7 +56,7 @@ Setup of a managed system from within Cockpit:
  - Cockpit offers to join the managed system to a domain.
 
  - Cockpit offers to create missing users on the managed system.  All
-   users on the management server that are part of one of the Cockpit
+   users on the managing server that are part of one of the Cockpit
    role groups are considered.
 
 If any of this fails, the machine is still added to the list managed
@@ -79,16 +80,16 @@ machine menu.
    us notification, access control, etc in the usual way.
 
    The groups are on the D-Bus connection corresponding to the
-   management server.  Thus, we will always have a connection to the
-   management server, even if that server is not itself currently
+   managing server.  Thus, we will always have a connection to the
+   managing server, even if that server is not itself currently
    being managed.
 
    The login dance is reverted to its old pattern: To login to
-   Cockpit, we try to open a websocket to the management server.  If
+   Cockpit, we try to open a websocket to the managing server.  If
    it succeeds, we get the configuration via D-Bus from that
    websocket.
 
-   If the management server happens to be in the current group of
+   If the managing server happens to be in the current group of
    managed systems, we just use the existing websocket.
 
  - SSH hostkeys
@@ -115,7 +116,7 @@ machine menu.
 
    We need to pull all this together in a single "Setup" operation.
 
- - Setup script for management servers.
+ - Setup script for managing servers.
 
  - OpenSLP discovery
 
