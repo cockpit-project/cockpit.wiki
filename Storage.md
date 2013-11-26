@@ -14,6 +14,8 @@ The dashboard focuses on storage in use (mounts), regardless of if this is local
 **Individual mount**
 ![mount mockup](https://raw.github.com/cockpit-project/cockpit-design/master/storage/storage-mount.png "mount mockup")
 
+**Individual disk**
+![disk mockup](https://raw.github.com/cockpit-project/cockpit-design/master/storage/storage-disk.png "disk mockup")
 
 ### Relevant Art
 
