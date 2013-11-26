@@ -25,29 +25,9 @@ A managed system must
 
 ### Approach
 
-The basic thing is to figure out is which requirements to take care of
-from within Cockpit, and which to address externally, "somehow".
-
-The basic guideline is that we do as much as possible from within
-Cockpit, and provide instructions for the rest.
-
-From within Cockpit:
-
- - know the SSH host keys of all its managed systems
- - have the "cockpit" package (managed system)
- - allow login of certain users with the same credentials as the
-   management server.
-
-Externally:
-
- - have the "cockpit" package[0] (management server)
- - have a valid certificate for HTTPS (management server)
- - have the Cockpit TCP port open (management server)
- - have the SSH port open (managed system)
-
 We will have a utility to setup a management server.  Setting up a
-managed system must work with the default OS installation, which we
-might need to tweak.
+managed system must work from within Cockpit with the default OS
+installation, which we might need to tweak.
 
 ### Implementation
 
@@ -84,6 +64,12 @@ machine menu.
 
 ### Work items
 
+ - D-Bus websocket with arbitrary credentials
+
+   We should be able to open multiple websockets with different
+   credentials.  Thus the credentials should somehow be included in
+   the weboscket connection request.
+
  - Managed system groups
 
    A authenticated user can manage a number of "managed system
@@ -104,12 +90,6 @@ machine menu.
 
    If the management server happens to be in the current group of
    managed systems, we just use the existing websocket.
-
- - D-Bus websocket with arbitrary credentials
-
-   We should be able to simultaneously open multiple websockets to a
-   given machine with different credentials.  Thus the credentials
-   should somehow be included in the weboscket connection request.
 
  - SSH hostkeys
 
