@@ -27,7 +27,9 @@ A managed system must
 A managed system may benefit from
  - being able to retrieve packages from RHN/RHUI/Satellite/yum repo
  - being registered in a FreeIPA/RHIdM domain for SSH key management/server certificate dispatch
- - being registered in a Red Hat Satellite to offer Cockpit from Satellite (wish list) 
+ - being registered in a Red Hat Satellite to offer Cockpit from Satellite (wish list)
+
+Q: what about other centralized authentication means?
 
 ### Approach
 
