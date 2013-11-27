@@ -92,7 +92,8 @@ Setup of a machine from within Cockpit:
    and asking for a dedicated user / password.
 
  - Cockpit logs in once with the setup credentials to run the install
-   and configure script.
+   and configure script, without joining the machine to a domain and
+   without setting it up as a interface server.
 
  - If successfull, the machine automatically appears on the dashboard
    and Cockpit tries to connect to the agent, using the setup
@@ -102,7 +103,18 @@ Setup of a machine from within Cockpit:
 
  - OpenSLP discovery
 
-   Find machines and their properties via OpenSLP.
+   Find machines and their properties via OpenSLP, exposing the result
+   on D-Bus.
+
+   We will always have a connection to the machine serving the
+   interface, even if it is not itself currently being managed.
+
+   The login dance is reverted to its old pattern: To login to
+   Cockpit, we try to open a websocket to "localhost".  If it
+   succeeds, we get the configuration via D-Bus from that websocket.
+
+   We store historical OpenSLP data (permanently on disk), so that we
+   are able to detect that a machine has disappeared.
 
  - D-Bus websocket with arbitrary credentials
 
@@ -124,4 +136,4 @@ Setup of a machine from within Cockpit:
    We might spice up the existing rescue terminal to stream the output
    of a command.
 
- - Script for installation of configuration of Cockpit.
+ - Script for installation and configuration of Cockpit.
