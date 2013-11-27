@@ -60,13 +60,15 @@ After installing and configuring Cockpit itself, the machines should
 go through an "Initial Setup" to improve the management experience.
 This isn't addressed here, however.
 
-Machines are discovered via OpenSLP.  Cockpit shows all discovered
-machines on the dashboard.  For now, we wont have groups and Cockpit
-just tries to connect to the agent on all listed machines.
+Machines are discovered via OpenSLP.  The dashboard is constructed
+from this discovered information.  For now, we only have a single
+"default" group and Cockpit just tries to connect to the agent on all
+listed machines.
 
-The user can explicitly add a machine to the list by giving its IP
-address or DNS name.  This will install and configure Cockpit on that
-machine over SSH.
+The user can explicitly add a machine to the default group by giving
+its IP address or DNS name or picking it from a list of discovered
+machines.  This will install and configure Cockpit on that machine
+over SSH.
 
 The user can specify the credentials to use for connecting to the
 agent.  We don't require synchronized users here, but we might do that
@@ -83,7 +85,7 @@ Installing and configuring Cockpit with the script:
 
  - The firewall is configured.
 
- - OpenSLP is configured.
+ - OpenSLP is configured to put the machine into the given groups.
 
 Setup of a machine from within Cockpit:
 
@@ -93,7 +95,8 @@ Setup of a machine from within Cockpit:
 
  - Cockpit logs in once with the setup credentials to run the install
    and configure script, without joining the machine to a domain and
-   without setting it up as a interface server.
+   without setting it up as a interface server.  (The Initial Setup
+   will turn it into a interface server, if desired.)
 
  - If successfull, the machine automatically appears on the dashboard
    and Cockpit tries to connect to the agent, using the setup
