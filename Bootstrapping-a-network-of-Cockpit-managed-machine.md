@@ -8,15 +8,14 @@ In a Cockpit managed network of machines, any machine can normally
 provide the interface and any machine can normally access the agent on
 any other machine.
 
-Access to the interface can be restricted by closing its TCP port or
-stopping the cockpit-ws service, but this has to be done explicitly.
-Access to the agent is managed via users and their permissions.
+[ OMITTED:
 
-A Cockpit network is heterogenous and ad-hoc, but things get easier
-the more homogenous it actually is.  For example, Cockpit doesn't
-insist that the same users exist on all systems with the same
-password, but if it does, the user only has to login once to manage
-all the machines.
+  A Cockpit network is heterogenous and ad-hoc, but things get easier
+  the more homogenous it actually is.  For example, Cockpit doesn't
+  insist that the same user account exist on all systems with the same
+  password, but if it does, the user only has to login once to manage
+  all the machines.
+]
 
 There is no central database with configuration information about the
 network as a whole.  For example, users are able to sort machines into
@@ -24,8 +23,8 @@ arbitrary groups and a machine remembers itself to which group it
 belongs.
 
 Cockpit can automatically discover these distributed configuration
-bits, but if a machine disappears from the network, so does its
-configuration.
+bits.  If a machine disappears from the network, its configuration is
+remembered by the individual interface servers.
 
 ### Requirements
 
@@ -39,6 +38,7 @@ To provide access to the agent, a machine must
 
  - have the "cockpit" package
  - have the SSH port open
+ - have user accounts with the same password as the accessing machine
 
 A machine may benefit from
 
@@ -51,15 +51,6 @@ Q: what about other centralized authentication means?
 
 ### Approach
 
-We will have a command-line utility to install and configure Cockpit
-on the first machine in a network.  Installing and configuring Cockpit
-on a second machine must work from within Cockpit with the default OS
-installation on the second machine, by running the script via SSH.
-
-After installing and configuring Cockpit itself, the machines should
-go through an "Initial Setup" to improve the management experience.
-This isn't addressed here, however.
-
 Machines are discovered via OpenSLP.  The dashboard is constructed
 from this discovered information.  For now, we only have a single
 "default" group and Cockpit just tries to connect to the agent on all
@@ -67,40 +58,63 @@ listed machines.
 
 The user can explicitly add a machine to the default group by giving
 its IP address or DNS name or picking it from a list of discovered
-machines.  This will install and configure Cockpit on that machine
-over SSH.
+machines.
 
-The user can specify the credentials to use for connecting to the
-agent.  We don't require synchronized users here, but we might do that
-later once Initial Setup takes care of setting up SSO.
+Making a machine ready to be used with Cockpit happens in two phases:
+installation plus basic configuration, and initial setup.
 
-### Implementation
+The first phase, installation and basic configuration happens without
+help from Cockpit as part of the normal OS installation or as part of
+basic package management.  Nothing more than "yum install cockpit",
+really.
 
-Installing and configuring Cockpit with the script:
+The result is:
 
- - A certificate is acquired by either joining a domain, by letting
-   people import it explicitly, or by generating a self-signed one.
+ - Cockpit code is available in a suitable version for the OS,
+   including cockpit-ws, cockpit-agent, and cockpit-setup.
 
- - The "cockpit" package is installed.
+ - realmd is installed.
 
- - The firewall is configured.
+ - SSH is accessible on port 22.
 
- - OpenSLP is configured to put the machine into the given groups.
+ - OpenSLP is configured but the machine does not advertise the
+   "cockpit" service.
 
-Setup of a machine from within Cockpit:
+ - Cockpit-ws is not enabled, there is no TLS certificate for it, and
+   the Cockpit TCP port is firewalled.
 
- - Ask for "setup credentials".  Options might be "use my current
-   credentials" which would use the user / password from the cookie
-   and asking for a dedicated user / password.
+The second phase, initial setup, is performed by the cockpit-setup
+utility.  It must be run as root and can either be used interactively
+or non-interactively.  It takes care of
 
- - Cockpit logs in once with the setup credentials to run the install
-   and configure script, without joining the machine to a domain and
-   without setting it up as a interface server.  (The Initial Setup
-   will turn it into a interface server, if desired.)
+ - Setting a hostname
 
- - If successfull, the machine automatically appears on the dashboard
-   and Cockpit tries to connect to the agent, using the setup
-   credentials.
+ - Joining a domain
+
+ - Acquiring a TLS certificate
+
+ - Opening the firewall for the Cockpit TCP port
+
+ - Synchronizing user accounts
+
+ - Advertising the "cockpit" service
+
+The utility can be run interactively from the command line.  This is
+typically done on the first machine in a network.
+
+It can also be run non-interactivly under control of Cockpit.  This is
+done when adding a machine to its first group.
+
+The utility can be run 'dry', where it outputs what would be done
+without actually doing it.  This is used to let the user confirm
+potentially destructive actions when it is run from Cockpit.
+
+TLS certificates are either acquired by joining a domain or created by
+a self-signed, ad-hoc CA.
+
+Joining a domain non-interactively is done with a one-time-password.
+
+[...]
 
 ### Work items
 
@@ -116,14 +130,11 @@ Setup of a machine from within Cockpit:
    Cockpit, we try to open a websocket to "localhost".  If it
    succeeds, we get the configuration via D-Bus from that websocket.
 
-   We store historical OpenSLP data (permanently on disk), so that we
-   are able to detect that a machine has disappeared.
-
- - D-Bus websocket with arbitrary credentials
-
-   We should be able to open multiple websockets with different
-   credentials.  Thus the credentials should somehow be included in
-   the weboscket connection request, probably as a cookie.
+   We store a list of discovered machines (and their groups) on each
+   interface machine.  Machines can be added and removed explicitly
+   via D-Bus.  Machines discovered via OpenSLP are added.  Explicit
+   management takes precedence over OpenSLP discovery.  (Ouch,
+   distributed consistency...)
 
  - SSH hostkeys
 
@@ -139,4 +150,10 @@ Setup of a machine from within Cockpit:
    We might spice up the existing rescue terminal to stream the output
    of a command.
 
- - Script for installation and configuration of Cockpit.
+ - Interactive cockpit-setup
+
+   [...]
+
+ - Non-interactive cockpit-setup, dry-run, UI for it.
+
+   [...]
