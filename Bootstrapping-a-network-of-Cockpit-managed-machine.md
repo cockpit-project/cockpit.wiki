@@ -23,8 +23,7 @@ arbitrary groups and a machine remembers itself to which group it
 belongs.
 
 Cockpit can automatically discover these distributed configuration
-bits.  If a machine disappears from the network, its configuration is
-remembered by the individual interface servers.
+bits, but Cockpit also works when this is not possible.
 
 ### Requirements
 
@@ -51,14 +50,22 @@ Q: what about other centralized authentication means?
 
 ### Approach
 
-Machines are discovered via OpenSLP.  The dashboard is constructed
-from this discovered information.  For now, we only have a single
-"default" group and Cockpit just tries to connect to the agent on all
-listed machines.
+Each interface server has a local database of known machines and their
+group memberships.  This database can be managed explicitly via the
+interface.  We try to keep the databases of multiple interface servers
+synchronized via OpenSLP.
+
+The synchronization is done by having each machine advertise its own
+configuration (and not by having each interface server advertise its
+whole database).
+
+The dashboard is constructed from the database of the interface
+server.  For now, we only have a single "default" group and Cockpit
+just tries to connect to the agent on all listed machines.
 
 The user can explicitly add a machine to the default group by giving
-its IP address or DNS name or picking it from a list of discovered
-machines.
+its IP address or DNS name or picking it from a list of machines that
+have been discovered by OpenSLP.
 
 Making a machine ready to be used with Cockpit happens in two phases:
 installation plus basic configuration, and initial setup.
@@ -78,7 +85,9 @@ The result is:
  - SSH is accessible on port 22.
 
  - OpenSLP is configured but the machine does not advertise the
-   "cockpit" service.
+   "cockpit" service.  (That is, it can be discovered for explicit
+   addition to a group, but it is not a member of any group yet, not
+   even the "default" group.)
 
  - Cockpit-ws is not enabled, there is no TLS certificate for it, and
    the Cockpit TCP port is firewalled.
@@ -97,7 +106,8 @@ or non-interactively.  It takes care of
 
  - Synchronizing user accounts
 
- - Advertising the "cockpit" service
+ - Advertising the "cockpit" service (which causes the machine to
+   appear on the dashboards).
 
 The utility can be run interactively from the command line.  This is
 typically done on the first machine in a network.
