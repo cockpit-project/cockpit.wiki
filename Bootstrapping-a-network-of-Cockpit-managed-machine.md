@@ -8,23 +8,6 @@ In a Cockpit managed network of machines, any machine can normally
 provide the interface and any machine can normally access the agent on
 any other machine.
 
-[ OMITTED:
-
-  A Cockpit network is heterogenous and ad-hoc, but things get easier
-  the more homogenous it actually is.  For example, Cockpit doesn't
-  insist that the same user account exist on all systems with the same
-  password, but if it does, the user only has to login once to manage
-  all the machines.
-]
-
-There is no central database with configuration information about the
-network as a whole.  For example, users are able to sort machines into
-arbitrary groups and a machine remembers itself to which group it
-belongs.
-
-Cockpit can automatically discover these distributed configuration
-bits, but Cockpit also works when this is not possible.
-
 ### Requirements
 
 To provide the interface, a machine must
@@ -53,11 +36,7 @@ Q: what about other centralized authentication means?
 Each interface server has a local database of known machines and their
 group memberships.  This database can be managed explicitly via the
 interface.  We try to keep the databases of multiple interface servers
-synchronized via OpenSLP.
-
-The synchronization is done by having each machine advertise its own
-configuration (and not by having each interface server advertise its
-whole database).
+synchronized (via undecided means).
 
 The dashboard is constructed from the database of the interface
 server.  For now, we only have a single "default" group and Cockpit
@@ -84,10 +63,8 @@ The result is:
 
  - SSH is accessible on port 22.
 
- - OpenSLP is configured but the machine does not advertise the
-   "cockpit" service.  (That is, it can be discovered for explicit
-   addition to a group, but it is not a member of any group yet, not
-   even the "default" group.)
+ - OpenSLP is configured and the machine advertise the "cockpit"
+   service.
 
  - Cockpit-ws is not enabled, there is no TLS certificate for it, and
    the Cockpit TCP port is firewalled.
@@ -98,16 +75,13 @@ or non-interactively.  It takes care of
 
  - Setting a hostname
 
- - Joining a domain
+ - Optionally joining a domain
 
  - Acquiring a TLS certificate
 
  - Opening the firewall for the Cockpit TCP port
 
  - Synchronizing user accounts
-
- - Advertising the "cockpit" service (which causes the machine to
-   appear on the dashboards).
 
 The utility can be run interactively from the command line.  This is
 typically done on the first machine in a network.
