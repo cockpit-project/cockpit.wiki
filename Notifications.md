@@ -23,6 +23,8 @@
 
 ### Relevant Art
 
+http://cdn.arstechnica.net/wp-content/uploads/2013/11/Screen-Shot-2013-10-25-at-2.57.59-AM.png
+
 ### Comments
 
 ### See Also
