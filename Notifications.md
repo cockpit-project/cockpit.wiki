@@ -15,6 +15,7 @@
 
 ## What to alert for
 * Too high CPU/Memory/Disk IO
+* Dying disks
 * Crashing services?
 * Power failure?
 * Failing Internet connection?
