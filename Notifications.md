@@ -27,4 +27,6 @@ http://cdn.arstechnica.net/wp-content/uploads/2013/11/Screen-Shot-2013-10-25-at-
 
 ### Comments
 
+* Multi-machine vs single machine notifications needs to be discussed and figured out.
+
 ### See Also
