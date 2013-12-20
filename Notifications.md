@@ -10,6 +10,9 @@
 * Every message goes through the journal. Only the ones of a certain level are consithered important enough to trigger a notification event (inside cockpit or via email/xmpp).
 * This however requires that by default a system do not spit out a lot of stuff by default to the journal on that level.
 
+https://github.com/cockpit-project/cockpit-design/blob/master/notifications/notifications-1.png
+https://github.com/cockpit-project/cockpit-design/blob/master/notifications/notifications-2.png
+
 ## How to alert
 * Email and XMPP
 
