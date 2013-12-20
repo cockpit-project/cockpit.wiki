@@ -9,10 +9,13 @@
 ### Tentative Design
 
 **Network dashboard**
-![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking.png)
+![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-1.png)
 
-**Individual card**
-![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-card.png)
+![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-2.png)
+
+![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-3.png)
+
+![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-4.png)
 
 ### Relevant Art
 
