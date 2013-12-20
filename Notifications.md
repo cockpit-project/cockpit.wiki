@@ -12,9 +12,7 @@
 
 ![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/notifications/notifications-1.png "Mockup")
 
-
-
-![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/notifications/notifications-2.png"Mockup")
+![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/notifications/notifications-2.png "Mockup")
 
 ## How to alert
 * Email and XMPP
