@@ -4,7 +4,6 @@
 * Change ip-address
 * VPN
 * vlans
-* act as a router?
 
 ### Tentative Design
 
