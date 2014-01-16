@@ -32,3 +32,4 @@
 * [VLAN Concepts](http://www.youtube.com/watch?v=2hUUaG4o3DA)
 * [VPN from Eli](http://www.youtube.com/watch?v=q4P4BjjXghQ)
 * [How to set up a VPN Server on Windows Server 2012 ](http://www.youtube.com/watch?v=9qbpxKRb-94)
+* [Some interesting use cases](http://www.ciscopress.com/articles/article.asp?p=680834)
