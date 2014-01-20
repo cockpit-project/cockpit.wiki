@@ -15,7 +15,7 @@ Future goals:
 ### Tentative Design
 
 **Network dashboard**
-![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-1.png)
+![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking.png)
 
 ![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-bond-new.png)
 
