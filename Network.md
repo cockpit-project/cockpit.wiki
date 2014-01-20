@@ -10,6 +10,7 @@ Initial goals:
 Future goals:
 * VLAN
 * VPN
+* Firewall
 
 ### Tentative Design
 
