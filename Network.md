@@ -1,9 +1,15 @@
 ### Objectives
 
+Initial goals:
+* Handle several (4 or more) Network Card ports
 * Bonding
-* Change ip-address
+* Bridging (for example to show a VM on the wider network)
+* Change IPv4-address, IPv6-address, Netmask address, DNS address (primary and secondary), Gateway address
+* Monitor bandwidth usage
+
+Future goals:
+* VLAN
 * VPN
-* vlans
 
 ### Tentative Design
 
