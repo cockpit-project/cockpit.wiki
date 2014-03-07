@@ -20,7 +20,6 @@ To provide access to the agent, a machine must
 
  - have the "cockpit" package
  - have the SSH port open
- - have user accounts with the same password as the accessing machine
 
 A machine may benefit from
 
@@ -28,6 +27,7 @@ A machine may benefit from
  - being registered in a FreeIPA/RHIdM domain for SSH key management/server certificate dispatch
  - being registered in a Red Hat Satellite to offer Cockpit from Satellite (wish list)
  - advertise its existence and configuration via OpenSLP
+ - have user accounts with the same password as the accessing machine
 
 Q: what about other centralized authentication means?
 
@@ -57,87 +57,138 @@ really.
 The result is:
 
  - Cockpit code is available in a suitable version for the OS,
-   including cockpit-ws, cockpit-agent, and cockpit-setup.
+   including cockpit-ws and cockpit-agent.
 
  - realmd is installed.
 
  - SSH is accessible on port 22.
 
- - OpenSLP is configured and the machine advertise the "cockpit"
-   service.
+ - OpenSLP is configured and the machine advertises the
+   "cockpit-agent" service.
 
  - Cockpit-ws is not enabled, there is no TLS certificate for it, and
    the Cockpit TCP port is firewalled.
 
-The second phase, initial setup, is performed by the cockpit-setup
-utility.  It must be run as root and can either be used interactively
-or non-interactively.  It takes care of:
+The second phase, initial setup, is performed either by the
+cockpit-setup command-line utility or via Cockpit itself from a second
+machine.
+
+The very first machine is typically setup by running cockpit-setup on
+the command line.
+
+Additional machines are setup by logging into Cockpit on the first
+machine and adding the additional machines to the dashboard.  This
+will guide the user to run the Initial Setup procedure.
+
+Initial setup takes care of:
 
  - Setting a hostname
-
  - Joining a domain
-
  - Acquiring a TLS certificate
-
  - Opening the firewall for the Cockpit TCP port
+ - Creating missing local user accounts
 
- - Synchronizing user accounts
+The parameters are:
 
-The utility can be run interactively from the command line.  This is
-typically done on the first machine in a network.
+ - Hostname
 
-It can also be run non-interactivly under control of Cockpit.  This is
-done when adding a machine to its first group.
+ - Whether cockpit-ws should be enabled.
 
-The utility can be run 'dry', where it outputs what would be done
-without actually doing it.  This is used to let the user confirm
-potentially destructive actions when it is run from Cockpit.
+ - Whether a domain should be joined.
 
-TLS certificates are either acquired by joining a domain or created by
-a self-signed, ad-hoc CA.
+ - If a domain should be joined:
+   - Domain name
+   - OU
+   - User for joining
+   - Password for joining
 
-Joining a domain non-interactively is done with a one-time-password.
+ - List of user accounts to create.  For each user account:
+   - Real name
+   - User name
+   - Avatar
+   - Password hash
 
-[...]
+The Initial Setup procedure is 'idem potent'; you can execute it as
+many times as you like with the same parameters and you get the same
+result (unless there are errors).
 
-### Work items
+The Initial Setup procedure can take a system in any configuration and
+move into the one specified by the parameters.  For example, if the
+system is already enrolled in a different domain, it will unenroll it
+first.  If a user account exists already, it will be updated to have
+the given real name, avatar, and password.
 
- - OpenSLP discovery
+Initial setup is implemented inside cockpitd and accessed over D-Bus.
+The cockpit-setup utility talks to cockpitd directly, and Cockpit
+talks to it via cockpit-agent, in the usual fashion.
 
-   Find machines and their properties via OpenSLP, exposing the result
-   on D-Bus.
+The cockpitd D-Bus API also indicates whether Initial Setup has been
+completed.
 
-   We will always have a connection to the machine serving the
-   interface, even if it is not itself currently being managed.
+#### cockpitd
 
-   The login dance is reverted to its old pattern: To login to
-   Cockpit, we try to open a websocket to "localhost".  If it
-   succeeds, we get the configuration via D-Bus from that websocket.
+  <interface name="com.redhat.Cockpit.Manager">
 
-   We store a list of discovered machines (and their groups) on each
-   interface machine.  Machines can be added and removed explicitly
-   via D-Bus.  Machines discovered via OpenSLP are added.  Explicit
-   management takes precedence over OpenSLP discovery.  (Ouch,
-   distributed consistency...)
+    <property name="InitialSetupComplete" type="b" access="read"/>
 
- - SSH hostkeys
+    <!-- Extent @parameters with probed defaults
+    -->
+    <method name="GetInitialSetupDefaults">
+      <arg name="parameters" type="a{sv}" direction="in"/>
+      <arg name="defaults" type="a{sv}" direction="out"/>
+    </method>
 
-   We need to be able to check and store SSH hostkeys, much like the
-   ssh command line utility.
+    <method name="GetAdminAccounts">
+      <arg name="accounts" type="aa{sv}" direction="out"/>
+    </method>
 
- - Script execution via raw SSH
+    <method name="InitialSetup">
+      <arg name="parameters" type="a{sv}" direction="in"/>
+    </method>
 
-   Without using any websocket stuff, we should be able to SSH to a
-   machine, run our script there, and somehow nicely present the
-   progress and outcome.
+  </interface>
 
-   We might spice up the existing rescue terminal to stream the output
-   of a command.
+Parameters:
+ - hostname (s)
+ - enable-webserver (b)
+ - domain (a{sv})
+   - name (s)
+   - ou (s)
+   - user (s)
+   - password (s)
+ - accounts (aa{sv})
+   - user-name (s)
+   - real-name (s)
+   - password-hash (s)
+   - avatar (s, data:// url)
 
- - Interactive cockpit-setup
+#### cockpit-web
 
-   [...]
+Adding a machine to the dashboard that doesn't have initial its setup
+completed will launch into the setup immediately.  If the setup fails,
+the machine is not added.
 
- - Non-interactive cockpit-setup, dry-run, UI for it.
+The first machine will call GetInitialSetupDefaults on the second
+machine and populate the dialog with it.  Default domain will come
+from the current domain of the first machine.
 
-   [...]
+The first machine will call GetAdminAccounts on itself and on the
+second machine, and will show the missing and mismatching ones in the
+UI.  The user can decide for each account whether to create/update it.
+
+Then the first machine calls InitialSetup on the second one.  It
+passes everything from GetInitialSetupDefaults through that hasn't
+been explicitly changed.
+
+#### cockpit-setup
+
+The cockpit-setup utility is pretty much the same as cockpit-web, but
+interacts on the command line and without doing anything about
+accounts.
+
+### Open Issues
+
+- Progress reporting.
+
+- Enrolling in multiple domains.  As written, Initial Setup will
+  enroll a machine in exactly one (the given) domain.
