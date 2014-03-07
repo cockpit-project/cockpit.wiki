@@ -39,10 +39,10 @@ interface.  We try to keep the databases of multiple interface servers
 synchronized (via undecided means).
 
 The dashboard is constructed from the database of the interface
-server.  For now, we only have a single "default" group and Cockpit
-just tries to connect to the agent on all listed machines.
+server.  For now, we only have a single "dashboard" group and Cockpit
+just tries to connect to the agent on all machines in that group.
 
-The user can explicitly add a machine to the default group by giving
+The user can explicitly add a machine to the dashboard group by giving
 its IP address or DNS name or picking it from a list of machines that
 have been discovered by OpenSLP.
 
@@ -71,11 +71,11 @@ The result is:
 
 The second phase, initial setup, is performed by the cockpit-setup
 utility.  It must be run as root and can either be used interactively
-or non-interactively.  It takes care of
+or non-interactively.  It takes care of:
 
  - Setting a hostname
 
- - Optionally joining a domain
+ - Joining a domain
 
  - Acquiring a TLS certificate
 
