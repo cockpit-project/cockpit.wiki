@@ -17,13 +17,7 @@ Future goals:
 **Network dashboard**
 ![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking.png)
 
-![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-bond-new.png)
-
-![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-bond.png)
-
-![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-bridge-new.png)
-
-![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-bridge.png)
+![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-interface.png)
 
 ![mockup](https://raw.github.com/cockpit-project/cockpit-design/master/network/networking-card.png)
 
