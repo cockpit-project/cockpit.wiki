@@ -43,3 +43,4 @@ Future goals:
 * [Some interesting use cases](http://www.ciscopress.com/articles/article.asp?p=680834)
 * [Network bonding + bridging] https://access.redhat.com/site/documentation/en-US/Red_Hat_Enterprise_Linux/6/html/Deployment_Guide/s2-networkscripts-interfaces_network-bridge.html
 * [NetworkManager on GNOME Wiki](https://wiki.gnome.org/Projects/NetworkManager)
+* [Debian network tools](http://www.debianhelp.co.uk/networktools1.htm)
