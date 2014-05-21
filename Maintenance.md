@@ -1,3 +1,5 @@
+How to make releases.
+
 ### Upstream
  * Update ```configure.ac```
  * Commit the change with a message:
