@@ -5,3 +5,5 @@ Issues
    * Although browser tabs are a good approach for seeing multiple things, it should also be relatively painless to switch between two things within Cockpit.
  * Not always clear what machine you are dealing with. This should be very clear.
  * What is the relation between the navigation of the local server and the other servers in the network?
+ * Deep navigation trees under Storage for example.
+ * How to quickly and easily jump between sections. Disk to Services, 
