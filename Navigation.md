@@ -1,0 +1,6 @@
+Issues
+ * Why do we scroll the navigation stuff goes off screen and you have to scroll back to the top to get to it.
+ * We'll have lesser use tools, including Terminal, or add-ons whose buttons that shouldn't always occupy real estate
+ * Switching between things is rather tedious.
+   * Although browser tabs are a good approach for seeing multiple things, it should also be relatively painless to switch between two things within Cockpit.
+ * Not always clear what you are looking at 
