@@ -3,4 +3,4 @@ Issues
  * We'll have lesser use tools, including Terminal, or add-ons whose buttons that shouldn't always occupy real estate
  * Switching between things is rather tedious.
    * Although browser tabs are a good approach for seeing multiple things, it should also be relatively painless to switch between two things within Cockpit.
- * Not always clear what you are looking at 
+ * Not always clear what machine you are dealing with. This should be very clear.
