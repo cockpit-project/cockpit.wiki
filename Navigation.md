@@ -6,3 +6,4 @@ Issues
  * Not always clear what machine you are dealing with. This should be very clear.
  * What is the relation between the navigation of the local server and the other servers in the network?
  * Deep navigation trees under Storage for example.
+ * Not everything is a clear hierarchy, so the pathbar hurts in those situations
