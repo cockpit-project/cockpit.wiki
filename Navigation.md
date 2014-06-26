@@ -10,5 +10,11 @@ Issues
 
 Mockups at https://github.com/cockpit-project/cockpit-design/tree/master/navigation
 
+Goals:
+ * Easy to navigate between sections.
+ * Good notion of multi-machine
+ * Space for apps
+ * Nicely disable multi-machine parts when running under Foreman
+
 Concerns:
  * the typical patternfly nav has scalability issues.
