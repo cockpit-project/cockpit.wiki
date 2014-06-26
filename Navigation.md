@@ -15,6 +15,7 @@ Goals:
  * Good notion of multi-machine
  * Space for apps
  * Nicely disable multi-machine parts when running under Foreman
+ * Work well under Atomic
 
 Concerns:
  * the typical patternfly nav has scalability issues.
