@@ -7,3 +7,5 @@ Issues
  * What is the relation between the navigation of the local server and the other servers in the network?
  * Deep navigation trees under Storage for example.
  * Not everything is a clear hierarchy, so the pathbar hurts in those situations
+
+Mockups at https://github.com/cockpit-project/cockpit-design/tree/master/navigation
