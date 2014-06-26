@@ -9,3 +9,6 @@ Issues
  * Not everything is a clear hierarchy, so the pathbar hurts in those situations
 
 Mockups at https://github.com/cockpit-project/cockpit-design/tree/master/navigation
+
+Concerns:
+ * the typical patternfly nav has scalability issues.
