@@ -20,3 +20,14 @@ Goals:
 
 Concerns:
  * the typical patternfly nav has scalability issues.
+
+
+Braindump:
+Application/function/role examples: File server, domain server, database server, web server.
+The app/role is the only thing that matters, the core functions are there to serve that.
+Cores functions of a server serving: Network, Storage, Memory/CPU, Services?
+OS Services vs. Apps.
+Tools: terminal, users??
+Status: Notifications, Alerts, Journal, graphs
+
+Multi-machine Overview needs to be able to give you a good overview of 10 servers, how are their apps, what is going wrong with who right now?
