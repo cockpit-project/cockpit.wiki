@@ -14,9 +14,14 @@ Mockups at https://github.com/cockpit-project/cockpit-design/tree/master/navigat
 Goals:
  * Easy to navigate between sections.
  * Good notion of multi-machine
- * Space for apps
+ * App Centric -- Application is King
+   * These are server applications, not utilities. ie: roles/services
+   * Need to see how we'll handle multiple instances of apps/roles
  * Nicely disable multi-machine parts when running under Foreman
  * Work well under Atomic
+ * Space for tools/utilities
+   * These are not apps
+   * The terminal is such a tool
 
 Concerns:
  * the typical patternfly nav has scalability issues.
