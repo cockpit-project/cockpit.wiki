@@ -7,7 +7,7 @@ There are three levels of problem here:
  * Preventing an outage with a safety switch
  * Clearly describing data loss before it happens.
 
-This does not cover trivially undoable operations where no outage or data loss would occur. Those should simply never have a prompt or special handling. The action should just happen.
+This does not cover trivially undoable operations where no outage or data loss would occur. Those should simply never have a prompt or special handling. The action should just happen, and/or have an [way to undo](http://alistapart.com/article/neveruseawarning).
 
 ## Preventing Outages: Safety Switches
 
