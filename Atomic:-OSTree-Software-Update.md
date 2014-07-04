@@ -1,6 +1,6 @@
 Cockpit should allow people to update their OSTree based Atomic system.
 
-## Notes
+### Notes
 
  * OSTree has a simple to represent update/rollback model.
  * Requires a reboot after an update/rollback.
@@ -8,3 +8,7 @@ Cockpit should allow people to update their OSTree based Atomic system.
    * Or if security updates are available and thus the system needs to be updated/rebooted.
  * Not clear if we want to include the concept of switching OSTree branches/channels in Cockpit.
  * This feature will probably be simple for the time being.
+
+### Stories
+
+Write the user stories, workflow that will drive design.
