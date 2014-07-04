@@ -9,6 +9,7 @@ Cockpit should allow people to update their OSTree based Atomic system.
  * Not clear if we want to include the concept of switching OSTree branches/channels in Cockpit.
  * This feature will probably be simple for the time being.
  * This feature doesn't include updating containers, which is pretty undefined at this point.
+ * https://coreos.com/assets/images/screenshots/GroupList-HiDPI.png
 
 ### Stories
 
