@@ -1,5 +1,3 @@
-# Handling Destructive Operations
-
 Preventing an accidental click from destroying data or causing an outage on a server is important.
 
 However Confirmation dialogs and prompts are *evil*. Bad bad bad. I've given [talks on this at conferences](http://www.superlectures.com/guadec2013/more-secure-with-less-security), and you can see lots of [articles about this on the net](http://blog.codinghorror.com/unnecessary-dialogs-stopping-the-proceedings-with-idiocy/).
