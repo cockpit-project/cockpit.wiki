@@ -1,4 +1,4 @@
-Handling Destructive Operations
+# Handling Destructive Operations
 
 Preventing an accidental click from destroying data or causing an outage on a server is important.
 
@@ -11,7 +11,7 @@ There are three levels of problem here:
 
 This does not cover trivially undoable operations where no outage or data loss would occur. Those should simply never have a prompt or special handling. The action should just happen.
 
-== Preventing Outages: Safety Switches ==
+## Preventing Outages: Safety Switches
 
 Example use case: Deconfiguring a network bond.
 
@@ -21,9 +21,8 @@ No actual data loss occurs, but having a network outage as the result of a fat f
 
 There are examples of this on the iPhone, see the weather app.
 
-== Explaining Destructive Operations ==
+## Explaining Destructive Operations
 
 Example use case: Format a disk, delete a partition, destroy RAID
 
-For actually destructive we should describe in detail what's going to be destroyed. Ideally this will happen inline and replace the item in question.
-
+After clicking the button to delete a disk partition, or destroy a RAID, we should describe in detail what's going to be destroyed. Ideally this will happen inline and replace the item in question.
