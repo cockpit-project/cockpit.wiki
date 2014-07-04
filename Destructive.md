@@ -11,7 +11,10 @@ This does not cover trivially undoable operations where no outage or data loss w
 
 ## Preventing Outages: Safety Switches
 
-Example use case: Deconfiguring a network bond.
+Example use cases:
+ * Turning off a network card
+ * Destroying a network bond
+ * Unmounting a disk
 
 No actual data loss occurs, but having a network outage as the result of a fat fingered click is not okay. We need a safety cover for the button here:
 
@@ -21,6 +24,9 @@ There are examples of this on the iPhone, see the weather app.
 
 ## Explaining Destructive Operations
 
-Example use case: Format a disk, delete a partition, destroy RAID
+Example use cases
+ * Format a disk
+ * Delete a partition
+ * Destroy RAID
 
 After clicking the button to delete a disk partition, or destroy a RAID, we should describe in detail what's going to be destroyed. Ideally this will happen inline and replace the item in question.
