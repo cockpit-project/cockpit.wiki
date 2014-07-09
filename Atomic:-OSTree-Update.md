@@ -13,4 +13,9 @@ Cockpit should allow people to update their OSTree based Atomic system.
 
 ### Stories
 
-Write the user stories, workflow that will drive design.
+User stories, workflow that will drive design.
+
+Robert is a sysadmin at a small IT company. They have 3 servers, one run a file server, one that runs their build server and one that runs the company website. They run Atomic on all 3.
+Due to a recent security breach in the kernel that affects all 3 machines, he needs to update the system to a newer version. The system will notify Robert that a new update is available and that he needs to apply it immediately.
+
+George runs a startup with two friends of his. They develop a messaging service that has a backend part running on top of CentOS and a app for Android and iPhone. They do all their testing in virtual machines on top of Atomic. They are not concerned too much with security updates, but they do have need a feature that is only part of the latest Atomic release. They are working against a deadline, so if anything goes wrong, they need a smooth downgrade to an earlier version of Atomic.
