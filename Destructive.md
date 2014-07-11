@@ -11,6 +11,8 @@ This does not cover trivially undoable operations where no outage or data loss w
 
 ## Preventing Outages: Safety Switches
 
+Example Implementation: https://cdn.rawgit.com/stefwalter/cockpit/b167db210609f235e3f2032122f0c2212fec6c38/modules/shell/STYLE.html#safety-button
+
 Example use cases:
  * Turning off a network card
  * Destroying a network bond
