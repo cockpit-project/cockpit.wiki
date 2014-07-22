@@ -24,4 +24,4 @@ George runs a startup with two friends of his. They develop a messaging service 
 
 **Workflows:**
 
-Robert reads about the fatal kernel security hole in the news. Since the web server is public, he's getting nervous. After logging in to the web server via Cockpit, he gets an alert on the front page that there is a system upgrade available. He presses "Upgrade & Reboot". The machine successfully upgrades and then reboots.
+Robert reads about the fatal kernel security hole in the news. Since the web server is public, he's getting nervous. After logging in to the web server via Cockpit, he gets an alert on the front page that there is a system upgrade available. He presses "Upgrade & Reboot". The machine successfully upgrades, showing the progress as it downloads and then reboots.
