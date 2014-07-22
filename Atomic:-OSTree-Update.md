@@ -34,6 +34,6 @@ George:
  * George gets notified that a new version of Atomic is available in one of the VMs they develop against.
  * He looks at the change details, sees that it contains a couple of bug fixes and a new version of systemd and thinks "sure, why not?" and presses the "Update & Reboot"-button.
  * After the reboot, he logs into the machine again, but realizes that their software doesn't work quite well with the newest Atomic. They have an important deadline coming in a week, so in retrospect it had made more sense to do the upgrade after the deadline.
- * No worry though, George chooses to downgrade to the version he was running before the upgrade.
+ * He therefore chooses to downgrade to the version he was running before the upgrade.
  * He selects the previous update snapshot from Cockpit and reboots the VM.
  * Everything is back to normal.
