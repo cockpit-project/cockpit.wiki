@@ -64,3 +64,18 @@ Server dash contents
  * List of machines
  * Current "problems" (see above)
  * Resources
+
+# Server Dash
+
+ * Basic system information
+ * Maybe avatar?
+ * Resource graphs corellated by time
+
+# What are Tools/Utilities?
+
+ * Terminal
+ * Admin Accounts
+ * Detailed Systemd Manager
+ * Docker Manager
+ * ? Shutdown
+ * SCAP Configuration
