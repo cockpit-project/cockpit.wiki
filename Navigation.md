@@ -79,3 +79,5 @@ Server dash contents
  * Docker Manager
  * ? Shutdown
  * SCAP Configuration
+ * Subscriptions
+
