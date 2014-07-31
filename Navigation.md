@@ -37,3 +37,30 @@ Status: Notifications, Alerts, Journal, graphs
 
 Multi-machine Overview needs to be able to give you a good overview of 10 servers, how are their apps, what is going wrong with who right now?
 https://github.com/patternfly/patternfly/issues/14
+
+-----
+
+## Server Dash
+
+Guiding principle "What is going wrong?" Use cases:
+
+ * Disk usage
+ * Service inaccessible
+   * Crashed
+   * Firewall
+   * Disk outage
+   * Network/routing issue
+   * SELinux problems
+ * Too slow
+   * Networking overloaded
+   * Swap
+ * Security issues
+   * SCAP alerts
+   * Software vulnerabilities
+
+Server dash contents
+
+ * List of apps
+ * List of machines
+ * Current "problems" (see above)
+ * Resources
