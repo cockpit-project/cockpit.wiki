@@ -9,14 +9,15 @@ _This section is incomplete..._
 ## Behavior
 
 * Disable affirmative button when dialog has invalid contents or the content is empty.
-* Support enter key for input fields and primary buttons in the dialog.
-  1. The primary button is the button used for finishing the function of the dialog. 
-  2. If there is only one input field, pressing enter key behaves the same as clicking the primary button.
-  3. If there are more than one input field, pressing enter key moves the focus from the previous input field to the next one, 
-* 
-* 
-* 
-* 
+* Make primary input field got focused when the dialog shows up. Primary input field is usually the first input field which needs required input contents.
+* Support Enter key for input fields and primary buttons in the dialog. _To be determined_
+  1. Primary button is the button used for finishing the function of the dialog, is usually  an affirmative button. 
+  2. If there is only one input field, pressing Enter key behaves the same as clicking primary button.
+  3. If there are more than one input field, pressing Enter key moves the focus from the previous input field to the next one sequentially. When the last input field gets Enter key stroke, it behaves the same as as clicking primary button. 
+* Support Tab key for all interactive elements, the sequence of tab indices should follow the positions of the elements, from top to bottom, from left to right. 
+* Show error messages below the input fields. _To be determined_
+* Show error messages when there are invalid characters, indicate the last character in the error message. _To be determined_
+* Replace the invalid characters with empty characters without showing error messages. _To be determined_
 * ...
 
 _This section is incomplete..._
