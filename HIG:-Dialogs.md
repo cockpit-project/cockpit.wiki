@@ -8,7 +8,14 @@ _This section is incomplete..._
 
 ## Behavior
 
-* Disable affirmative button when dialog has invalid contents.
+* Disable affirmative button when dialog has invalid contents or the content is empty.
+* Support enter key for input fields and primary buttons in the dialog.
+  
+1. If there is only one input field, pressing enter key 
+* 
+* 
+* 
+* 
 * ...
 
 _This section is incomplete..._
