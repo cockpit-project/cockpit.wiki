@@ -1,4 +1,4 @@
-Modal dialogs in Cockpit should have consistent behavior.
+Modal dialogs in Cockpit should have consistent behavior. These are the Human Interface Guidelines for dialogs.
 
 ## Look
 
