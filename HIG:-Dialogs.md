@@ -9,7 +9,7 @@ _This section is incomplete..._
 ## Behavior
 
 * Disable affirmative button when dialog has invalid contents or the content is empty.
-* Show a warning message if some prerequisite is not satisfied to finish the function of the dialog. Disable most of elements inside the dialog exept Cancel button(if there is one).
+* Show a warning message if some prerequisite to finish the function of the dialog is not satisfied. Disable most of the elements inside the dialog exept Cancel button(if there is one).
 * Make primary input field got focused when the dialog shows up. Primary input field is usually the first input field which needs required input contents.
 * Support Enter key for input fields and primary buttons in the dialog. _(To be determined)_
   1. Primary button is the button used for finishing the function of the dialog, is usually  an affirmative button. 
