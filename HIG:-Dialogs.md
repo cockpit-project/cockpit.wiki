@@ -10,7 +10,7 @@ _This section is incomplete..._
 
 * Disable affirmative button when dialog has invalid contents or the content is empty.
 * Support enter key for input fields and primary buttons in the dialog.
- 1. If there is only one input field, pressing enter key 
+  1. If there is only one input field, pressing enter key 
 * 
 * 
 * 
