@@ -19,7 +19,7 @@ _This section is incomplete..._
 * Show error messages below the input fields. _(To be determined)_
 * Show error messages if there are invalid characters inside the input fields, indicating the last invalid character in the error message. _(To be determined)_
 * Replace the invalid characters with empty characters without showing error messages. _(To be determined)_
-* Show error(notification) message when some action needs to be taken, for example: user should check at least one checkbox to finish the dialog.
+* Show error(notification) message when some action needs to be taken, for example: user should check at least one checkbox to finish the dialog. _(To be determined)_
 * ...
 
 _This section is incomplete..._
