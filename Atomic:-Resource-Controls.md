@@ -7,3 +7,10 @@
 ### Stories
 
 Write user stories and work flows to drive design.
+
+**User stories:**
+
+Peter works at a company where they have a machine running Atomic and 5 main services served by containers. The five main services are: Database server, AD server, Print server, Web server and Owncloud. Owncloud is currently being evaluated and tested in the company.
+Since all 5 containers are running on the same server, their resources needs to be restricted in order to not hurt each other if one of the services gets overloaded. The web server and the database have the most traffic to them, but it varies a lot over the day. He also needs to be able to see the allocated resources of the containers and get a warning if any of them is  hitting their cap of memory, cpu, network or storage and act upon that. Either by buying a new cpu/a second network card/more memory/a bigger hard drive, or by increasing the containers share compared to the other services.
+
+David is running a web server for some of his customers. Each customer has it's own container with a dedicated CMS, storage etc. One of his customers is a photo agency and are running out of space due to the massive amount of photos they have uploaded and asks David to allocate more space for their container.
