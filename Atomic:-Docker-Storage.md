@@ -12,6 +12,15 @@ Managing Docker storage is an important feature for Atomic.
    * Can we remove volumes from a VG?
  * How do we manage Docker data volumes?
 
+**Tasks:**
+* Grow var/lib/docker quota
+* Create storage pool
+* Detach storage permanently
+* Allocate storage from pool
+* Detach storage for re-use
+* Container Quotas
+* Monitor storage utilization
+
 ### Stories:
 
 Need to build the user stories and workflows that will drive design.
