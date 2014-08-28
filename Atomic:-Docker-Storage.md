@@ -15,7 +15,7 @@ Managing Docker storage is an important feature for Atomic.
 **Tasks:**
 * Grow var/lib/docker quota :boom:
 * Create storage pool :boom:
-* Detach storage permanently
+* Detach storage permanently :boom:
 * Allocate storage from pool
 * Detach storage for re-use :boom:
 * Container Quotas
