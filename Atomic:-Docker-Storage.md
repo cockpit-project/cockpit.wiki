@@ -37,3 +37,32 @@ David is a freelance web developer. He's using docker a lot under Atomic to deve
 
 **Workflows::**
 
+Robert:
+
+ * Robert gets informed that the samba server is running low on disk space.
+ * He tells his colleagues that the samba server will be down during lunch since he's going to fix the storage space issue that they are running into. He takes an early lunch himself.
+ * Back at the office when everyone else have left for lunch he turns off the server and pops in a new harddrive.
+ * He starts up the server again and logs in to it with Cockpit from his laptop.
+ * He identifies the new disk. Provisions it and adds it to the container volume group.
+ * The system informs him that the volume now has a lot more space and most importantly, more free space.
+ * He tries to access the samba share from his laptop. He confirms it works fine and logs out of Cockpit again.
+ * When his colleagues comes back from lunch, they ask if all went well with the disk upgrade. He confirms it did.
+
+Sarah: 
+
+ * Runs a performance test on the database. Identifies that the slowness is in the disk and not the network.
+ * Sarah orders a new big SSD disk and gets it delivered the next day.
+ * She stops the server after everyone else have left for the day.
+ * Pops in the disk and boots the machine up again.
+ * Opens Cockpit. Identifies and provisions the disk.
+ * She Migrates the container with the database from the old disk the new disk.
+ * She runs a perfomance test against the database. The numbers are much better now.
+
+David:
+
+ * Since the default container volume is too small for all his containers, he needs to allocate more storage to it. He has plenty of space on the hard drive to spare.
+ * He logs in to Cockpit. The system informs him that he's indeed low on space for containers.
+ * He stops the containers running and changes the size of the volume from 8,5 to 30 GB.
+ * The system informs him of the new size and that he now have over 20GB free for containers.
+
+
