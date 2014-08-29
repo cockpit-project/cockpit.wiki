@@ -11,6 +11,7 @@ Managing Docker storage is an important feature for Atomic.
  * Perhaps by default use a VG which we can add volumes too?
    * Can we remove volumes from a VG?
  * How do we manage Docker data volumes?
+ * http://docs.docker.com/userguide/dockervolumes/
 
 **Tasks:**
 * Grow var/lib/docker quota :boom:
