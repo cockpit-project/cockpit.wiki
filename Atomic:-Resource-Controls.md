@@ -25,14 +25,14 @@ Sarah:
 
  * The company have just decided to move Owncloud from internal testing to availability to everyone in the company. This suddenly puts a lot more pressure on the service and it's constantly starving for more resources. One of her colleagues complains that the Owncloud seems to run a bit slow.
  * Sarah orders some more RAM and puts it in the server late at night when the traffic to their server is low.
- * She then logs in to the server via Cockpit. She sees that the overview now correctly displays the new total RAM size.
- * She identifies the Owncloud container, hits the Resource allocation button and increases the RAM quota for that container.
+ * She then logs in to the server via Cockpit. She ensures Cockpit shows the new total RAM size.
+ * She increases the RAM quota for the Owncloud container.
  * The next day Sarah asks her colleague if Owncloud is working better today, and he replies that indeed it seems a lot faster now.
 
 David:
 
  * David does a call with the photo agency and they agree that he'll increase their storage quota from the regular 10 GB that he allocates to his customers to 100 GB for a increased monthly fee.
  * After logging in to the server via Cockpit, he goes to check how much disk in total. He identifies the 1 TB disk. He sees that there is at least 180 GB free. This should allow him to increase the quota for the photo agency with 90 more GB and still allow for several customers to fully fill their quota without him getting into trouble.
- * He locates the customers container and increases the value from 10 GB to 100 GB.
- * The container now display it's storage quota is 100 GB.
+ * He increases the value from 10 GB to 100 GB on the customers container.
+ * He verifies the quota is now 100 GB.
  * He calls back to the customer telling them that their storage is now 100 GB and that they can get in touch with him again at any point if they ever need more space. They thank him very much for getting this fixed so soon.
