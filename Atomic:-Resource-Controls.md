@@ -4,6 +4,10 @@
  * Can we do data volume quotas or per-container size disk quotas?
  * We want alerting/highlighting of services with problematic use of resources.
 
+**Tasks:**
+ * Manage container storage quotas
+ * Control system allocation
+
 ### Stories
 
 Write user stories and work flows to drive design.
