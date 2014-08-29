@@ -56,6 +56,7 @@ Sarah:
  * Pops in the disk and boots the machine up again.
  * Opens Cockpit. Identifies and provisions the disk.
  * She Migrates the container with the database from the old disk the new disk.
+ * As a positive side-effect, since the database is now on the ssd disk, there is more space left for the other containers to use.
  * She runs a perfomance test against the database. The numbers are much better now.
 
 David:
