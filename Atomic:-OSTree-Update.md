@@ -26,13 +26,13 @@ George runs a startup with two friends of his. They develop a messaging service 
 
 Robert:
  * Robert reads about the fatal kernel security hole in the news. Since the web server is public, he's getting nervous.
- * After logging in to the web server via Cockpit, he gets an alert on the front page that there is a system upgrade available. This links to some details about the update, so that he can verify that the update indeed contains the kernel security fix he needs.
- * He presses "Upgrade & Reboot". The machine successfully upgrades, showing the progress as it downloads and then reboots.
+ * After logging in to the web server via Cockpit, he's alerted that there is a system upgrade available. He verifies that the update indeed contains the kernel security fix he needs.
+ * He apply the update and reboots the machine.
 * The system boots, the machine now uses the kernel with the security hole fixed.
 
 George:
  * George gets notified that a new version of Atomic is available in one of the VMs they develop against.
- * He looks at the change details, sees that it contains a couple of bug fixes and a new version of systemd and thinks "sure, why not?" and presses the "Update & Reboot"-button.
+ * He looks at the change details, sees that it contains a couple of bug fixes and a new version of systemd and thinks "sure, why not?" and applies the update and reboots.
  * After the reboot, he logs into the machine again, but realizes that their software doesn't work quite well with the newest Atomic. They have an important deadline coming in a week, so in retrospect it had made more sense to do the upgrade after the deadline.
  * He therefore chooses to downgrade to the version he was running before the upgrade.
  * He selects the previous update snapshot from Cockpit and reboots the VM.
