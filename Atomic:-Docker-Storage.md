@@ -64,3 +64,6 @@ David:
  * He logs in to Cockpit. The system informs him that he's indeed low on space for containers.
  * He stops the containers running and changes the size of the volume from 8,5 to 30 GB.
  * The system informs him of the new size and that he now have over 20GB free for containers.
+
+### Feedback
+Please give feedback on the above!
