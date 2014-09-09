@@ -40,3 +40,12 @@ George:
 
 ### Feedback
 Please give feedback on the above!
+
+ * How does Robert know where to get the update from, and where does he get the update from? (Ju Lim)
+ * I don't know of any SysAdmin who does not perform some level of backup of the system or important config files as well as ensuring a backup exists first before applying an update. (Ju Lim)
+ * We can also assume that Robert is performing the update during a schedule maintenance window and not just anytime especially since a reboot is needed. (Ju Lim)
+ * After applying the update, I would assume that Robert also would want to verify the update / patch has been applied through some level of tests or ensuring his apps cam start up and operate normally. (Ju Lim)
+ * same concerns for Robert's workflow applies to George's. (Ju Lim)
+ * Do we support multiple trees or only 1 previous version?  Just wondering if there are multiple, we'd want to consider George being able to look and find the previous tree easily vs. other trees. (Ju Lim)
+
+
