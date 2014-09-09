@@ -27,12 +27,13 @@ George runs a startup with two friends of his. They develop a messaging service 
 Robert:
  * Robert reads about the fatal kernel security hole in the news. Since the web server is public, he's getting nervous.
  * After logging in to the web server via Cockpit, he's alerted that there is a system upgrade available. He verifies that the update indeed contains the kernel security fix he needs.
- * He apply the update and reboots the machine.
-* The system boots, the machine now uses the kernel with the security hole fixed.
+ * At a time where he knows the website traffic is usually low, he applies the update and reboots the machine.
+ * The system boots, the machine now uses the kernel with the security hole fixed.
+ * Robert verifies that all services and containers are running as they should and that nothing broke during the upgrade.
 
 George:
  * George gets notified that a new version of Atomic is available in one of the VMs they develop against.
- * He looks at the change details, sees that it contains a couple of bug fixes and a new version of systemd and thinks "sure, why not?" and applies the update and reboots.
+ * He looks at the change details, sees that it contains a couple of bug fixes and a new version of systemd and thinks "sure, why not?". He notifies he's colleagues that he'll quickly reboot that VM. He applies the update and reboots.
  * After the reboot, he logs into the machine again, but realizes that their software doesn't work quite well with the newest Atomic. They have an important deadline coming in a week, so in retrospect it had made more sense to do the upgrade after the deadline.
  * He therefore chooses to downgrade to the version he was running before the upgrade.
  * He selects the previous update snapshot from Cockpit and reboots the VM.
@@ -44,8 +45,10 @@ Please give feedback on the above!
  * How does Robert know where to get the update from, and where does he get the update from? (Ju Lim)
  * I don't know of any SysAdmin who does not perform some level of backup of the system or important config files as well as ensuring a backup exists first before applying an update. (Ju Lim)
  * We can also assume that Robert is performing the update during a schedule maintenance window and not just anytime especially since a reboot is needed. (Ju Lim)
- * After applying the update, I would assume that Robert also would want to verify the update / patch has been applied through some level of tests or ensuring his apps cam start up and operate normally. (Ju Lim)
+   * Fixed (Andreas)
+ * After applying the update, I would assume that Robert also would want to verify the update / patch has been applied through some level of tests or ensuring his apps can start up and operate normally. (Ju Lim) 
+  * Fixed (Andreas)
  * same concerns for Robert's workflow applies to George's. (Ju Lim)
+  * Fixed (Andreas)
  * Do we support multiple trees or only 1 previous version?  Just wondering if there are multiple, we'd want to consider George being able to look and find the previous tree easily vs. other trees. (Ju Lim)
-
-
+  * Good question. I have no idea what's planned there. (Andreas)
