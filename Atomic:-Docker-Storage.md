@@ -8,8 +8,8 @@ Managing Docker storage is an important feature for Atomic.
     * "it is not recommended to use Atomic Host before attaching an external volume"
  * Do you need to restart all over if you setup storage wrong?
  * Atomic needs better partitioning defaults
-  * It has now https://lists.projectatomic.io/projectatomic-archives/atomic-devel/2014-September/msg00033.html
  * Perhaps by default use a VG which we can add volumes too?
+   * It has this now https://lists.projectatomic.io/projectatomic-archives/atomic-devel/2014-September/msg00033.html
    * Can we remove volumes from a VG?
  * How do we manage Docker data volumes?
  * http://docs.docker.com/userguide/dockervolumes/
