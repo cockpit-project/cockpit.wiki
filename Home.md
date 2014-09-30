@@ -1,4 +1,6 @@
-Welcome to the cockpit wiki!
+Welcome to the Cockpit wiki!
+
+- [Roadmap](../Roadmap)
 
 ## Design
 
