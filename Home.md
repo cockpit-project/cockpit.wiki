@@ -1,6 +1,6 @@
 Welcome to the Cockpit wiki!
 
-- [Roadmap](../Roadmap)
+- [Roadmap](Roadmap)
 
 ## Design
 
