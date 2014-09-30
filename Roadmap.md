@@ -22,6 +22,6 @@ The last update was on 2014-09-30.
 
 # Next two years
 
-- Atomic.  To be part of Atomic, we need to find a way to stuff Cockpit into a container.  Also, we want to support [Atomic OS updates](Atomic:-OSTree-Update), [Docker storage configuration](Atomic:-Docker-Storage), and [Container Resource Control](Atomic:-Resource-Controls). 
+- Atomic.  To be part of Atomic, we need to find a way to stuff Cockpit into a container.  Also, we want to support [Atomic OS updates](Atomic:-OSTree-Update), [Docker storage configuration](Atomic:-Docker-Storage), and [Container Resource Control](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Resource-Controls). 
 
 - Storage redesign.
