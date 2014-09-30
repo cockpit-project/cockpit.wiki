@@ -1,9 +1,7 @@
-# Design
-
-## Navigation
+### Navigation
 * [Search](https://github.com/cockpit-project/cockpit-design/tree/master/search)
 
-## Specific areas
+### Specific areas
 * [Add a second machine](Adding-a-second-machine)
 * [Initial setup](Initial-setup)
 * [Shutdown/reboot](https://github.com/cockpit-project/cockpit-design/tree/master/shutdown-reboot)
