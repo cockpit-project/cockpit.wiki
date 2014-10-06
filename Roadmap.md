@@ -24,7 +24,7 @@ The last update was on 2014-09-30.
 
 - [Storage redesign](Storage).
 
-- Cron.
+- [Cron](https://github.com/cockpit-project/cockpit/issues/1297).
 
-- Firewall.
+- [Firewall](https://github.com/cockpit-project/cockpit/issues/1094).
 
