@@ -12,9 +12,9 @@ The last update was on 2014-10-06.
 
 - Embedability and embedding.  Other apps should be able to cleanly include parts of Cockpit, and Cockpit might want to include parts of other apps.
 
-- Atomic.  To be part of Atomic, we need to find a way to stuff Cockpit into a container.  Also, we want to support [Atomic OS Updates](https://github.com/cockpit-project/cockpit/wiki/Atomic:-OSTree-Update), [Docker Storage Configuration](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Docker-Storage), and [Container Resource Control](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Resource-Controls). 
-
 # Next four months
+
+- Atomic.  To be part of Atomic, we need to find a way to stuff Cockpit into a container.  Also, we want to support [Atomic OS Updates](https://github.com/cockpit-project/cockpit/wiki/Atomic:-OSTree-Update), [Docker Storage Configuration](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Docker-Storage), and [Container Resource Control](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Resource-Controls). 
 
 - Server Roles.  A Fedora Server installation can assume various roles, such as "Postgres Database" and "FreeIPA domain controller".  Cockpit should be the UI for deploying roles and keeping them up-to-date. 
 
