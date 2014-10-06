@@ -16,10 +16,15 @@ The last update was on 2014-09-30.
 
 # Next four months
 
-# Next two years
-
 - Server Roles.  A Fedora Server installation can assume various roles, such as "Postgres Database" and "FreeIPA domain controller".  Cockpit should be the UI for deploying roles and keeping them up-to-date. 
+
+# Next two years
 
 - OS Updates.
 
 - [Storage redesign](Storage).
+
+- Cron.
+
+- Firewall.
+
