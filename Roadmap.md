@@ -6,8 +6,6 @@ The last update was on 2014-09-30.
 
 - Wrapping up the release for Fedora 21.  Check the [Fedora 21 Milestone](https://github.com/cockpit-project/cockpit/milestones/Fedora%2021%20Beta) and the [f21-proposed label](https://github.com/cockpit-project/cockpit/issues?q=is%3Aopen+is%3Aissue+label%3Af21-proposed) for day to day activity.  This is mainly about making Cockpit work nicely for admins in the "wheel" group and fixing bugs discovered during the Fedora Test Day.
 
-- One biggish feature aimed for Fedora 21 is a [mild redesign](https://github.com/cockpit-project/cockpit/issues/67) of the Storage page, so that we can nicely include usage information of mount points.
-
 # Next four months
 
 - [Navigation redesign](Navigation).
