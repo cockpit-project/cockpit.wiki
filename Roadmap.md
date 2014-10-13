@@ -4,8 +4,6 @@ The last update was on 2014-10-06.
 
 # Next four weeks
 
-- Wrapping up the release for Fedora 21.  Check the [Fedora 21 Milestone](https://github.com/cockpit-project/cockpit/milestones/Fedora%2021%20Beta) and the [f21-proposed label](https://github.com/cockpit-project/cockpit/issues?q=is%3Aopen+is%3Aissue+label%3Af21-proposed) for day to day activity.  This is mainly about making Cockpit work nicely for admins in the "wheel" group and fixing bugs discovered during the Fedora Test Day.  It should be wrapped up before 2014-10-14.
-
 - Modular architecture.  We want to load UI code from the machines that run the agent, so that it can be tailored to the OS of the machine.
 
 - [Navigation redesign](Navigation).
