@@ -21,8 +21,13 @@ The last update was on 2014-10-13.
 # Next two years
 
 - OS Updates. Get notifications that updates are available and be able to update the system. Some design overlap with [Atomic OS Updates](https://github.com/cockpit-project/cockpit/wiki/Atomic:-OSTree-Update)
+
 - Manage scheduled tasks in a cron like manner with systemd timers [Issue 1297](https://github.com/cockpit-project/cockpit/issues/1297).
+
 - Firewall support. Ability to control what ports are open and what ports are closed for traffic [Issue 1094](https://github.com/cockpit-project/cockpit/issues/1094).
 
+- Ability to mount remote storage, from a NAS(NFS) or a SAN(iSCSI).
+
+- Storage work from Leslie and Ju
 
 - [Storage redesign](Storage).
