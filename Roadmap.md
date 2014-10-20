@@ -4,9 +4,9 @@ The last update was on 2014-10-13.
 
 # Next four weeks
 
-- Modular architecture.  We want to load UI code from the machines that run the agent, so that it can be tailored to the OS of the machine.
+- [Navigation redesign](Navigation).  
 
-- [Navigation redesign](Navigation).
+- Modular architecture.  We want to load UI code from the machines that run the agent, so that it can be tailored to the OS of the machine.
 
 - Embedability and embedding.  Other apps should be able to cleanly include parts of Cockpit, and Cockpit might want to include parts of other apps.
 
