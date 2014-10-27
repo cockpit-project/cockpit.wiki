@@ -9,12 +9,13 @@ How to make releases.
  * ```git tag -as 0.X```
    * Describe the changes with bullet points in the tag
  * ```git push origin 0.X```
+ * ```cd test && ./make-srpm 0.X```
  * Go to: https://github.com/cockpit-project/cockpit/releases
  * Click the 0.X tag you just pushed
  * Click *Edit tag*
  * Type a title in the form:
    * 0.X: Main feature
- * Attach the tarball you created above
+ * Attach the tarball and SRPM you created above
  * Click ```This is a pre-release```
  * Wait for upload
  * Click ```Publish release```
@@ -37,3 +38,14 @@ How to make releases.
  * ```git commit```
  * ```git push```
  * ```fedpkg build```
+
+### Fedora COPR
+ * Open a browser window to https://github.com/cockpit-project/cockpit/releases
+ * Copy the link to the SRPM in the release that you want to build in COPR. This should have been uploaded as part of the _Upstream_ instructions above.
+ * Open a browser window to https://copr.fedoraproject.org/coprs/sgallagh/cockpit-preview/ and log in.
+ * First time you do this:
+  * Open a browser window to https://copr.fedoraproject.org/coprs/sgallagh/cockpit-preview/permissions/ and request permission to build in this COPR.
+ * Click on New Build.
+ * Ensure that all target platforms are selected. (Include Rawhide builds, since the COPR will make them available to end-users more quickly as well as carrying the latest SELinux policy).
+ * Paste the link to the SRPM into the textarea.
+ * Click "Build"
