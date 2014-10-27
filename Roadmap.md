@@ -4,11 +4,11 @@ The last update was on 2014-10-20.
 
 # Next four weeks
 
+- Embedability.  Other apps should be able to cleanly include parts of Cockpit.  The foundation is almost done, but only the Terminal can be embedded right now.  The rest will follow as Cockpit is split into more components.
+
 - [Navigation redesign](Navigation).  
 
 - Modular architecture.  We want to load UI code from the machines that run the agent, so that it can be tailored to the OS of the machine.
-
-- Embedability and embedding.  Other apps should be able to cleanly include parts of Cockpit, and Cockpit might want to include parts of other apps.
 
 - [Patternfly update](https://github.com/cockpit-project/cockpit/issues/788).
 
