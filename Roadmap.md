@@ -1,12 +1,10 @@
 This is the road map of Cockpit.  It is quite volatile, but we try to update it weekly.
 
-The last update was on 2014-10-27.
+The last update was on 2014-11-03.
 
 # Next four weeks
 
-- Embedability.  Other apps should be able to cleanly include parts of Cockpit.  The foundation is almost done, but only the Terminal can be embedded right now.  The rest will follow as Cockpit is split into more components.
-
-- [Navigation redesign](Navigation).  
+- [Navigation redesign](Navigation).
 
 - Modular architecture.  We want to load UI code from the machines that run the agent, so that it can be tailored to the OS of the machine.
 
