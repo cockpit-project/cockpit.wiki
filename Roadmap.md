@@ -10,6 +10,10 @@ The last update was on 2014-11-03.
 
 - [Patternfly update](https://github.com/cockpit-project/cockpit/issues/788).
 
+- Cross-OS API for long term monitoring of resources and important events.
+
+- Website updates
+
 # Next four months
 
 - Atomic.  We want to support [Atomic OS Updates](https://github.com/cockpit-project/cockpit/wiki/Atomic:-OSTree-Update), [Docker Storage Configuration](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Docker-Storage), and [Container Resource Control](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Resource-Controls).
