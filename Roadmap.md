@@ -4,7 +4,7 @@ The last update was on 2014-11-03.
 
 # Next four weeks
 
-- [Navigation redesign](Navigation).
+- multi-server dashboard makeover
 
 - Modular architecture.  We want to load UI code from the machines that run the agent, so that it can be tailored to the OS of the machine.
 
