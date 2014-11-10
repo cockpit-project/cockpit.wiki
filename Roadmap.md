@@ -12,7 +12,7 @@ The last update was on 2014-11-03.
 
 - Cross-OS API for long term monitoring of resources and important events.
 
-- Website updates
+- [Website updates](https://github.com/cockpit-project/cockpit-project.github.io/issues)
 
 # Next four months
 
