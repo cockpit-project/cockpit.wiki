@@ -1,12 +1,14 @@
 This is the road map of Cockpit.  It is quite volatile, but we try to update it weekly.
 
-The last update was on 2014-11-03.
+The last update was on 2014-11-18.
 
 # Next four weeks
 
 - [Multi-server dashboard makeover](https://github.com/cockpit-project/cockpit/pull/1455)
 
 - Modular architecture.  We want to load UI code from the machines that run the agent, so that it can be tailored to the OS of the machine.
+
+- Filesystem access in cockpit-bridge, including file and directory monitoring.
 
 - [Patternfly update](https://github.com/cockpit-project/cockpit/issues/788).
 
