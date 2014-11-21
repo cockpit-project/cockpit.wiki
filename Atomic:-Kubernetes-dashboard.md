@@ -8,6 +8,6 @@
 * [Pods](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/pods.md)
 * [Networking](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/design/networking.md)
 * [Labels](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/labels.md)
-* [](http://msopentech.com/blog/2014/08/28/docker-containers-on-microsoft-azure-with-kubernetes-visualizer/)
 * [Introduction to Kubernetes on Slideshare](http://www.slideshare.net/rajdeep/introduction-to-kubernetes)
 * [Understanding Docker Containers on Microsoft Azure](http://msopentech.com/blog/2014/08/28/docker-containers-on-microsoft-azure-with-kubernetes-visualizer/)
+* [Hackathon with Kubernetes on Azure](http://blog.azure.com/2014/08/28/hackathon-with-kubernetes-on-azure/)
