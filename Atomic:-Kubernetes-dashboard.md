@@ -1,3 +1,10 @@
 Previous art:
-[Kubernetes and Docker with Cloudforms](https://www.youtube.com/watch?v=NPVwOS9XOKY)
+[Kubernetes and Docker with Cloudforms Video](https://www.youtube.com/watch?v=NPVwOS9XOKY)
+[Meetup docker kubernetes Video](https://www.youtube.com/watch?v=zxHiRkoUI7w)
+[NYLUG Presents: Jimmy Kaplowitz on Kubernetes Oct 14 Video](https://www.youtube.com/watch?v=z55jfH0aDds)
 
+Documentation:
+[Kubernetes overview]()
+[Pods](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/pods.md)
+[Networking](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/design/networking.md)
+[Labels](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/labels.md)
