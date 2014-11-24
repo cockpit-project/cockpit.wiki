@@ -12,7 +12,7 @@ The last update was on 2014-11-24.
 
 - Modular architecture.  We want to load UI code from the machines that run the agent, so that it can be tailored to the OS of the machine.
 
-- Filesystem access in cockpit-bridge, including file and directory monitoring.
+- [Filesystem access in cockpit-bridge](https://github.com/cockpit-project/cockpit/pull/1513), including file and directory monitoring.
 
 - Cross-OS API for long term monitoring of resources and important events.
 
