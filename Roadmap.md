@@ -19,19 +19,3 @@ The last update was on 2014-11-24.
 - [Patternfly update](https://github.com/cockpit-project/cockpit/issues/788).
 
 - Atomic.  We want to support [Atomic OS Updates](https://github.com/cockpit-project/cockpit/wiki/Atomic:-OSTree-Update), [Docker Storage Configuration](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Docker-Storage), and [Container Resource Control](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Resource-Controls).
-
-# Later
-
-- OS Updates. Get notifications that updates are available and be able to update the system. Some design overlap with [Atomic OS Updates](https://github.com/cockpit-project/cockpit/wiki/Atomic:-OSTree-Update)
-
-- Manage scheduled tasks in a cron like manner with systemd timers [Issue 1297](https://github.com/cockpit-project/cockpit/issues/1297).
-
-- Firewall support. Ability to control what ports are open and what ports are closed for traffic [Issue 1094](https://github.com/cockpit-project/cockpit/issues/1094).
-
-- Ability to mount remote storage, from a NAS(NFS) or a SAN(iSCSI).
-
-- Storage work from Leslie and Ju
-
-- [Storage redesign](Storage).
-
-- Server Roles.  A Fedora Server installation can assume various roles, such as "Postgres Database" and "FreeIPA domain controller".  Cockpit should be the UI for deploying roles and keeping them up-to-date. 
