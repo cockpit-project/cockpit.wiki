@@ -4,7 +4,7 @@ The last update was on 2014-11-18.
 
 # Next four weeks
 
-- [Multi-server dashboard makeover](https://github.com/cockpit-project/cockpit/pull/1455)
+- [Multi-server dashboard makeover](https://github.com/cockpit-project/cockpit/pull/1467)
 
 - Modular architecture.  We want to load UI code from the machines that run the agent, so that it can be tailored to the OS of the machine.
 
