@@ -1,6 +1,6 @@
 This is the road map of Cockpit.  It is quite volatile, but we try to update it weekly.
 
-The last update was on 2014-11-18.
+The last update was on 2014-11-24.
 
 # Next four weeks
 
