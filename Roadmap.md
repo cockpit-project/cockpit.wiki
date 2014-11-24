@@ -10,13 +10,13 @@ The last update was on 2014-11-18.
 
 - Filesystem access in cockpit-bridge, including file and directory monitoring.
 
-- [Patternfly update](https://github.com/cockpit-project/cockpit/issues/788).
-
 - Cross-OS API for long term monitoring of resources and important events.
+
+# Next four months
 
 - [Website updates](https://github.com/cockpit-project/cockpit-project.github.io/issues)
 
-# Next four months
+- [Patternfly update](https://github.com/cockpit-project/cockpit/issues/788).
 
 - Atomic.  We want to support [Atomic OS Updates](https://github.com/cockpit-project/cockpit/wiki/Atomic:-OSTree-Update), [Docker Storage Configuration](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Docker-Storage), and [Container Resource Control](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Resource-Controls).
 
