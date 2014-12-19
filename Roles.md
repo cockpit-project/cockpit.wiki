@@ -13,6 +13,8 @@
   * creates a systemd target for all the services
   * starts the target
 
+# Previous art
+ * How to set up roles in Windows Server 2012 https://www.youtube.com/watch?v=ZTFFu9PUVc4
 
 # Stories:
 ## Domain Controller
