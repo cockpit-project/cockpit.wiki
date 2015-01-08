@@ -20,6 +20,7 @@ QE owner: **jscotka@redhat.com**
  * cleanup environment (optional)
 
 ### Divide tests to various levels:
+* unit tests: These run during the build phase, and are driven by 'make check' in the cockpit repo
 * basic: siglehost (localhost) (could be used for build classification, could be enought)
 * integration (multihost) based on VMs or native multihost testing (IPA, https://github.com/googlecloudplatform/kubernetes, multiserver tasks) (take longer time, no so important to use it for CI)
 * semiautomated (per release)
