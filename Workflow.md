@@ -1,7 +1,5 @@
 These are the rules we try to follow when working on Cockpit.
 
-(This text just documents existing practices and should be adapted to whatever people can agree on.)
-
 * No merge commits on master.
 
 * The tip of master must always pass `check-verify`.
