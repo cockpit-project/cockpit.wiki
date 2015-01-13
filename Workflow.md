@@ -68,6 +68,8 @@ These are the rules we try to follow when working on Cockpit.
 
   This might make the re-review easier.  It's best to agree with the reviewer how to handle this in detail.  Usually it doesn't matter much.
 
+  Of course, these FIXUP commits need to be merged into the 'real' commits before the pull request can be merged into master.
+
 * The top commit of a pull request should have a "Closes #NNN" line.
 
   At the bottom, before the "Reviewed-by" line.
