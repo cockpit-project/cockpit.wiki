@@ -30,4 +30,6 @@ These are the rules we try to follow when working on Cockpit.
 
 * The top commit of a pull request should have a "Closes #NNN" line.
 
+* A pull request that depends on other pull requests declares that in its description.
+
   At the bottom, before the "Reviewed-by" line.
