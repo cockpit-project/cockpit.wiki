@@ -4,6 +4,8 @@ These are the rules we try to follow when working on Cockpit.
 
   See https://sandofsky.com/blog/git-workflow.html for the motivation.  In brief, merge commits are confusing when rolling back history to find the commit that introduced a particular bug/feature.
 
+  Unfortunately, github does not seem to agree to the points made in the article above.  This means that we can't let github merge our pull requests. 
+  
 * Each commit on master should be easy to read.
 
   Commits are for people to read, so try to tell the story of a new feature clearly.  For example, refactor the code in a preparatory commit to make the actual change in the next commit easier to understand.  Try to separate changes to separate pieces of the code base.
@@ -12,12 +14,27 @@ These are the rules we try to follow when working on Cockpit.
 
 * Each commit on master should always pass `make check` and `make check-memory`.
 
+  This is 'obvious' but can be subtle in practice.  The tests behave differently depending on whether you run them as root or not and whether phantomjs is installed or not, for example.  Also, changes outside of Cockpit can cause them to fail, of course.  (Maybe glib introduced a new memory leak which our tests will find.)  So this needs some common sense, as always.
+
+  Travis runs these checks for pull requests and you shouldn't merge any pull request that is not "Travis Green".
 
 * The tip of master must always pass `check-verify`.
 
-* Each commit on master should have a "Reviewed-by:" line.
+  Since check-verify takes so long and is so annoying to use, we only require the current tip to pass it, not each individual commit.  This ensures that people always have a stable base for new work.
 
-* The subject of a commit should start with a short "<topic>: " prefix.
+  Running check-verify needs to be done manually right now, but hopefully this improves soon.
+
+  Changes that need changes in the test images are handled ad-hoc currently.  Usually **@mvollmer** makes new images manually...
+
+* Each commit on master should have been reviewed.  (Almost each.)
+
+  And have a `Reviewed-by` line at the bottom.
+
+  The commits made during a release to bump the version number etc don't need to be formally reviewed.
+
+* The subject of a commit should start with a short `<topic>: ` prefix.
+
+  This is usually the package name for frontend code, such as `shell`, `base`, or `server-systemd`, or some other suitable directory name.  Check the existing commits for examples.
 
 * If a commit fixes an issue, it should have a "Fixes #NNN" line.
 
@@ -25,18 +42,36 @@ These are the rules we try to follow when working on Cockpit.
 
 * The main cockpit-project/cockpit repository should not have any work-in-progress branches.
 
+  Otherwise, there will be a huge number of these branches over time.  We could delete them, but that throws away information, and people would still have them in their local clones.
+
+  Instead, each developer (including the core developers) should make his/her own clone and submit pull requests from there.  This makes it slightly harder to take over a pull request from another developer, but it can be done.
+
 * A pull request with a "WIP -" prefix in the name is not yet ready for serious review.
+
+  You can make those pull requests to visibly share some of your work with the rest of the team.
 
 * A pull request that has been reviewed and needs action from the submitter has the "needswork" label.
 
-* Review comments are made on the 'diff' of a pull request, not on its commits.
+  Once you have done all that work and pushed new (maybe rewritten) commits to the pull request, remove the "needswork" label again.
 
 * A pull request is updated with copious rewrites and rebases until it has a small number of 'perfect' commits.
 
+  These commits should be fit for master and the pull request is merged by rebasing the commits onto master.
+
+  The `Reviewed-by` and `Closes` lines are added by the reviewer during the rebase.
+
+* Review comments are made on the 'diff' of a pull request, not on its commits.
+
+  Comments on commits disappear completely when those commits are rewritten.  Comments on outdated diffs remain accessible, and are by default hidden.
+
 * A temporary commit with a change for a specific review comment is added to a pull request with a "FIXUP" prefix in its subject.
+
+  This might make the re-review easier.  It's best to agree with the reviewer how to handle this in detail.  Usually it doesn't matter much.
 
 * The top commit of a pull request should have a "Closes #NNN" line.
 
   At the bottom, before the "Reviewed-by" line.
 
 * A pull request that depends on other pull requests declares that in its description.
+
+  
