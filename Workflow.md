@@ -20,9 +20,9 @@ These are the rules we try to follow when working on Cockpit.
 
 * The tip of master must always pass `check-verify`.
 
-  Since check-verify takes so long and is so annoying to use, we only require the current tip to pass it, not each individual commit.  This ensures that people always have a stable base for new work.
+  Since `check-verify` takes so long and is so annoying to use, we only require the current tip to pass it, not each individual commit.  This ensures that people always have a stable base for new work.
 
-  Running check-verify needs to be done manually right now, but hopefully this improves soon.
+  Running `check-verify` needs to be done manually right now, but hopefully this improves soon.
 
   Changes that need changes in the test images are handled ad-hoc currently.  Usually **@mvollmer** makes new images manually...
 
@@ -36,9 +36,9 @@ These are the rules we try to follow when working on Cockpit.
 
   This is usually the package name for frontend code, such as `shell`, `base`, or `server-systemd`, or some other suitable directory name.  Check the existing commits for examples.
 
-* If a commit fixes an issue, it should have a "Fixes #NNN" line.
+* If a commit fixes an issue, it should have a `Fixes #NNN` line.
 
-  At the bottom, before the "Reviewed-by" line.
+  At the bottom, before the `Reviewed-by` line.
 
 * The main cockpit-project/cockpit repository should not have any work-in-progress branches.
 
@@ -48,11 +48,11 @@ These are the rules we try to follow when working on Cockpit.
 
 * A pull request with a "WIP -" prefix in the name is not yet ready for serious review.
 
-  You can make those pull requests to visibly share some of your work with the rest of the team.
+  You can make those pull requests to more visibly share some of your work with the rest of the team.
 
-* A pull request that has been reviewed and needs action from the submitter has the "needswork" label.
+* A pull request that has been reviewed and needs action from the submitter has the `needswork` label.
 
-  Once you have done all that work and pushed new (maybe rewritten) commits to the pull request, remove the "needswork" label again.
+  Once you have done all that work and pushed new (maybe rewritten) commits to the pull request, remove the `needswork` label again.
 
 * A pull request is updated with copious rewrites and rebases until it has a small number of 'perfect' commits.
 
@@ -64,15 +64,15 @@ These are the rules we try to follow when working on Cockpit.
 
   Comments on commits disappear completely when those commits are rewritten.  Comments on outdated diffs remain accessible, and are by default hidden.
 
-* A temporary commit with a change for a specific review comment is added to a pull request with a "FIXUP" prefix in its subject.
+* A temporary commit with a change for a specific review comment is added to a pull request with a `FIXUP` prefix in its subject.
 
   This might make the re-review easier.  It's best to agree with the reviewer how to handle this in detail.  Usually it doesn't matter much.
 
-  Of course, these FIXUP commits need to be merged into the 'real' commits before the pull request can be merged into master.
+  Of course, these `FIXUP` commits need to be merged into the 'real' commits before the pull request can be merged into master.
 
-* The top commit of a pull request should have a "Closes #NNN" line.
+* The top commit of a pull request should have a `Closes #NNN` line.
 
-  At the bottom, before the "Reviewed-by" line.
+  At the bottom, before the `Reviewed-by` line.
 
   This is our usual way to signal to github that a pull request has been merged.  Unfortunately, github labels them as "closed" which looks like they have been rejected.
 
@@ -90,9 +90,9 @@ I often merge multiple pull requests in one go, if they are simple enough.
 
 * For each cherry picked commit:
 
-  * I run "make check-memory".  (Not always, I have to admit.)
+  * I run `make check-memory`.  (Not always, I have to admit.)
 
-  * I add the "Reviewed-by" and "Closes" lines (as appropriate) by amending the commit.
+  * I add the `Reviewed-by` and `Closes` lines (as appropriate) by amending the commit.
 
 * Once they are all on my local master, I run `./testsuite-prepare` and `./check-verify`.  I rerun individual failed tests to see whether that helps.
 
