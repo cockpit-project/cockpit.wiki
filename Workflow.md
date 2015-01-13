@@ -73,4 +73,5 @@ These are the rules we try to follow when working on Cockpit.
   At the bottom, before the "Reviewed-by" line.
 
 * A pull request that depends on other pull requests declares that in its description.
- 
+
+  When the commits of a pull request sit on top of the commits of another pull request, it's not easy to see from github where one pull request ends and the other begins.  Thus, it is import to note dependencies explicitly so that the reviewer is likely to get confused.
