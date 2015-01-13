@@ -56,7 +56,7 @@ These are the rules we try to follow when working on Cockpit.
 
 * A pull request is updated with copious rewrites and rebases until it has a small number of 'perfect' commits.
 
-  These commits should be fit for master and the pull request is merged by rebasing the commits onto master.
+  These commits should be fit for master and the pull request is merged by rebasing these commits onto master.
 
   The `Reviewed-by` and `Closes` lines are added by the reviewer during the rebase.
 
