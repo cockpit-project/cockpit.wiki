@@ -29,14 +29,14 @@ Need to build the user stories and workflows that will drive design.
 
 **User stories:**
 
-Robert works at a small IT shop. For one reason or another, he got tossed the sysadmin hat at the company.
+**Robert** works at a small IT shop. For one reason or another, he got tossed the sysadmin hat at the company.
 They have a server running Atomic, acting as a file server. If the container is running short on space, he needs to know sooner than later and allocate more storage, possibly from a second disk.
 
-Sarah works at a company where they have a machine running Atomic and 5 main services served by containers. The server has 4 disks set up in a pool. The five main services are: Database server, AD server, Print server, Web server, Owncloud. There have been complains that the database data transfer is not fast enough. Sarah identified the bottleneck is not in the network, but in the spinning hard drive. She therefore wants to add a SSD disk to the machine and use that as the storage for the database container instead.
+**Sarah** works at a company where they have a machine running Atomic and 5 main services served by containers. The server has 4 disks set up in a pool. The five main services are: Database server, AD server, Print server, Web server, Owncloud. There have been complains that the database data transfer is not fast enough. Sarah identified the bottleneck is not in the network, but in the spinning hard drive. She therefore wants to add a SSD disk to the machine and use that as the storage for the database container instead.
 
-David is a freelance web developer. He's using docker a lot under Atomic to develop different websites for his customers. [The default size of 8.5Gb](http://www.projectatomic.io/docs/docker-storage-recommendation/) is getting way too small for him. His hard drive has the space, but he needs to allocate it to Atomic.
+**David** is a freelance web developer. He's using docker a lot under Atomic to develop different websites for his customers. [The default size of 8.5Gb](http://www.projectatomic.io/docs/docker-storage-recommendation/) is getting way too small for him. His hard drive has the space, but he needs to allocate it to Atomic.
 
-**Workflows::**
+**Workflows:**
 
 Robert:
 
