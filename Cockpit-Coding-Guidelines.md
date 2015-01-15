@@ -1,0 +1,111 @@
+## General
+* No trailing whitespace, no tab characters
+* Maximum line length is 120 characters
+
+## Languages
+* [C](#cstyle)
+* [JavaScript](#jsstyle)
+* [CSS/HTML](#cssstyle)
+* [Python](#pythonstyle)
+
+## Editor setup
+* [emacs](#emacs)
+
+<a name="cstyle"/>
+## C style
+* [Gtk+ coding standards](https://github.com/GNOME/gtk/blob/master/docs/CODING-STYLE)
+* C99 is allowed and the default.
+* ``__attribute((cleanup))`` is allowed, via libgsystem.
+
+[Sample code](https://github.com/cockpit-project/cockpit/blob/30270ca580159cc4a0e0238b17f75bc7e03cbe2f/src/websocket/websocketconnection.c#L658-L671)
+```c
+/* Store the code/data payload */
+if (len >= 2)
+  {
+    pv->peer_close_code = (guint16)data[0] << 8 | data[1];
+  }
+if (len > 2)
+  {
+    data += 2;
+    len -= 2;
+    if (g_utf8_validate ((gchar *)data, len, NULL))
+      pv->peer_close_data = g_strndup ((gchar *)data, len);
+    else
+      g_message ("received non-UTF8 close data: %d '%.*s' %d", (int)len, (int)len, (gchar *)data, (int)data[0]);
+  }
+```
+
+<a name="jsstyle"/>
+## JavaScript style
+* [Crockford](http://javascript.crockford.com/code.html)
+* Chained calls may be placed on separate lines for readability (see example below)
+
+[Sample code](https://github.com/cockpit-project/cockpit/blob/30270ca580159cc4a0e0238b17f75bc7e03cbe2f/pkg/shell/cockpit-docker.js#L588-L597)
+```javascript
+/* if an image is older than two days, don't show the time */
+var threshold_date = new Date(image.Created * 1000);
+threshold_date.setDate(threshold_date.getDate() + 2);
+
+if (threshold_date > (new Date())) {
+    $(row[1]).text(new Date(image.Created * 1000).toLocaleString());
+} else {
+    var creation_date = new Date(image.Created * 1000);
+
+    /* we hide the time, so put full timestamp in the hover text */
+    $(row[1])
+        .text(creation_date.toLocaleDateString())
+        .attr("title", creation_date.toLocaleString());
+}
+```
+
+<a name="cssstyle"/>
+## CSS/HTML style
+* Use dashes instead of underscores in ids
+* Use namespaces for ids.
+
+[Sample code](https://github.com/cockpit-project/cockpit/blob/30270ca580159cc4a0e0238b17f75bc7e03cbe2f/pkg/base/cockpit.css#L37-L45)
+```css
+/* Panels don't draw borders between them */
+.panel > .table > tbody:first-child td {
+    border-top: 1px solid rgb(221, 221, 221);
+}
+
+/* Table headers should not generate a double border */
+.panel .table thead tr th {
+    border-bottom: none;
+}
+```
+
+<a name="pythonstyle"/>
+## Python style
+* [PEP 8](https://www.python.org/dev/peps/pep-0008/)
+
+[Sample code](https://github.com/cockpit-project/cockpit/blob/badd626498dd469dae10ff13f8ad03717835ccb7/tools/tap-gtester#L97-L112)
+```python
+def run(self, proc, output=""):
+    # Complete retrieval of the list of tests
+    output += proc.stdout.read()
+    proc.wait()
+    if proc.returncode:
+        sys.stderr.write("tap-gtester: listing GTest tests failed: %d\n" % proc.returncode)
+        return proc.returncode
+    self.test_remaining = []
+    for line in output.split("\n"):
+        if line.startswith("/"):
+            self.test_remaining.append(line.strip())
+    if not self.test_remaining:
+        print "Bail out! No tests found in GTest: %s" % self.command[0]
+        return 0
+
+    print "1..%d" % len(self.test_remaining)
+```
+
+<a name="emacs"/>
+## Emacs setup
+```emacs
+(setq indent-tabs-mode nil)
+(add-hook 'before-save-hook 'delete-trailing-whitespace)
+(setq whitespace-style '(face trailing lines-tail empty))
+(setq whitespace-line-column 120)
+(global-whitespace-mode)
+```
