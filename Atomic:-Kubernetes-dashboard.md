@@ -9,11 +9,11 @@
 
 ## Stories
 
-Phillip J. Fry leads a small IT at a moderately sized firm. His company has a modest data center.
+**Phillip J. Fry** leads a small IT at a moderately sized firm. His company has a modest data center.
 
 Phillip wants to run application 'Poppler.io'. In order to meet regulatory requirements he needs to run the application 'in house'. Kubernetes has become the primary mechanism with which to deploy these new containerized applications like 'Poppler.io'. Phillip chooses to deploy Atomic Host to 5 rack servers in the data center, knowing that as their usage grows they can expand into other orchestration tools, and also use OpenShift if they end up doing in house development.
 
-Hermes Conrad is the VP of engineering at a large corporation. 
+**Hermes Conrad** is the VP of engineering at a large corporation. 
 
 Hermes and his engineering dept has been dabbling in Docker containers, but has noticed that orchestrating them across the network is lacking. He wants to discover how 'Kubernetes' running on Atomic can make this better. Hermes has no deep knowledge of Kubernetes, but Docker was seemed easy to discover hands-on, and wants to do the same here.
 
