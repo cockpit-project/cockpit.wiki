@@ -1,6 +1,6 @@
 ## General
-* No trailing whitespace, no tab characters
-* Maximum line length is 120 characters
+* No trailing whitespace, no tab characters, except in Makefile.am files
+* Generally line length should be limited to 120 chars
 
 ## Languages
 * [C](#cstyle)
@@ -8,14 +8,12 @@
 * [CSS/HTML](#cssstyle)
 * [Python](#pythonstyle)
 
-## Editor setup
-* [emacs](#emacs)
-
 <a name="cstyle"/>
 ## C style
+
 * [Gtk+ coding standards](https://github.com/GNOME/gtk/blob/master/docs/CODING-STYLE)
 * C99 is allowed and the default.
-* ``__attribute((cleanup))`` is allowed, via libgsystem.
+* When in doubt, check the surrounding code and try to imitate it.
 
 [Sample code](https://github.com/cockpit-project/cockpit/blob/30270ca580159cc4a0e0238b17f75bc7e03cbe2f/src/websocket/websocketconnection.c#L658-L671)
 ```c
@@ -37,10 +35,48 @@ if (len > 2)
 
 <a name="jsstyle"/>
 ## JavaScript style
-* [Crockford](http://javascript.crockford.com/code.html)
+
+* Use private scopes to reduce exposure of variables when they are not relevant to other callers.
+* [Crockford](http://javascript.crockford.com/code.html) with lots of exceptions
 * Chained calls may be placed on separate lines for readability (see example below)
 
-[Sample code](https://github.com/cockpit-project/cockpit/blob/30270ca580159cc4a0e0238b17f75bc7e03cbe2f/pkg/shell/cockpit-docker.js#L588-L597)
+Variables should be declared outside of loops or condition braces.
+
+```javascript
+{
+  var demo = 1; /* here */
+  while(false) {
+     /* not here */
+  }
+}
+```
+
+Function declarations and invocations should have no space after function name. Function starting brace goes on same line as ```function``` keyword.
+
+```javascript
+function name(arg) {
+   /* body */
+}
+```
+
+Anonymous functions do not need a space between the ```function``` keyword and arguments.
+
+```javascript
+div.onclick = function(e) {
+   /* body */
+}
+```
+
+Control flow keywords such as ```if``` ```for``` and ```while``` should have a space after them. If there is only one statement in a conditional or loop, you may leave out the braces.
+
+```javascript
+while (false)
+   console.log("never reached");
+```
+
+All binary operators except . (period) and ( (left parenthesis) and [ (left bracket) should be separated from their operands by a space.
+
+[More Sample code](https://github.com/cockpit-project/cockpit/blob/30270ca580159cc4a0e0238b17f75bc7e03cbe2f/pkg/shell/cockpit-docker.js#L588-L597)
 ```javascript
 /* if an image is older than two days, don't show the time */
 var threshold_date = new Date(image.Created * 1000);
@@ -61,7 +97,7 @@ if (threshold_date > (new Date())) {
 <a name="cssstyle"/>
 ## CSS/HTML style
 * Use dashes instead of underscores in ids
-* Use namespaces for ids.
+* Use namespaces for ids if writing code that is consumed as part of a larger whole.
 
 [Sample code](https://github.com/cockpit-project/cockpit/blob/30270ca580159cc4a0e0238b17f75bc7e03cbe2f/pkg/base/cockpit.css#L37-L45)
 ```css
