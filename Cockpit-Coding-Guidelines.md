@@ -15,6 +15,20 @@
 * C99 is allowed and the default.
 * When in doubt, check the surrounding code and try to imitate it.
 
+* Exception: We don't require tabular alignment of function arguments like GTK and Glib do. Function definitions look like this:
+
+```c
+static JsonArray *
+interframe_compress_samples (int count,
+                             JsonArray *samples)
+{
+  /* code */
+}
+```
+[stef@falcon patternfly]$ git grep bootstrap-datepicker
+components/bootstrap-treeview/Gruntfile.js:          { expand: true, cwd: 'public/bower_components/bootstrap-datepicker/js', src: 'bootstrap-datepicker.js', dest: 'tests/lib/' },
+
+
 [Sample code](https://github.com/cockpit-project/cockpit/blob/30270ca580159cc4a0e0238b17f75bc7e03cbe2f/src/websocket/websocketconnection.c#L658-L671)
 ```c
 /* Store the code/data payload */
