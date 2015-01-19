@@ -25,9 +25,6 @@ interframe_compress_samples (int count,
   /* code */
 }
 ```
-[stef@falcon patternfly]$ git grep bootstrap-datepicker
-components/bootstrap-treeview/Gruntfile.js:          { expand: true, cwd: 'public/bower_components/bootstrap-datepicker/js', src: 'bootstrap-datepicker.js', dest: 'tests/lib/' },
-
 
 [Sample code](https://github.com/cockpit-project/cockpit/blob/30270ca580159cc4a0e0238b17f75bc7e03cbe2f/src/websocket/websocketconnection.c#L658-L671)
 ```c
