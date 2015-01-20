@@ -24,22 +24,22 @@ _Hopefully we'll turn these into workflows shortly._
 These have stable identifiers so they can be referred to from elsewhere.
 
 
-### A. Startup a new cluster
+### A. Setup new cluster
 * Ideally Atomic would come with Kubernetes and Docker enabled. It doesn't. Not cool.
 * If flannel networking doesn't work out of the box, minimal UI to configure.
 * If shared storage doesn't work out of the box, minimal UI to configure.
 * Public IP address(es) of the cluster
 
-### B. Add/remove machines to a small cluster
+### B. Add/remove cluster machines
 * Configure machines so they are Kubernetes nodes for the given cluster
 * Remove machines from the cluster, whether for maintenance or replacement.
 
-### C. Deploy an application to run on their cluster
+### C. Deploy an application
 * Upload a file which describes the application (the services, replication controllers, and pods it consists of) and deploy it to the cluster.
 * Provide any further information necessary to bootstrap this application instance.
 * Move to a view where the state of the new services is apparent, to give feedback on the ongoing operation.
 
-### D. Browse the state of the cluster
+### D. Browse the cluster
  * Examine the state of services and their pods in the cluster.
  * Visualize how things are connected via labels.
  * Show summary of one-off pods, build pipelines, kubernetes built-in services, etc.
