@@ -48,6 +48,9 @@ These have stable identifiers so they can be referred to from elsewhere.
 
 Shortly following the above use cases, but lower priority.
 
+### Manually create a service with pods
+ * It should be possible to create a simple service through the UI directly, specify images to pull, and so on, rather than having to have a application deployment file (above).
+
 ### Alerts and Diagnosis
  * Highlight swapping issues and storage issues.
  * Highlight failures of pods starting.
@@ -56,9 +59,6 @@ Shortly following the above use cases, but lower priority.
 ### Adjust resource controls as necessary
  * Tweak replication controllers
  * ... _Need better understanding of Kubernetes capabilities here_
-
-### Manually create a service with pods
- * It should be possible to create a simple service through the UI directly, specify images to pull, and so on, rather than having to have a application deployment file (above).
 
 ## Previous art:
 * [Kubernetes and Docker with Cloudforms Video](https://www.youtube.com/watch?v=NPVwOS9XOKY)
