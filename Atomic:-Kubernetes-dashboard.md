@@ -28,7 +28,7 @@ These have stable identifiers so they can be referred to from elsewhere.
 * Ideally Atomic would come with Kubernetes and Docker enabled. It doesn't. Not cool.
 * If flannel networking doesn't work out of the box, minimal UI to configure.
 * If shared storage doesn't work out of the box, minimal UI to configure.
-* Public IP address(es) of the cluster
+* Public IP address(es) of the cluster.
 
 ### B. Add/remove cluster machines
 * Configure machines so they are Kubernetes nodes for the given cluster
@@ -41,7 +41,7 @@ These have stable identifiers so they can be referred to from elsewhere.
 
 ### D. Browse the cluster
  * Examine the state of services and their pods in the cluster.
- * Visualize how things are connected via labels.
+ * Visualize how things are connected via labels and selectors.
  * Show summary of one-off pods, build pipelines, kubernetes built-in services, etc.
 
 ## Later Use Cases
@@ -59,6 +59,14 @@ Shortly following the above use cases, but lower priority.
 ### Adjust resource controls as necessary
  * Tweak replication controllers
  * ... _Need better understanding of Kubernetes capabilities here_
+
+## Current Development of Kubernetes in cockpit:
+ * To play with the latest code of Kubernetes support in cockpit. Download the latest Code
+   Refer https://github.com/cockpit-project/cockpit/blob/master/HACKING.md
+ * execute the following commands in terminal to get the Kubernetes plugin working
+`mkdir -p ~/.local/share/cockpit;`
+`cd cockpit/pkg/kubernetes;`
+`ln -snf $PWD ~/.local/share/cockpit/kubernetes;`
 
 ## Previous art:
 * [Kubernetes and Docker with Cloudforms Video](https://www.youtube.com/watch?v=NPVwOS9XOKY)
