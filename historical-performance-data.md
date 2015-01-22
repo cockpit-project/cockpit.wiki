@@ -10,8 +10,14 @@
 
   Maybe we should let the user configure explicitly which interfaces to include in the sum.  Alternatively, we just sum up everything except "lo" and rely on the more detailed graphs on the dedicated networking page to tell a better story.
 
-  Or, we go the full length and dig out enough information from NetworkManager et al.  The problem with that is that it needs to be done in a plotform independent way, or we allow the individual machines to contribute code to the dashboard.
+  Or, we go the full length and dig out enough information from NetworkManager et al.  The problem with that is that it needs to be done in a platform independent way, or we allow the individual machines to contribute code to the dashboard.
+
+## Stories: ##
+
+**Robert** is a sysadmin at a small IT company. They have 3 servers, one run a file server, one that runs their build server and one that runs the company website. People in the office have been complaining that the file server started acting strange yesterday.
 
 ###Workflows###
+
+Robert logs into Cockpit on the file server and looks at the performance graphs. The graphs looks like they are unusually high. He scrolls back through the graphs to when they started and sees a bump in both memory and CPU on yesterday around lunch. He goes to the journal and sees that there was a software update yesterday that brought in a new dependency. This dependency now eats up resources. He rolls back the OS version to the one before the update for now. He'll have to investigate the issue deeper, possibly order new hardware, but at least the file server works for everyone again now.
 
 ###Feedback###
