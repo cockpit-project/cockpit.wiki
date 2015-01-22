@@ -16,8 +16,12 @@
 
 **Robert** is a sysadmin at a small IT company. They have 3 servers, one run a file server, one that runs their build server and one that runs the company website. People in the office have been complaining that the file server started acting strange yesterday.
 
+**Sarah** is a sysadmin at a 50 people company. They use Owncloud for their internal file sharing needs, but it's been starting to run slow as syrup.
+
 ###Workflows###
 
-Robert logs into Cockpit on the file server and looks at the performance graphs. The graphs looks like they are unusually high. He scrolls back through the graphs to when they started and sees a bump in both memory and CPU on yesterday around lunch. He goes to the journal and sees that there was a software update yesterday that brought in a new dependency. This dependency now eats up resources. He rolls back the OS version to the one before the update for now. He'll have to investigate the issue deeper, possibly order new hardware, but at least the file server works for everyone again now.
+**Robert** logs into Cockpit on the file server and looks at the performance graphs. The graphs looks like they are unusually high. He scrolls back through the graphs to when they started and sees a bump in both memory and CPU on yesterday around lunch. He goes to the journal and sees that there was a software update yesterday that brought in a new dependency. This dependency now eats up resources. He rolls back the OS version to the one before the update for now. He'll have to investigate the issue deeper, possibly order new hardware, but at least the file server works for everyone again now.
+
+**Sarah** logs in to the server hosting Owncloud and looks at the performance graphs. She notices that the CPU and RAM are going through the roof, but that the disk IO is almost flat. She scrolls back through the graphs and notices that the CPU and RAM started spiking two days ago, and that the disk IO went from normal to flat at the same time. She decides to take a closer look at the disk in question under Storage. She sees that the disk is all full and therefore can't handle the caching. She adds a new disk to the pool that handles the cache and goes back to the server page with the graphs again. Now the CPU and RAM are back to more normal levels.
 
 ###Feedback###
