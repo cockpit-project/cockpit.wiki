@@ -16,13 +16,15 @@ These are the rules we try to follow when working on Cockpit.
 
   This is 'obvious' but can be subtle in practice.  The tests behave differently depending on whether you run them as root or not and whether phantomjs is installed or not, for example.  Also, changes outside of Cockpit can cause them to fail, of course.  (Maybe glib introduced a new memory leak which our tests will find.)  So this needs some common sense, as always.
 
-  Travis runs these checks for pull requests and you shouldn't merge any pull request that is not "Travis Green".
+  Travis runs these checks for pull requests and you shouldn't merge any pull request that is not "Travis Green".  Travis will only check the tip of a pull request, so for extra perfection points, run "make check-memory" on each commit when you add your "Reviewed-by" line.
 
 * The tip of master must always pass `check-verify`.
 
   Since `check-verify` takes so long and is so annoying to use, we only require the current tip to pass it, not each individual commit.  This ensures that people always have a stable base for new work.
 
-  Running `check-verify` needs to be done manually right now, but hopefully this improves soon.
+  Hubbot runs check-verify for each pull request.  It rebases the pull request onto master and it will thus also find pull requests that need manual rebasing.
+
+  Be careful when merging a pull request that isn't "Hubbot Green".  The integration tests performed by `check-verify` are slow and brittle, and not all failures are caused by bugs in the pull request, but don't just blame every failure on the crappy tests.
 
   Changes that need changes in the test images are handled ad-hoc currently.  Usually **@mvollmer** makes new images manually...
 
