@@ -60,7 +60,7 @@ These are the rules we try to follow when working on Cockpit.
 
 * A pull request that has been reviewed and needs action from the submitter has the `needswork` label.
 
-  Once you have done all that work and pushed new (maybe rewritten) commits to the pull request, remove the `needswork` label again.
+  This includes changes to the code, or just replies to comments.  Once you have done all that work, remove the `needswork` label again.
 
 * A pull request is updated with copious rewrites and rebases until it has a small number of 'perfect' commits.
 
