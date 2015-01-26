@@ -59,6 +59,8 @@ Shortly following the above use cases, but lower priority.
 ### Resource metrics display and adjustment
  * Pod display: CPU load, memory load, disk usage, storage size, swapping
  * Service display: Network throughput
+ * Simple 'activity' metrics?
+   * How do we access this?
  * Tweak replication controllers.
  * ... _Need better understanding of Kubernetes capabilities here_
 
