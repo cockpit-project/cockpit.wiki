@@ -56,8 +56,10 @@ Shortly following the above use cases, but lower priority.
  * Highlight failures of pods starting.
  * Highlight minions that are no longer present, not responding
 
-### Adjust resource controls as necessary
- * Tweak replication controllers
+### Resource metrics display and adjustment
+ * Pod display: CPU load, memory load, disk usage, storage size
+ * Service display: Network throughput
+ * Tweak replication controllers.
  * ... _Need better understanding of Kubernetes capabilities here_
 
 ## Current Development of Kubernetes in cockpit:
