@@ -57,7 +57,7 @@ Shortly following the above use cases, but lower priority.
  * Highlight minions that are no longer present, not responding
 
 ### Resource metrics display and adjustment
- * Pod display: CPU load, memory load, disk usage, storage size
+ * Pod display: CPU load, memory load, disk usage, storage size, swapping
  * Service display: Network throughput
  * Tweak replication controllers.
  * ... _Need better understanding of Kubernetes capabilities here_
