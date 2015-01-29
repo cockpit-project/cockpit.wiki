@@ -42,7 +42,7 @@ These have stable identifiers so they can be referred to from elsewhere.
 ### D. Browse the cluster
  * Examine the state of services and their pods in the cluster.
  * Visualize how things are connected via labels and selectors.
- * Show summary of one-off pods, build pipelines, kubernetes built-in services, etc.
+ * Show summary of one-off pods, kubernetes built-in services, etc.
 
 ## Later Use Cases
 
@@ -51,7 +51,7 @@ Shortly following the above use cases, but lower priority.
 ### Manually create a service with pods
  * It should be possible to create a simple service through the UI directly, specify images to pull, and so on, rather than having to have a application deployment file (above).
 
-### Alerts and Diagnosis
+### Diagnosis
  * Highlight swapping issues and storage issues.
  * Highlight failures of pods starting.
  * Highlight minions that are no longer present, not responding
