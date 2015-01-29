@@ -43,6 +43,8 @@ Demo:
 
 TODO: Needs a better tag line ^^
 
+Cockpit doesn't store data or make policy decisions on its own. It just exposes the configuration services and state of the actual server.
+
 Slide:
  * Slide showing that Cockpit is just the presentation layer
 
