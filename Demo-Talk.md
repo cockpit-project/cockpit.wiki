@@ -29,14 +29,22 @@ Demo:
  * Show how a non expert can change the host name, and perform mundane task.
  * Show how even an expert (like those in the room) can a Network bond (rather esoteric complex feature).
 
-## 3. Cockpit works out of the box
+## 3. Cockpit out of the box
+
+Slide:
+ * Cockpit runs with zero prior config
+ * Cockpit hash zero footprint starts on demand
+ * Comes by default, and no excuses not to have it by default
 
 Demo:
  * Show Fedora 21 Server with Cockpit just running after install
 
 ## 4. Doesn't own server
 
-TODO: Needs a better tag line
+TODO: Needs a better tag line ^^
+
+Slide:
+ * Slide showing that Cockpit is just the presentation layer
 
 Demo: 
  * Show that the user account used to log in is a server account
@@ -70,3 +78,7 @@ Demo:
  * Create a new component executing a process.
  * Create a new component running a systemd DBus command
  * Create a new component running a docker REST command?
+
+## 9. Embedding Cockpit?
+
+Note: Easy to demo, but perhaps an optional part of talk?
