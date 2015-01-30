@@ -13,6 +13,7 @@ Slide:
 
 Preparation:
  * Ensure that a trusted certificate is used
+ * TODO: I have this on my laptop, document and generalize
 
 Demo:
  * Log into Cockpit
@@ -20,6 +21,11 @@ Demo:
  * Show the server summary tab
 
 ## 2. Goals of Cockpit
+
+Preparation:
+ * Create eth5 and eth6 bridges:
+    # brctl addbr eth5
+    # brctl addbr eth6
 
 Slide:
  * Goal 1: Make Linux servers usable by non-expert admins.
@@ -31,6 +37,12 @@ Demo:
 
 ## 3. Cockpit out of the box
 
+Preparation:
+ * Install a Fedora Server 21 VM. Setup static IP address.
+   * Create a snapshot while running installer has finished at 'Reboot' button.
+ * Stop the cockpit network
+    # virsh net-destroy cockpit
+
 Slide:
  * Cockpit runs with zero prior config
  * Cockpit hash zero footprint starts on demand
@@ -38,6 +50,16 @@ Slide:
 
 Demo:
  * Show Fedora 21 Server with Cockpit just running after install
+   * Run the snapshot you created above
+   * Connect to Cockpit at the static IP address
+   * Shutdown through Cockpit, showing we are in fact talking to that virtual machine.
+ * Show that cockpit isn't running on your machine with
+    $ ps -xa | grep cockpit
+    ... no cockpit processes
+ * Access cockpit on the local machine
+    $ ps -xa | grep cockpit
+    ... cockpit-ws started up
+ * Talk about how it exits when not in use
 
 ## 4. Doesn't own server
 
