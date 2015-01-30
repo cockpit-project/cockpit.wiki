@@ -77,7 +77,10 @@ Demo:
 ## 5. Cockpit reacts to the server
 
 Demo:
- * Show how changing a user, updates the UI in real time.
+ * Show starting a Docker container, and how that updates the display
+ * Access the container terminal and actually do stuff through Cockpit
+ * Exit the container by typing exit at the terminal
+ * Cockpit knows that it exited.
 
 ## 6. How does Cockpit work
 
@@ -87,11 +90,6 @@ Slide:
 Demo:
  * Show remote server process listing, and how we've SSH'd in there.
  * Show Cockpit bridge transport protocol
-
-## 7. Lightweight
-
-Demo:
- * Show that we start up on demand
  * Show the dependencies of cockpit-bridge are tiny
 
 ## 8. Pluggable and Modifiable
