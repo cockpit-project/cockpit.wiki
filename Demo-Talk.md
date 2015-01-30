@@ -1,4 +1,4 @@
-Outline for a hands on Hechnical Demo Talk
+Outline for a hands on Technical Demo Talk
 
  * Target Devconf 2015
 
