@@ -26,6 +26,8 @@ These are the rules we try to follow when working on Cockpit.
 
   Be careful when merging a pull request that isn't "Hubbot Green".  The integration tests performed by `check-verify` are slow and brittle, and not all failures are caused by bugs in the pull request, but don't just blame every failure on the crappy tests.
 
+  Hubbot only works on pull requests by a small number of explicitly trusted people.  (Otherwise it would be too easy to run arbitrary code on our CI machines.)  You can trigger hubbot manually for such a pull request with the `trigger-hubbot` script available from https://github.com/mvollmer/hubbot.
+
 * Each commit on master should have been reviewed.  (Almost each.)
 
   And have a `Reviewed-by` line at the bottom.
