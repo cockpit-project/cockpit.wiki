@@ -26,8 +26,6 @@ These are the rules we try to follow when working on Cockpit.
 
   Be careful when merging a pull request that isn't "Hubbot Green".  The integration tests performed by `check-verify` are slow and brittle, and not all failures are caused by bugs in the pull request, but don't just blame every failure on the crappy tests.
 
-  Changes that need changes in the test images are handled ad-hoc currently.  Usually **@mvollmer** makes new images manually...
-
 * Each commit on master should have been reviewed.  (Almost each.)
 
   And have a `Reviewed-by` line at the bottom.
