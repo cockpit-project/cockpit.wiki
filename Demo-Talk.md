@@ -102,11 +102,13 @@ Demo:
  * Show how the user is authenticated in a real linux session, as if they were SSH'd in
 
 Slide:
- * Declarative vs. Interactive
+ * Declarative or Interactive
 
 "Cockpit is interactive, it shows you what's on your machines, and carries out your actions on the machine. In this way it's different from other tools like Spacewalk or Puppet, which contain policy. Those are declarative tools, whereas Cockpit is interactive".
 
 ## 5. Cockpit reacts to the server
+
+"Cockpit can't and will be able to do everything. It's vital that Cockpit reacts to changes made by other tools, such as the CLI, management systems, scripts, etc."
 
 Demo:
  * Show starting a Docker container, and how that updates the display
@@ -114,17 +116,13 @@ Demo:
  * Exit the container by typing exit at the terminal
  * Cockpit knows that it exited.
 
-## 6. How does Cockpit work
+"For example if you wanted to use some feature of Docker that doesn't show up in Cockpit, you can just do that one thing from the terminal, and happily continue to use Cockpit for other Docker stuff."
 
-Slide:
- * Transport slide
+## 6. Lightweight
 
-Demo:
- * Show remote server process listing, and how we've SSH'd in there.
- * Show Cockpit bridge transport protocol
- * Show the dependencies of cockpit-bridge are tiny
+"There's no excuse to not running Cockpit on your server."
 
-## 7. Lightweight
+"Your Server job is not to run Cockpit. It's to serve stuff."
 
 Slide:
  * Cockpit runs with zero prior config
@@ -138,10 +136,20 @@ Demo:
  * Access cockpit on the local machine
     $ ps -xa | grep cockpit
     ... cockpit-ws started up
+ * Log into Cockpit
+    ... cockpit-bridge started up
  * Talk about how it exits when not in use
 
 Demo:
  * Show how few dependencies cockpit-bridge has
+
+## 7. How does Cockpit work
+
+Slide:
+ * Transport slide
+
+Demo:
+ * Show Cockpit bridge transport protocol
 
 ## 8. Pluggable and Modifiable
 
@@ -157,9 +165,6 @@ Demo:
    * Log out of cockpit and back in
 
  * Create a new component running a systemd DBus command
-   
-
- * Create a new component running a docker REST command?
 
 ## 9. Embedding Cockpit?
 
