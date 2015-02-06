@@ -12,6 +12,10 @@ You need:
  * ```yum install cockpit``` or ```yum update cockpit```
    * Maybe: ```yum remove cockpit*```
 
+ * One time after installation: `systemctl start pmcd`  (workaround for bug)
+
+ * Login as "root" or as a user in "wheel"
+   
 Handy links to get started:
  * http://stef.thewalter.net/creating-plugins-for-the-cockpit-user-interface.html
  * http://stef.thewalter.net/using-dbus-from-javascript-in-cockpit.html
