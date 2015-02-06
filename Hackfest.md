@@ -10,6 +10,7 @@ You need:
    * ```yum install dnf dnf-plugins-core```
    * ```dnf copr enable sgallagh/cockpit-preview```
  * ```yum install cockpit``` or ```yum update cockpit```
+   * ```yum remove cockpit*```
 
 Handy links to get started:
  * http://stef.thewalter.net/creating-plugins-for-the-cockpit-user-interface.html
