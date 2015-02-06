@@ -4,7 +4,9 @@ See you in room A133 at Devconf Brno, Friday 14:10
 
 You need:
  * Fedora 21 or rawhide
- * Install this COPR: https://copr.fedoraproject.org/coprs/sgallagh/cockpit-preview/
+ * For Fedora 21 install this COPR: https://copr.fedoraproject.org/coprs/sgallagh/cockpit-preview/
+   * ```yum install dnf dnf-plugins-core```
+   * ```dnf copr enable sgallagh/cockpit-preview```
  * ```yum install cockpit``` or ```yum update cockpit```
 
 Handy links to get started:
