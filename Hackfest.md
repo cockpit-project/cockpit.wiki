@@ -15,4 +15,4 @@ Handy links to get started:
  * http://stef.thewalter.net/creating-plugins-for-the-cockpit-user-interface.html
  * http://stef.thewalter.net/using-dbus-from-javascript-in-cockpit.html
  * http://stef.thewalter.net/ideals-of-cockpit.html
-
+ * http://stef.thewalter.net/protocol-for-web-access-to-system-apis.html
