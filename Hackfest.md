@@ -1,4 +1,4 @@
-== Cockpit Hackfest ==
+## Cockpit Hackfest
 
 See you in room A133 at Devconf Brno, Friday 14:10
 
