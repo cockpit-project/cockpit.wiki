@@ -24,7 +24,7 @@ _Hopefully we'll turn these into workflows shortly._
 These have stable identifiers so they can be referred to from elsewhere.
 
 ### A. ...
-* "Setup new Cluster": Moved below, Kubernetes not ready
+* "Setup new Cluster": Moved below, Kubernetes not ready to set up a working cluster
 
 ### B. Add/remove cluster machines
 * Configure machines so they are Kubernetes nodes for the given cluster
