@@ -30,12 +30,12 @@ These have stable identifiers so they can be referred to from elsewhere.
 * Configure machines so they are Kubernetes nodes for the given cluster
 * Remove machines from the cluster, whether for maintenance or replacement.
 
-### B. Deploy an application
+### C. Deploy an application
 * Upload a file which describes the application (the services, replication controllers, and pods it consists of) and deploy it to the cluster.
 * Provide any further information necessary to bootstrap this application instance.
 * Move to a view where the state of the new services is apparent, to give feedback on the ongoing operation.
 
-### C. List Services / Browse the cluster
+### D. List Services / Browse the cluster
  * High level list of services and their state
  * Browse the state of services and their pods in the cluster.
  * Visualize how things are connected via labels and selectors.
