@@ -23,23 +23,19 @@ _Hopefully we'll turn these into workflows shortly._
 
 These have stable identifiers so they can be referred to from elsewhere.
 
-
-### A. Setup new cluster
-* Ideally Atomic would come with Kubernetes and Docker enabled. It doesn't. Not cool.
-* If flannel networking doesn't work out of the box, minimal UI to configure.
-* If shared storage doesn't work out of the box, minimal UI to configure.
-* Public IP address(es) of the cluster.
+### A. ...
+* "Setup new Cluster": Moved below, Kubernetes not ready
 
 ### B. Add/remove cluster machines
 * Configure machines so they are Kubernetes nodes for the given cluster
 * Remove machines from the cluster, whether for maintenance or replacement.
 
-### C. Deploy an application
+### B. Deploy an application
 * Upload a file which describes the application (the services, replication controllers, and pods it consists of) and deploy it to the cluster.
 * Provide any further information necessary to bootstrap this application instance.
 * Move to a view where the state of the new services is apparent, to give feedback on the ongoing operation.
 
-### D. Browse the cluster
+### C. Browse the cluster
  * Examine the state of services and their pods in the cluster.
  * Visualize how things are connected via labels and selectors.
  * Show summary of one-off pods, kubernetes built-in services, etc.
@@ -47,6 +43,13 @@ These have stable identifiers so they can be referred to from elsewhere.
 ## Later Use Cases
 
 Shortly following the above use cases, but lower priority.
+
+### Setup new cluster
+* Moved from above.
+* Ideally Atomic would come with Kubernetes and Docker enabled. It doesn't. Not cool.
+* If flannel networking doesn't work out of the box, minimal UI to configure.
+* If shared storage doesn't work out of the box, minimal UI to configure.
+* Public IP address(es) of the cluster.
 
 ### Manually create a service with pods
  * It should be possible to create a simple service through the UI directly, specify images to pull, and so on, rather than having to have a application deployment file (above).
