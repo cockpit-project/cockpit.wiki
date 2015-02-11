@@ -35,8 +35,9 @@ These have stable identifiers so they can be referred to from elsewhere.
 * Provide any further information necessary to bootstrap this application instance.
 * Move to a view where the state of the new services is apparent, to give feedback on the ongoing operation.
 
-### C. Browse the cluster
- * Examine the state of services and their pods in the cluster.
+### C. List Services / Browse the cluster
+ * High level list of services and their state
+ * Browse the state of services and their pods in the cluster.
  * Visualize how things are connected via labels and selectors.
  * Show summary of one-off pods, kubernetes built-in services, etc.
 
