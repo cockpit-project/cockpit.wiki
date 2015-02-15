@@ -3,7 +3,7 @@ Work currently in progress and bugs are in the [issue tracker](https://github.co
 
 ### Getting started
  * [Set up a system and start hacking](https://github.com/cockpit-project/cockpit/blob/master/HACKING.md)
- * Keep in mind the [project ideals](http://stef.thewalter.net/ideals-of-cockpit.html)
+ * Keep in mind the [project ideals](About#project-ideals)
  * [Documentation](http://files.cockpit-project.org/guide/latest/)
 
 ### Source Code
