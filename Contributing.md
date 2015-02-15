@@ -1,10 +1,13 @@
 ### General
-Work currently in progress and bugs are in the [issue tracker](https://github.com/cockpit-project/cockpit/issues). There is no separate bug tracker, so use this liberally for bugs, feature requests and proposed changes.
+Work currently in progress and bugs are in the [issue tracker](https://github.com/cockpit-project/cockpit/issues). There is no separate bug tracker, so use this liberally for bugs, feature requests and proposed changes. Modify the project in your own fork and issue a pull request once you want other developers to take a look at what you have done and discuss the proposed changes.
+
+In order to avoid duplicate work, it is advisable to show others what you are working on. You can do this on [irc, the mailing list](About#contact-developers--stay-up-to-date) or by discussing issues in their respective github thread. If an issue has a developer assigned, you may wish to check with that developer to see if they are already working on the issue.
 
 ### Getting Started
  * Guide: [Set up a system and start hacking](https://github.com/cockpit-project/cockpit/blob/master/HACKING.md)
  * Guide: [Set up integration tests](https://github.com/cockpit-project/cockpit/blob/master/test/README). Automated tests are an important part of Cockpit and every new feature should be accompanied by its tests.
  * Keep in mind the [project ideals](About#project-ideals)
+ * If you are looking for someplace to start developing, the developers mark [starter issues](https://github.com/cockpit-project/cockpit/issues?q=is%3Aopen+is%3Aissue+label%3Astarter) when they believe that these are a good introduction to Cockpit and of limited scope.
  * [Documentation](http://files.cockpit-project.org/guide/latest/) (be aware: possible version differences)
 
 ### Source Code
@@ -16,7 +19,6 @@ Here is a detailed description of the [commit workflow](Workflow) and as an exam
 Cockpit's user interface is based on [PatternFly](https://www.patternfly.org/). Please be aware of this, especially of the [design patterns](https://www.patternfly.org/wikis/patterns/) when proposing changes to the user interface.
 
 An overview of things currently in design can be found [here](Design).
-
 
 ### Further reading
  * [Create plugins for the user interface](http://stef.thewalter.net/creating-plugins-for-the-cockpit-user-interface.html)
