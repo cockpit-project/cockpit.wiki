@@ -1,4 +1,10 @@
 Welcome to the Cockpit wiki!
 
-- [Roadmap](Roadmap)
-- [Design](Design)
+This wiki serves to help get developers started working with or contributing to the Cockpit project. For more general information, we recommend starting with the [Cockpit website](http://cockpit-project.org/).
+
+## Quick Links
+
+[About Cockpit](../About) | [Roadmap](../Roadmap) | [Contributing](../Contributing) | [Demos](../Demos) | [Documentation](http://files.cockpit-project.org/guide/)
+:---: | :---: | :---: | :---: | :---:
+ | | | |  ![Documentation](http://cockpit-project.org/images/item-documentation.png)
+An introduction to the project and information on how stay up to date or to contact developers. | Roadmap of planned features and modules currently in development. | What you need to know to contribute to Cockpit: Design and coding guidelines, how to start hacking... | Talks and videos about Cockpit. | User documentation and interface description.
