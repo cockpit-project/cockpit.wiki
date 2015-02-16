@@ -24,5 +24,4 @@ She then goes on to install the next machines and repeats the steps there.
 Installs RHEL from a USB stick and boots the machine up. After accessing the machine in a web browser. Kathy fires up the subscription UI and points it at the internal SAM server and attaches a self-service subscription.
 
 
-Feedback
-Actions
+## Feedback
