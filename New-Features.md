@@ -31,7 +31,7 @@ Start a design page on this wiki, with stories, use cases. This is for the work 
 
  5. Build workflows for how the Feature should be used for each use case. Iterate with the designers on these.
 
- 6. Work with the designers on designs for the abov eworkflows.
+ 6. Work with the designers on designs for the above workflows.
 
 Examples:
 
