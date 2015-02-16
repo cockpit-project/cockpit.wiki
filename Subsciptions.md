@@ -1,3 +1,7 @@
+Notes
+Be able to subscribe a Enterprise machine
+* There is currently the CLI subscription-manager and the graphical subscription-manager-gui apps.
+
 **Stories**
 User stories, workflow that will drive design.
 User stories:
