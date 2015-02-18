@@ -39,6 +39,7 @@ These have stable identifiers so they can be referred to from elsewhere.
 
 ### D. List Services / Browse the cluster
  * High level list of services and their state
+   * Design: https://github.com/cockpit-project/cockpit-design/tree/master/kubernetes
  * Browse the state of services and their pods in the cluster.
  * Visualize how things are connected via labels and selectors.
  * Show summary of one-off pods, kubernetes built-in services, etc.
