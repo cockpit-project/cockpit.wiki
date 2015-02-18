@@ -31,8 +31,9 @@ These have stable identifiers so they can be referred to from elsewhere.
 * Remove machines from the cluster, whether for maintenance or replacement.
 
 ### C. Deploy an application
-* Upload a file which describes the application (the services, replication controllers, and pods it consists of) and deploy it to the cluster.
+* Upload a file which describes the application (the namespace ,the services, replication controllers, and pods it consists of) and deploy it to the cluster.
 * Provide any further information necessary to bootstrap this application instance.
+** Provide namespace information
 * Move to a view where the state of the new services is apparent, to give feedback on the ongoing operation.
 
 ### D. List Services / Browse the cluster
