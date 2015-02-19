@@ -38,7 +38,7 @@ These have stable identifiers so they can be referred to from elsewhere.
 * Move to a view where the state of the new services is apparent, to give feedback on the ongoing operation.
 
 ### D. List Services / Browse the cluster
- * High level list of services and their state
+ * High level list of services, nodes and their state
    * Requirements
      * High level overview of cluster. Minimal sumarized information
      * Show list of nodes, and basic container load
@@ -59,6 +59,7 @@ These have stable identifiers so they can be referred to from elsewhere.
  * Browse the state of services and their pods in the cluster.
    * Requirement: Visualize how things are connected via labels and selectors.
    * Requirement: Show summary of one-off pods, kubernetes built-in services, etc.
+ * Cluster dashboard graphs
 
 ## Later Use Cases
 
