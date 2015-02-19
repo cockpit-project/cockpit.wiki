@@ -38,6 +38,7 @@ These have stable identifiers so they can be referred to from elsewhere.
     * ...
   * Designs
     * ...
+  * Trello: https://trello.com/c/SUOjupid/123-kubernetes-add-machine-to-cluster
 * Remove machines from the cluster, whether for maintenance or replacement.
 
 ### C. Deploy an application
