@@ -29,6 +29,15 @@ These have stable identifiers so they can be referred to from elsewhere.
 ### B. Add/remove cluster machines
 * Configure machines so they are Kubernetes nodes for the given cluster
   * Assumption: Machine has an appropriate OS, kubernetes, and version of cockpit installed.
+  * Requirements:
+    * Configure the cluster to add the machine
+    * Configure the machine to connect to the cluster
+  * Research
+    * ...
+  * Workflow
+    * ...
+  * Designs
+    * ...
 * Remove machines from the cluster, whether for maintenance or replacement.
 
 ### C. Deploy an application
