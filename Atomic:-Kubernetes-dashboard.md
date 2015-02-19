@@ -39,10 +39,26 @@ These have stable identifiers so they can be referred to from elsewhere.
 
 ### D. List Services / Browse the cluster
  * High level list of services and their state
+   * Requirements
+     * High level overview of cluster. Minimal sumarized information
+     * Show list of nodes, and basic container load
+     * Dashboard is also the entry point to other cluster operations and views
+   * Workflow:
+     * Dashboard is first thing seen on the cluster
+     * List is of services is available
+       * Service info: Service name, Network endpoint, Namespace/Project, # of Containers, Summary of state
+     * List of nodes in the cluster
+       * Node info: Host name, # of containers running, Summary of state
+     * Clicking on service takes you to more detailed 'browse view' info about the service
+     * Clicking on a node takes you to detailed node info
+     * Hovering over the state summary shows more details
+     * User can click bring up 'Deploy application' UI (above)
+     * User can click bring up 'Add new node' UI
    * Design: https://github.com/cockpit-project/cockpit-design/tree/master/kubernetes
+   * Trello: https://trello.com/c/MLjbwBVU/125-kubernetes-cluster-dashboard
  * Browse the state of services and their pods in the cluster.
- * Visualize how things are connected via labels and selectors.
- * Show summary of one-off pods, kubernetes built-in services, etc.
+   * Requirement: Visualize how things are connected via labels and selectors.
+   * Requirement: Show summary of one-off pods, kubernetes built-in services, etc.
 
 ## Later Use Cases
 
