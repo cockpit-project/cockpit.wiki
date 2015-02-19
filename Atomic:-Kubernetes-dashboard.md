@@ -69,7 +69,9 @@ These have stable identifiers so they can be referred to from elsewhere.
  * Browse the state of services and their pods in the cluster.
    * Requirement: Visualize how things are connected via labels and selectors.
    * Requirement: Show summary of one-off pods, kubernetes built-in services, etc.
-   * Design: https://docs.google.com/a/redhat.com/presentation/d/1DjB_AUFh8AQLa7lUqNG6tSuKS_h7WNMqzZ6dXAztwlI/edit?pli=1#slide=id.g45defb563_2_25
+   * Design:
+     * https://docs.google.com/a/redhat.com/presentation/d/1DjB_AUFh8AQLa7lUqNG6tSuKS_h7WNMqzZ6dXAztwlI/edit?pli=1#slide=id.g45defb563_2_25
+     * https://github.com/cockpit-project/cockpit-design/tree/master/kubernetes
    * Trello: https://trello.com/c/qGiKArif/126-kubernetes-browse-view
  * Cluster dashboard graphs
 
