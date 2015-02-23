@@ -44,3 +44,6 @@ George:
 ### Feedback
 Please give feedback on the above!
 
+ * Is the user expected to reconfigure the LUN? Or just remove it if he no longer needs it?
+ * How is the user expected to diagnose an issue with the LUN after configuration (eg: networking issue). Is this out of scope?
+ * Is it out of scope to format and prepare such a device mounted from a LUN? Does this feature always assume that the iSCSI LUN has been formatted with a readable file system by the SAN administrator (elsewhere).
