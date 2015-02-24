@@ -30,6 +30,6 @@ Installs RHEL from a USB stick and boots the machine up. After accessing the mac
 ## Implementation
 
  * https://trello.com/c/szxKULKA/116-rhel-subscriptions
-
+ * In order to implement more features than just these simple workflows, we would need a proper DBus API. Rough idea: https://gist.github.com/stefwalter/62c4a5aaedd120e9834b
 
 ## Feedback
