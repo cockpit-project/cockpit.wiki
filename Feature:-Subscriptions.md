@@ -32,9 +32,9 @@ Installs RHEL from a USB stick and boots the machine up. After accessing the mac
  * Currently there's just one subscription-manager DBus Signal in RHEL: http://www.candlepinproject.org/docs/subscription-manager/dbus.html
    * Note that the Property documented on that page is not available in RHEL, just the ```entitlement_status``` signal and ```check_status``` method.
  * Whenever the subscription status changes (notification via DBus signal), the actual status is read via ```subscription-manager list```.
- * When loading the subscription page and Cockpit doesn't have information on the current subscription status, Cockpit calls the ```check_status``` method, which in turn will trigger the update.
+ * When loading the subscription page and Cockpit doesn't have information on the current subscription status, Cockpit calls the DBus ```check_status``` method, which in turn will trigger the update.
  * The system will be subscribed via ```subscription-manager register --auto-attach```, with parameters that the user can provide input for:
-  * serverurl (mandatory)
+  * serverurl (optional)
   * username and password or activationkey (mandatory)
   * org (logically required in some cases, but not required by Cockpit)
   * name (optional)
