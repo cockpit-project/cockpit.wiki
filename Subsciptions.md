@@ -27,4 +27,9 @@ Installs RHEL from a USB stick and boots the machine up. After accessing the mac
 
 ![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions.png)
 
+## Implementation
+
+ * https://trello.com/c/szxKULKA/116-rhel-subscriptions
+
+
 ## Feedback
