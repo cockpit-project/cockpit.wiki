@@ -1,9 +1,5 @@
-# Notes
-Be able to subscribe a Enterprise machine
-* There is currently the CLI subscription-manager and the graphical subscription-manager-gui apps.
-
-# Stories
-User stories, workflow that will drive design.
+## Goal
+Subscribe a RHEL system to be able to receive OS updates (security and otherwise).
 
 ## User stories:
 
@@ -35,6 +31,11 @@ Installs RHEL from a USB stick and boots the machine up. After accessing the mac
  * https://trello.com/c/szxKULKA/116-rhel-subscriptions
  * Currently there's just one subscription-manager DBus Signal in RHEL: http://www.candlepinproject.org/docs/subscription-manager/dbus.html
    * Note that the Property documented on that page is not available in RHEL, just the ```entitlement_status``` signal and ```check_status``` method.
- * In order to implement more features than just these simple workflows, we would need a proper subscription-manager DBus API. Rough idea: https://gist.github.com/stefwalter/62c4a5aaedd120e9834b
 
+## Future
+ * In order to implement more features than just these simple workflows, we would need a proper subscription-manager DBus API. Rough idea: https://gist.github.com/stefwalter/62c4a5aaedd120e9834b
+ * Subscription and registration options are left for future work.
+ * Removing and/or unregistering a system is left for future work.
+ * Separate Register and Attach concepts are left for future work.
+ 
 ## Feedback
