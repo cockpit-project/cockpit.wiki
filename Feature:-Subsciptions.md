@@ -32,10 +32,11 @@ Installs RHEL from a USB stick and boots the machine up. After accessing the mac
  * Currently there's just one subscription-manager DBus Signal in RHEL: http://www.candlepinproject.org/docs/subscription-manager/dbus.html
    * Note that the Property documented on that page is not available in RHEL, just the ```entitlement_status``` signal and ```check_status``` method.
 
-## Future
+## Future Work or Out of Scope
  * In order to implement more features than just these simple workflows, we would need a proper subscription-manager DBus API. Rough idea: https://gist.github.com/stefwalter/62c4a5aaedd120e9834b
- * Subscription and registration options are left for future work.
- * Removing and/or unregistering a system is left for future work.
- * Separate Register and Attach concepts are left for future work.
+ * Subscription and registration options.
+ * Removing and/or unregistering a system.
+ * Separate Register and Attach concepts.
+ * Service levels
  
 ## Feedback
