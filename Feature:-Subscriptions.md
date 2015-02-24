@@ -16,11 +16,11 @@ After she's done with the installation of each machine, she reboots that system 
 
 The system is currently not subscribed, so it alerts Sarah that she needs to subscribe the machines in order to receive updates.
 
-She inputs her Customer Portal ID and password. The system detects one of the subscriptions she bought earlier and she selects that. The system notifies her that the system is now successfully subscribed.
+She inputs her Customer Portal ID and password. The system is registered and a subscription automatically added. The system notifies her that the system is now successfully subscribed.
 She then goes on to install the next machines and repeats the steps there.
 
 **Kathy:**
-Installs RHEL from a USB stick and boots the machine up. After accessing the machine in a web browser. Kathy fires up the subscription UI and points it at the internal SAM server and attaches a self-service subscription.
+Installs RHEL from a USB stick and boots the machine up. After accessing the machine in a web browser. Kathy fires up the subscription UI and points it at the internal SAM server and attaches a self-service subscription using an activation key rather than her username and password.
 
 ## Design
 
