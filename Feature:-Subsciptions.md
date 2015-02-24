@@ -15,8 +15,11 @@ User stories, workflow that will drive design.
 
 **Sarah:**
 Sarah has bought 3 self-service subscriptions for RHEL. She downloads RHEL Server from the customer portal and installs the machines.
+
 After she's done with the installation of each machine, she reboots that system and fires up her web browser on her laptop and launches Cockpit via the https://IPADDRESS:9090
+
 The system is currently not subscribed, so it alerts Sarah that she needs to subscribe the machines in order to receive updates.
+
 She inputs her Customer Portal ID and password. The system detects one of the subscriptions she bought earlier and she selects that. The system notifies her that the system is now successfully subscribed.
 She then goes on to install the next machines and repeats the steps there.
 
@@ -30,6 +33,8 @@ Installs RHEL from a USB stick and boots the machine up. After accessing the mac
 ## Implementation
 
  * https://trello.com/c/szxKULKA/116-rhel-subscriptions
+ * Currently there's just one subscription-manager DBus Signal in RHEL: http://www.candlepinproject.org/docs/subscription-manager/dbus.html
+   * Note that the Property documented on that page is not available in RHEL, just the ```entitlement_status``` signal and ```check_status``` method.
  * In order to implement more features than just these simple workflows, we would need a proper subscription-manager DBus API. Rough idea: https://gist.github.com/stefwalter/62c4a5aaedd120e9834b
 
 ## Feedback
