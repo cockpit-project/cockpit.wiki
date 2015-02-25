@@ -24,7 +24,7 @@ Installs RHEL from a USB stick and boots the machine up. After accessing the mac
 
 ## Design
 
-![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions.png)
+[[[https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions.png | height=1000px]]](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions.png)
 
 ## Implementation
 
