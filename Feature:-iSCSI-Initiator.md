@@ -14,7 +14,9 @@ User stories, workflow that will drive design.
 
 **Robert** is a sysadmin in a data-center. Robert runs a central SAN which exports it's LUNs via iSCSI and many hosts accessing that SAN. Robert wants to use the iSCSI initiator to discover targets on the remote target, and set the CHAP username and password to be able to connect to one of the discovered LUNs and attach it to the local host.
 
-**George** runs a startup he quickly needs to expand the storage of his heavily overloaded VM. George get's some block storage from his favorite online cloud storage provider, and now needs to set the CHAP informations of the iSCSI initiator to match the required credentials of the online provider, to be able to attach the new block storage to the VM. At runtime he also needs to rescan the iSCSI device to take advantage of the online resizing feature of his cloud provider.
+**George** runs a startup he quickly needs to expand the storage of his heavily overloaded VM. George get's some block storage from his favorite online cloud storage provider. Now George want's to discover and attach the remote storage to his local machine. To do this, George first needs to discover the remote portal, to see what LUNs are available. To leverage `multiple paths` (multipath) he might want to choose specific NIC 8residing on different subnets) for connecting to the remote portal.
+Once he can list the remote targets, he selects the new one and attaches it to the local host.
+From this point on George can handle it like a regular device.
 
 
 ### Workflows
