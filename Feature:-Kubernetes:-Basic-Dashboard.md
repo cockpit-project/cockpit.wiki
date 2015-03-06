@@ -44,6 +44,18 @@ Hermes:
  * Hermes sees the services with a 'Starting up' indicator ... and they remain in this state until they are ready for use.
  * Hermes wants to test one of his frontends, and can just click on the address assigned to the service, to bring it up in a new window of the browser.
 
+More details:
+ * Dashboard is first thing seen on the cluster
+ * List is of services is available
+   * Service info: Service name, Network endpoint, Namespace/Project, # of Containers, Summary of state
+ * List of nodes in the cluster
+   * Node info: Host name, # of containers running, Summary of state
+ * Clicking on service takes you to more detailed 'internal view' info about the service (separate feature)
+ * Clicking on a node takes you to detailed node info
+ * Hovering over the state summary shows more details
+ * User can click bring up 'Deploy application' UI (separate feature)
+ * User can click bring up 'Add new node' UI (separate feature)
+
 Other dashboard related workflows that start on the dashboard:
  * https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Deploy-application
  * https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Add-cluster-node
