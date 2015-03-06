@@ -1,0 +1,70 @@
+Basic dashboard to provide entry level overview of Kubernetes cluster.
+
+### Notes
+
+ * This is the first page the user sees when interacting with Kubernetes.
+ * Goal: Avoid overwhelming the user from the get go.
+ * Scope: Limit the dashboard to answering basic questions:
+   * "What is running on my cluster?" (ie: services)
+   * "What is my cluster running on?" (ie: nodes)
+   * "What has gone wrong on my cluster?"
+ * Scope: Although graphs will eventually be present on the dashboard, implementing them will be a separate feature.
+
+### Stories
+
+**Phillip J. Fry** leads a small IT at a moderately sized firm. His company has a modest data center.
+
+Phillip is running the 'Poppler.io' application. 'Poppler.io' is an application that runs on top of a Kubernetes cluster. This morning the application stopped "working". Phillip uses the dashboard to diagnose the issue.
+
+**Hermes Conrad** is the VP of engineering at a large corporation. 
+
+Hermes is exploring Kubernetes as a way to orchestrate containers. He has just setup a Kubernetes master, and add further machines. Hermes has no deep knowledge of Kubernetes, but Docker was seemed easy to discover hands-on, and wants to do the same here. Hermes uses the dashboard to see which services are running, where they are running, and start exploring the cluster.
+
+### Workflows
+
+Phillip:
+ * Opens the Kubernetes dashboard in Cockpit
+ * Sees list of Kubernetes services running on cluster
+ * One of the services has a failure icon.
+ * He hovers over the row in question, and sees that it's running on 2 nodes.
+ * One of those nodes has a failure as well. 
+ * He discovers a out of disk space issue on the node.
+
+Hermes:
+ * Opens the Kubernetes dashboard in Cockpit
+ * Sees list of Kubernetes services running on cluster
+ * Clicks on a service to explore its details.
+ * Is taken to browse view (separate feature).
+
+Hermes:
+ * After deploying a new application (separate feature) ..
+ * Hermes sees the services with a 'Starting up' indicator ... and they remain in this state until they are ready for use.
+ * Hermes wants to test one of his frontends, and can just click on the address assigned to the service, to bring it up in a new window of the browser.
+
+Other dashboard related workflows that start on the dashboard:
+ * https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Deploy-application
+ * https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Add-cluster-node
+
+
+### Implementation Notes and Technical Limitations
+
+ * Watch for changes in kubernetes and update them on the fly.
+ * Out of scope: Resource Graphs, later work
+ * Any failed entity related to a service (eg: pod) makes the service appear in a failed state.
+ * Show scaling information, whether a 
+ * Assumption, definitions for applications are available.
+   * Currently this is a JSON 'Items' format containing all the services and replication controllers involved.
+ * Out of scope: Browsing for applications or searching for names in a registry. Later work.
+ * Make links for services on port 80 and 443, assume they're web accessible in some form.
+ * *Research incomplete*
+
+### Wireframes
+
+![Wireframe](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/kubernetes/dashboard.png)
+
+### Feedback
+
+Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
+
+ * ... (sign name)
+ * ... (sign name) 
