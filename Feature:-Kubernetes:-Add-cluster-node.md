@@ -63,5 +63,5 @@ Links to screenshots or documentation of other places this problem has been solv
 
 Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
 
- * ... (sign name)
+ * If you are going to try to configure kubelet and kube-proxy, you make need to configure a networking controller as well (aka flannel on bare metal) (Eric Paris)
  * ... (sign name) 
