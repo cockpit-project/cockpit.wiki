@@ -3,6 +3,7 @@ Add a new node to a Kubernetes cluster.
 ### Notes
 
  * A "node" is the Kubernetes term for a "machine" (virtual or otherwise) that the Kubernetes master can run containers on.
+ * Trello: https://trello.com/c/SUOjupid/123-kubernetes-add-machine-to-cluster
 
 ### Stories
 
