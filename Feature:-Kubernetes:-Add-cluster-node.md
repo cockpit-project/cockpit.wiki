@@ -44,7 +44,7 @@ Hermes:
  * It is currently out of scope to setup certificates, or security for the cluster: later work.
  * We should be able to get the rough capacity information the Kubernetes wants in its JSON node definition: Memory, CPUs
  * To add a machine to the cluster the following JSON is needed:
-   * https://github.com/cockpit-project/cockpit/blob/b14f3012afb46918c00f7eb344000a85b3858d16/pkg/kubernetes/examples/node.json
+   * https://github.com/cockpit-project/cockpit/blob/master/pkg/kubernetes/examples/node.json
    * To test run ```kubectl create -f node.json```
 
 ### Wireframes
