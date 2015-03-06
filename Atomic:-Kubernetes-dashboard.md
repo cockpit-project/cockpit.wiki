@@ -67,10 +67,7 @@ Shortly following the above use cases, but lower priority.
 ## Current Development of Kubernetes in cockpit:
  * To play with the latest code of Kubernetes support in cockpit. Download the latest Code
    Refer https://github.com/cockpit-project/cockpit/blob/master/HACKING.md
- * execute the following commands in terminal to get the Kubernetes plugin working
-`mkdir -p ~/.local/share/cockpit;`
-`cd cockpit/pkg/kubernetes;`
-`ln -snf $PWD ~/.local/share/cockpit/kubernetes;`
+ * Now get Kubernetes going: https://github.com/cockpit-project/cockpit/blob/master/pkg/kubernetes/README.md
 
 ## Previous art:
 * [Kubernetes and Docker with Cloudforms Video](https://www.youtube.com/watch?v=NPVwOS9XOKY)
