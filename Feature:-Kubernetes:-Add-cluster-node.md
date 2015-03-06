@@ -51,7 +51,8 @@ Hermes:
 
 Design wireframes go here. Usually these live in the cockpit-design repo, and are linked here.
 
- * ...
+ * Add node button on dashboard wireframe: https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/kubernetes/dashboard.png
+ * *Wireframes incomplete*
 
 ### Prior art
 
