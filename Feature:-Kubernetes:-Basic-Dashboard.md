@@ -4,6 +4,9 @@ Basic dashboard to provide entry level overview of Kubernetes cluster.
 
  * This is the first page the user sees when interacting with Kubernetes.
  * Goal: Avoid overwhelming the user from the get go.
+ * Scope: Show the externally relevant parts of the cluster. The rest is implementation details, separate feature.
+   * Services
+   * Nodes
  * Scope: Limit the dashboard to answering basic questions:
    * "What is running on my cluster?" (ie: services)
    * "What is my cluster running on?" (ie: nodes)
