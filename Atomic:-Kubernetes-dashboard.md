@@ -42,6 +42,7 @@ Shortly following the above use cases, but lower priority.
 * Moved from above.
 * Ideally Atomic would come with Kubernetes and Docker enabled. It doesn't. Not cool.
 * If flannel networking doesn't work out of the box, minimal UI to configure.
+  * https://github.com/scollier/SATraining/blob/master/configFlannel.md
 * If shared storage doesn't work out of the box, minimal UI to configure.
 * Public IP address(es) of the cluster.
 
