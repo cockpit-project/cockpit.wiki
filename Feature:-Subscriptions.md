@@ -5,7 +5,7 @@ Subscribe a RHEL system to be able to receive OS updates (security and otherwise
 
 * Sarah is a developer, but got tossed the "sysadmin hat" at the 20 people IT company she works at. They are currently in the process to migrate their 3 servers from Windows 2012 to RHEL.
 
-* Kathy works as a sysadmin consultant for several different customers. At one of her customers she needs to set up a new machine with no connection to the internet. The machine can however talk to the local SAM server.
+* Kathy works as a sysadmin consultant for several different customers. At one of her customers she needs to set up two new machines with no connection to the internet. The machine can however talk to the local SAM server.
 
 ## Workflows:
 
@@ -20,7 +20,9 @@ She inputs her Customer Portal ID and password. The system is registered and a s
 She then goes on to install the next machines and repeats the steps there.
 
 **Kathy:**
-Installs RHEL from a USB stick and boots the machine up. After accessing the machine in a web browser. Kathy fires up the subscription UI and points it at the internal SAM server and attaches a self-service subscription using an activation key rather than her username and password.
+Installs RHEL from a USB stick and boots the first machine up. After accessing the machine in a web browser. Kathy fires up the subscription UI and points it at the internal SAM server and attaches a self-service subscription using an activation key rather than her username and password.
+
+When she tries to do the same on the second machine, the registration fails with an error message telling her that the server couldn't be reached. On checking the machine's network settings she quickly finds the error and corrects it. She navigates back to the subscriptions page, where the registration dialog retained her previous settings and she only has to enter her password again. The second attempt is successful.
 
 ## Design
 
@@ -35,9 +37,7 @@ Installs RHEL from a USB stick and boots the machine up. After accessing the mac
  * When loading the subscription page and Cockpit doesn't have information on the current subscription status, Cockpit calls the DBus ```check_status``` method, which in turn will trigger the update.
  * The system will be subscribed via ```subscription-manager register --auto-attach```, with parameters that the user can provide input for:
   * serverurl (optional)
-  * username and password or activationkey (mandatory)
-  * org (logically required in some cases, but not required by Cockpit)
-  * name (optional)
+  * username and password
  * For a subscribed system, Cockpit shows details from ```subscription-manager list``` output.
 
 ## Future Work or Out of Scope
