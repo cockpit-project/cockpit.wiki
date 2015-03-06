@@ -8,6 +8,7 @@ Basic dashboard to provide entry level overview of Kubernetes cluster.
  * Answers questions like:
    * "Why is my service not working?"
    * "What does my service consist of?"
+ * Trello: https://trello.com/c/MLjbwBVU/125-kubernetes-cluster-dashboard
 
 ### Stories
 
