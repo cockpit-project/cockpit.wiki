@@ -29,7 +29,7 @@ https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Add-cluster
 
 https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Deploy-application
 
-### D. List Services / Browse the cluster
+### D. Cluster Dashboard and Internal cluster view
 
 https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Dashboard
 https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Internal-View
