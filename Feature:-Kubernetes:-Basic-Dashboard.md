@@ -83,5 +83,6 @@ Other dashboard related workflows that start on the dashboard:
 
 Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
 
+ * Some design feedback happened here: https://github.com/cockpit-project/cockpit/issues/1687
  * ... (sign name)
  * ... (sign name) 
