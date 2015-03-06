@@ -17,14 +17,13 @@ Phillip wants to run application 'Poppler.io'. In order to meet regulatory requi
 
 Hermes and his engineering dept has been dabbling in Docker containers, but has noticed that orchestrating them across the network is lacking. He wants to discover how 'Kubernetes' running on Atomic can make this better. Hermes has no deep knowledge of Kubernetes, but Docker was seemed easy to discover hands-on, and wants to do the same here.
 
-## Basic Use Cases
-
-_Hopefully we'll turn these into workflows shortly._
+## Current Use Cases
 
 These have stable identifiers so they can be referred to from elsewhere.
 
-### A. ...
-* "Setup new Cluster": Moved below to later work, Kubernetes not ready to set up a working cluster
+### B. Add cluster machine
+
+https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Add-cluster-node
 
 ### B. Add/remove cluster machines
 * Configure machines so they are Kubernetes nodes for the given cluster
@@ -101,6 +100,9 @@ Shortly following the above use cases, but lower priority.
    * How do we access this?
  * Tweak replication controllers.
  * ... _Need better understanding of Kubernetes capabilities here_
+
+### Remove cluster machine
+ * This includes evicting pods and removing machine from cluster.
 
 ## Current Development of Kubernetes in cockpit:
  * To play with the latest code of Kubernetes support in cockpit. Download the latest Code
