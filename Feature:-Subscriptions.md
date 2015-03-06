@@ -26,7 +26,11 @@ When she tries to do the same on the second machine, the registration fails with
 
 ## Design
 
-[[[https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions.png | height=1000px]]](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions.png)
+[[[https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions.png | height=800px]]](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions.png)
+
+Error handling:
+
+[[[https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions-errors.png | height=400px]]](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions-errors.png)
 
 ## Implementation
 
