@@ -48,6 +48,7 @@ Hermes:
    * ```systemctl enable kubelet kube-proxy flanneld```
    * ```systemctl start kubelet kube-proxy flanneld```
  * It is currently out of scope to setup certificates, or security for the cluster: later work.
+ * Out of scope: Configuring backing mounts for persistent volume storage ...
  * We should be able to get the rough capacity information the Kubernetes wants in its JSON node definition: Memory, CPUs
  * To add a machine to the cluster the following JSON is needed:
    * https://github.com/cockpit-project/cockpit/blob/master/pkg/kubernetes/examples/node.json
