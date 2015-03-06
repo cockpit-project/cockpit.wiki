@@ -36,6 +36,7 @@ Hermes:
  * Assumption, definitions for applications are available.
    * Currently this is a JSON 'Items' format containing all the services and replication controllers involved.
  * Out of scope: Browsing for applications or searching for names in a registry. Later work.
+ * In kube version 12 or 13, namespaces much be created as objects, just like pods/service/rc before they can be used.
  * *Research incomplete*
 
 ### Wireframes
@@ -57,4 +58,5 @@ Links to screenshots or documentation of other places this problem has been solv
 Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
 
  * Note: in kube version 12 or 13, namespaces much be created as objects, just like pods/service/rc before they can be used. (Eric Paris)
+   * Thanks, added. (Stef)
  * ... (sign name) 
