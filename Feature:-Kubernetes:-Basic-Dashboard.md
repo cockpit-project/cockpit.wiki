@@ -12,6 +12,8 @@ Basic dashboard to provide entry level overview of Kubernetes cluster.
    * "What is my cluster running on?" (ie: nodes)
    * "What has gone wrong on my cluster?"
  * Scope: Although graphs will eventually be present on the dashboard, implementing them will be a separate feature.
+ * Trello: https://trello.com/c/MLjbwBVU/125-kubernetes-cluster-dashboard
+
 
 ### Stories
 
