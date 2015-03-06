@@ -79,6 +79,8 @@ Other dashboard related workflows that start on the dashboard:
 
 ![Wireframe](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/kubernetes/dashboard.png)
 
+ * Designs, HTML, Wireframes here: https://github.com/cockpit-project/cockpit-design/tree/master/kubernetes
+
 ### Feedback
 
 Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
