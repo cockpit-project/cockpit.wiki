@@ -8,7 +8,7 @@ Basic dashboard to provide entry level overview of Kubernetes cluster.
  * Answers questions like:
    * "Why is my service not working?"
    * "What does my service consist of?"
- * Trello: https://trello.com/c/MLjbwBVU/125-kubernetes-cluster-dashboard
+ * Trello: https://trello.com/c/qGiKArif/126-kubernetes-internal-view
 
 ### Stories
 
@@ -55,10 +55,13 @@ Hermes:
 ### Wireframes
 
  * Lots of issues outstanding, design shared with OpenShift.
+ * Initial wireframes: https://docs.google.com/a/redhat.com/presentation/d/1DjB_AUFh8AQLa7lUqNG6tSuKS_h7WNMqzZ6dXAztwlI/edit?pli=1#slide=id.g45defb563_2_25
 
 ![](https://github.com/cockpit-project/cockpit-design/blob/master/kubernetes/nested.png)
 
  * Clickable design: https://rawgit.com/cockpit-project/cockpit-design/master/kubernetes/nested.html
+ * Requirement: Visualize how things are connected via labels and selectors.
+ * Requirement: Show summary of one-off pods, kubernetes built-in services, etc.
  * *Wireframes incomplete*
 
 
