@@ -38,3 +38,69 @@ Examples:
  * https://github.com/cockpit-project/cockpit/wiki/Atomic:-Kubernetes-dashboard
  * https://github.com/cockpit-project/cockpit/wiki/Atomic:-OSTree-Update
 
+
+***
+
+# Feature: Design Page Template
+
+Feature summary here, one or two lines.
+
+### Notes
+
+ * Some points to set the stage.
+ * Links to terms, etc.
+ * Clarification of the feature title, if needed. Perhaps a broad scope.
+
+### Stories
+
+User stories, workflow that will drive design.
+
+**User stories:**
+
+**Sue** is a ... Sue works at ... Sue runs a ... Sue has a ... Sue needs to ...
+
+**Robert** is a ... Robert works at ... Robert runs a ... Robert has a ... Robert needs to ...
+
+
+### Workflows
+
+Add multiple workflows here, containing the steps for the various tasks that need to be accomplished via the new feature. Iterate on these steps.
+
+Everything included in this feature should have a workflow, even if some of the workflows have no steps for the user (ie: it just works).
+
+Robert:
+ * ...
+ * ...
+ * ...
+
+Sue:
+ * ...
+ * ...
+ * ...
+ * ...
+
+### Implementation Notes and Technical Limitations
+
+Here we place research about how the feature would be implemented.
+
+ * List commands, APIs, packages, files ...
+ * Link to other projects here, and stuff they are implementing to make this work.
+ * Outline the technical limitations of what is and isn't possible.
+ * Documentation of how people accomplished this before.
+
+### Wireframes
+
+Design wireframes go here. Usually these live in the cockpit-design repo, and are linked here.
+
+ * ...
+
+### Prior art
+
+Links to screenshots or documentation of other places this problem has been solved.
+
+### Feedback
+
+Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
+
+ * ... (sign name)
+ * ... (sign name) 
