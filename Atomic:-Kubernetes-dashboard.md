@@ -19,60 +19,20 @@ Hermes and his engineering dept has been dabbling in Docker containers, but has 
 
 ## Current Use Cases
 
-These have stable identifiers so they can be referred to from elsewhere.
+These already broken into features.
 
 ### B. Add cluster machine
 
 https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Add-cluster-node
 
-### B. Add/remove cluster machines
-* Configure machines so they are Kubernetes nodes for the given cluster
-  * Assumption: Machine has an appropriate OS, kubernetes, and version of cockpit installed.
-  * Requirements:
-    * Configure the cluster to add the machine
-    * Configure the machine to connect to the cluster
-  * Research
-    * ...
-  * Workflow
-    * ...
-  * Designs
-    * ...
-  * Trello: https://trello.com/c/SUOjupid/123-kubernetes-add-machine-to-cluster
-* Remove machines from the cluster, whether for maintenance or replacement.
-
 ### C. Deploy an application
-* Upload a file which describes the application (the namespace ,the services, replication controllers, and pods it consists of) and deploy it to the cluster.
-* Provide any further information necessary to bootstrap this application instance.
-** Provide namespace information
-* Move to a view where the state of the new services is apparent, to give feedback on the ongoing operation.
+
+https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Deploy-application
 
 ### D. List Services / Browse the cluster
- * High level list of services, nodes and their state
-   * Requirements
-     * High level overview of cluster. Minimal sumarized information
-     * Show list of nodes, and basic container load
-     * Dashboard is also the entry point to other cluster operations and views
-   * Workflow:
-     * Dashboard is first thing seen on the cluster
-     * List is of services is available
-       * Service info: Service name, Network endpoint, Namespace/Project, # of Containers, Summary of state
-     * List of nodes in the cluster
-       * Node info: Host name, # of containers running, Summary of state
-     * Clicking on service takes you to more detailed 'browse view' info about the service
-     * Clicking on a node takes you to detailed node info
-     * Hovering over the state summary shows more details
-     * User can click bring up 'Deploy application' UI (above)
-     * User can click bring up 'Add new node' UI
-   * Design: https://github.com/cockpit-project/cockpit-design/tree/master/kubernetes
-   * Trello: https://trello.com/c/MLjbwBVU/125-kubernetes-cluster-dashboard
- * Browse the state of services and their pods in the cluster.
-   * Requirement: Visualize how things are connected via labels and selectors.
-   * Requirement: Show summary of one-off pods, kubernetes built-in services, etc.
-   * Design:
-     * https://docs.google.com/a/redhat.com/presentation/d/1DjB_AUFh8AQLa7lUqNG6tSuKS_h7WNMqzZ6dXAztwlI/edit?pli=1#slide=id.g45defb563_2_25
-     * https://github.com/cockpit-project/cockpit-design/tree/master/kubernetes
-   * Trello: https://trello.com/c/qGiKArif/126-kubernetes-browse-view
- * Cluster dashboard graphs
+
+https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Dashboard
+https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Internal-View
 
 ## Later Use Cases
 
