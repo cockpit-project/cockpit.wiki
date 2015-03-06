@@ -53,6 +53,7 @@ Hermes:
  * To add a machine to the cluster the following JSON is needed:
    * https://github.com/cockpit-project/cockpit/blob/master/pkg/kubernetes/examples/node.json
    * To test run ```kubectl create -f node.json```
+ * https://github.com/scollier/SATraining/blob/master/configFlannel.md
 
 ### Wireframes
 
