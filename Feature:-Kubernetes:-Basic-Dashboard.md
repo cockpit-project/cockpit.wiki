@@ -103,5 +103,8 @@ Please give feedback on the above! This is the place where those not working on 
 
  * Some design feedback happened here: https://github.com/cockpit-project/cockpit/issues/1687
  * Remove scale up and scale down icons, just use spinner, as with starting (Stef, Subin, Jeff)
+ * We don't need to display '5 of 3' for scaling down (Jeff)
+   * Very rarely in this state, short period.
+   * Simplifies things
  * ... (sign name)
  * ... (sign name) 
