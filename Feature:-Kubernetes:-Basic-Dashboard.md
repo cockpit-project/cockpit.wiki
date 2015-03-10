@@ -80,6 +80,16 @@ Other dashboard related workflows that start on the dashboard:
    * Succeeded : means that all containers in the pod have voluntarily terminated with a container exit code of 0, and the system is not going to restart any of these containers.
    * Failed :  means that all containers in the pod have terminated, and at least one container has terminated in a failure (exited with a non-zero exit code or was stopped by the system).
    * Unknown : means that for some reason the state of the pod could not be obtained, typically due to an error in communicating with the host of the pod.
+ * Calculating number of containers in service listing.
+   * 'x of y' collapses to x if both identical
+   * Each of the pod states contributes the number of containers in pod to x or y as noted:
+     * Pending: y
+     * Running: x and y
+     * Succeeded: neither
+     * Failed: y
+     * Unknown: y
+ * For now number of containers in nodes listing, just running containers.
+ * Failed icon for node if node is completely down (health check failed).
 
 ### Wireframes
 
@@ -92,5 +102,6 @@ Other dashboard related workflows that start on the dashboard:
 Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
 
  * Some design feedback happened here: https://github.com/cockpit-project/cockpit/issues/1687
+ * Remove scale up and scale down icons, just use spinner, as with starting (Stef, Subin, Jeff)
  * ... (sign name)
  * ... (sign name) 
