@@ -47,6 +47,8 @@ Design wireframes go here. Usually these live in the cockpit-design repo, and ar
 
 ![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/kubernetes/deploy.png)
 
+ * https://github.com/cockpit-project/cockpit-design/tree/master/kubernetes
+
 ### Prior art
 
 Links to screenshots or documentation of other places this problem has been solved.
