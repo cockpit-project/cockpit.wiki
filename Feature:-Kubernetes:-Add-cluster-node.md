@@ -72,5 +72,6 @@ Please give feedback on the above! This is the place where those not working on 
 
  * If you are going to try to configure kubelet and kube-proxy, you make need to configure a networking controller as well (aka flannel on bare metal) (Eric Paris)
    * Thanks, added. Flannel seems to pull configuration from etcd. Does such configuration come by default? Part of cluster setup (separate workflow)? (Stef)
+ * Run cAdvisor on the node? (Federico)
 
  * ... (sign name) 
