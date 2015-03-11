@@ -44,7 +44,8 @@ Hermes:
 Design wireframes go here. Usually these live in the cockpit-design repo, and are linked here.
 
  * The 'Deploy' button is visible here: https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/kubernetes/dashboard.png
- * *Wireframes incomplete*
+
+![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/kubernetes/deploy.png)
 
 ### Prior art
 
