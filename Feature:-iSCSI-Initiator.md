@@ -6,6 +6,11 @@ Cockpit should allow people to configure the iSCSI initiator on the host.
  * Scope: This feature is only client side.
  * "iSCSI initiator" is the client side. "iSCSI target" is the server side.
 
+### Previous art
+ * [Windows Server 2012](https://youtu.be/84K-xYXFkzU?t=7m15s)
+ * [Anaconda](https://youtu.be/PjgsGX7Hby8)
+ * [vSphere](http://www.vladan.fr/how-to-connect-esx4-vsphere-to-openfiler-iscsi-nas/)
+
 ### Stories
 
 User stories, workflow that will drive design.
