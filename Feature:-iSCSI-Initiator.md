@@ -31,7 +31,7 @@ Robert:
  * He opens Cockpit, and goes to the iSCSI Initiator page
  * He enters the credentials (username and password) of the (on the SAN) freshly created CHAP user
  * He then enters the FQDN and port of the SAN portal, and clicks "Discover targets" to find the available LUNs
- * After finding the relevant LAN, he attaches it to the host
+ * After finding the relevant LUN, he attaches it to the host
  * Finally he configures the hypervisor to use the freshly attached LUN for storing and retrieving the VM images
 
 George:
