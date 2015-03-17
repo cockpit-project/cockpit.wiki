@@ -9,7 +9,7 @@ Cockpit should allow people to configure the iSCSI initiator on the host.
 ### Previous art
  * [Windows Server 2012](https://youtu.be/84K-xYXFkzU?t=7m15s)
  * [Anaconda](https://youtu.be/PjgsGX7Hby8)
- * [vSphere](http://www.vladan.fr/how-to-connect-esx4-vsphere-to-openfiler-iscsi-nas/)
+ * vSphere [screenshots](http://www.vladan.fr/how-to-connect-esx4-vsphere-to-openfiler-iscsi-nas/) and [video](https://youtu.be/THh2TsBqy5w)
  * [Starwind](http://krypted.com/mac-os-x/how-to-use-iscsi-on-mac-os-x/)
 
 ### Stories
