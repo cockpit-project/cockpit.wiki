@@ -32,6 +32,7 @@ https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Deploy-appl
 ### D. Cluster Dashboard and Internal cluster view
 
 https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Dashboard
+https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Graphs
 https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Internal-View
 
 ## Later Use Cases
