@@ -23,7 +23,7 @@ Hermes is exploring Kubernetes as a way to orchestrate containers. He has just s
 
 ### Implementation Notes and Technical Limitations
 
-...
+ * cAdvisor API now runs in kubelet, on same port 4194
 
 ### Wireframes
 
