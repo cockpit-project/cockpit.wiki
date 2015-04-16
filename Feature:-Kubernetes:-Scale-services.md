@@ -30,12 +30,15 @@ Hermes:
 
 ### Implementation Notes and Technical Limitations
 
-...
+ * For a given service we list the replication controllers that match the service's label.
+   * It is expected that if a replication controller matches to services, it will show up in the dialog for both services.
+ * The dialog lists their current spec number of replicas, not the status.
 
 ### Wireframes
 
-...
+[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/1f4baed6ca295e06dd92cd78951867a1a9222d91/kubernetes/scale.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/1f4baed6ca295e06dd92cd78951867a1a9222d91/kubernetes/scale.png)
 
+ * The button to show the above dialog is here: https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/kubernetes/dashboard.png
  * https://github.com/cockpit-project/cockpit-design/tree/master/kubernetes
 
 ### Prior art
@@ -46,4 +49,5 @@ Hermes:
 
 Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
 
+ * What is the a realistic maximum number of replicas we should limit users to. Obviously millions is broken ... so there is an upper limit. What should it be? We can be simple and arbitrary for now. (Stef)
  * ... (sign name) 
