@@ -1,8 +1,10 @@
-Scale services running on a Kubernetes cluster.
+Adjust services running on a Kubernetes cluster.
 
 ### Notes
 
  * In Kubernetes 'Replication Controllers' actually scale pods. In the mind of the user, they are scaling the service. This feature is written from the user's point of view.
+ * Adjusting the name label for the service is provided as a way to 'rename' a service so it shows up with a useful name on the dashboard.
+ * A full label editor is out of scope.
 
 ### Stories
 
@@ -26,17 +28,23 @@ Phillip:
  * Back in the services view, he sees the containers column reflecting the the new number of replicas and that containers are starting.
 
 Hermes:
- * Work flow as above.
+ * Hermes has deployed 3 instances of the same application to various namespaces.
+ * The dashboard screen is now repetitive.
+ * Hermes clicks the 'Adjust' icon button on a service
+ * A dialog pops up.
+ * Hermes gives the service a new name.
+ * Back on the dashboard, the service is displayed with a distinct name.
 
 ### Implementation Notes and Technical Limitations
 
  * For a given service we list the replication controllers that match the service's label.
    * It is expected that if a replication controller matches to services, it will show up in the dialog for both services.
- * The dialog lists their current spec number of replicas, not the status.
+ * The dialog lists their current ```spec.replicas``` not the ```status.replicas```
+ * The dialog provides a way to adjust the ```metadata.label.name```, which should also be used for display on the dashboard.
 
 ### Wireframes
 
-[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/1f4baed6ca295e06dd92cd78951867a1a9222d91/kubernetes/scale.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/1f4baed6ca295e06dd92cd78951867a1a9222d91/kubernetes/scale.png)
+[![](https://github.com/cockpit-project/cockpit-design/blob/50c88dcb77b3b953cdccc8b04c8a9f3a2e2ab664/kubernetes/scale.png)](https://github.com/cockpit-project/cockpit-design/blob/50c88dcb77b3b953cdccc8b04c8a9f3a2e2ab664/kubernetes/scale.png)
 
  * The button to show the above dialog is here: https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/kubernetes/dashboard.png
  * https://github.com/cockpit-project/cockpit-design/tree/master/kubernetes
