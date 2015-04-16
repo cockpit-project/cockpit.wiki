@@ -34,11 +34,13 @@ https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Adjust-serv
 
 https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Dashboard
 https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Graphs
-https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Internal-View
 
 ## Later Use Cases
 
 Shortly following the above use cases, but lower priority.
+
+### Internal view
+ * https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Internal-View
 
 ### Setup new cluster
 * Moved from above.
