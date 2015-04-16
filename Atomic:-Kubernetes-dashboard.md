@@ -28,7 +28,7 @@ https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Add-cluster
 ### C. Deploy an application
 
 https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Deploy-application
-https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Scale-services
+https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Adjust-service
 
 ### D. Cluster Dashboard and Internal cluster view
 
