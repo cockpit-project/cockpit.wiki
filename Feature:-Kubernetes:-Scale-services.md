@@ -50,4 +50,6 @@ Hermes:
 Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
 
  * What is the a realistic maximum number of replicas we should limit users to. Obviously millions is broken ... so there is an upper limit. What should it be? We can be simple and arbitrary for now. (Stef)
+ * Andreas pointed out that the 'Adjust Service' dialog should feel complete. Adding the editable Name label provides that. (Andreas, Stef)
+   * We don't need a full label editor for service yet (later feature), just providing a field to edit the service 'name' label puts the dialog in the correct context. (Stef)
  * ... (sign name) 
