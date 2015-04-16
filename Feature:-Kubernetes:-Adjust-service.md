@@ -41,6 +41,7 @@ Hermes:
    * It is expected that if a replication controller matches to services, it will show up in the dialog for both services.
  * The dialog lists their current ```spec.replicas``` not the ```status.replicas```
  * The dialog provides a way to adjust the ```metadata.label.name```, which should also be used for display on the dashboard.
+ * This makes use of the common check-to-edit pattern in Cockpit. See the machines "Dashboard"
 
 ### Wireframes
 
