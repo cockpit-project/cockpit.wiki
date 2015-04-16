@@ -90,6 +90,9 @@ Other dashboard related workflows that start on the dashboard:
      * Unknown: y
  * For now number of containers in nodes listing, just running containers.
  * Failed icon for node if node is completely down (health check failed).
+ * Icon implementation details:
+   * http://fortawesome.github.io/Font-Awesome/icon/exclamation-triangle/
+   * https://www.patternfly.org/widgets/#spinner
 
 ### Wireframes
 
