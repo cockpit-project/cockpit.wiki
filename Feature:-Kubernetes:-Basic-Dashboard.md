@@ -93,7 +93,7 @@ Other dashboard related workflows that start on the dashboard:
 
 ### Wireframes
 
-[![Wireframe](https://raw.githubusercontent.com/cockpit-project/cockpit-design/c94c0f57bc4a9b285715598a977c8b0a36e261a5/kubernetes/dashboard.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/c94c0f57bc4a9b285715598a977c8b0a36e261a5/kubernetes/dashboard.png)
+[![Wireframe](https://raw.githubusercontent.com/cockpit-project/cockpit-design/57141f00015bd2a79d3204f59eeeab05380d2f0c/kubernetes/dashboard.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/57141f00015bd2a79d3204f59eeeab05380d2f0c/kubernetes/dashboard.png)
 
  * Designs, HTML, Wireframes here: https://github.com/cockpit-project/cockpit-design/tree/master/kubernetes
 
