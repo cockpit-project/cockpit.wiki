@@ -49,7 +49,7 @@ Hermes:
 
 ### Wireframes
 
- ...
+[![Wireframe](https://raw.githubusercontent.com/cockpit-project/cockpit-design/7c7b9a8fa4c6e78adebbb87404c3e1c3634588b2/kubernetes/dashboard.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/7c7b9a8fa4c6e78adebbb87404c3e1c3634588b2/kubernetes/dashboard.png)
 
 ### Feedback
 
