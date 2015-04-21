@@ -60,3 +60,5 @@ Please give feedback on the above!
   * Good question. I have no idea what's planned there. (Andreas)
  * We need a button to 'check for updates'. There is no automatic update scheduling currently in rpm-ostree. It would be nice to also provide a ui to setup a systemd timer to check for updates on a regular basis.
  * Since rpm-ostree by default only keeps 2 deployments around (current, previous) we may want to optimize the design for that use case.
+ * It might be good to have some sort of indication of when the default deployment is not the booted deployment. Do we want to offer an option to update or rollback without reboot?
+ * 
