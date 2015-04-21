@@ -39,6 +39,12 @@ George:
  * He selects the previous update snapshot from Cockpit and reboots the VM.
  * Everything is back to normal.
 
+### Wireframe
+
+[![Wireframe](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-ostree.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-ostree.png)
+
+ * Designs, HTML, Wireframes here: https://github.com/cockpit-project/cockpit-design/tree/master/software-updates
+
 ### Feedback
 Please give feedback on the above!
 
