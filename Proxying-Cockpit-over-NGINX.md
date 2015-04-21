@@ -1,6 +1,6 @@
 ### Cockpit works on a web socket combined with http/https interface, Web Socket is used to deliver active content back and forth between client and server. But when a proxy sits in between, it needs to be configured likely.
 
-To configure Cockpit proxy over NGINX, create a server virtual block, here is a reference [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-server-blocks-virtual-hosts-on-ubuntu-14-04-lts). and add the following lines to it. This config would deliver specific set of work environments do read the description to change config to your custom needs.
+### To configure Cockpit proxy over NGINX, create a server virtual block, here is a reference [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-server-blocks-virtual-hosts-on-ubuntu-14-04-lts). and add the following lines to it. This config would deliver specific set of work environments, do read the description to change config to your custom needs.
 
 `
 map $http_upgrade $connection_upgrade {
