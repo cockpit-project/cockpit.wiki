@@ -58,3 +58,5 @@ Please give feedback on the above!
   * Fixed (Andreas)
  * Do we support multiple trees or only 1 previous version?  Just wondering if there are multiple, we'd want to consider George being able to look and find the previous tree easily vs. other trees. (Ju Lim)
   * Good question. I have no idea what's planned there. (Andreas)
+ * We need a button to 'check for updates'. There is no automatic update scheduling currently in rpm-ostree. It would be nice to also provide a ui to setup a systemd timer to check for updates on a regular basis.
+ * Since rpm-ostree by default only keeps 2 deployments around (current, previous) we may want to optimize the design for that use case.
