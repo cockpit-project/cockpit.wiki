@@ -21,12 +21,12 @@ _This section is incomplete..._
 * Fill out defaults where possible, for example name of a container, network bond, container etc.
 * Put the fields that are required closer to the top
 * Validate based on a set of conditions linked to their respective fields, for example:
-  * Some action needs to be taken, for example: _check at least one of the boxes_
+  * Some action needs to be taken, for example: _choose at least one disk_
   * Invalid characters in a field
 * Check for errors on form submit
 * Show error messages directly below the input fields
 * Messages should be as specific as possible and offer solutions if possible
-  * Example: _character "@" in "user@cockpit" not allowed, you could use "user\_at\_cockpit"_ instead
+  * Example: _character "@" in "user@cockpit" not allowed, you could use "user\_at\_cockpit" instead_
 * Avoid reflow: use `visibility: hidden` to hide errors once a field linked to its condition has changed
 * Remove the error for the condition on next submit, re-check
 
