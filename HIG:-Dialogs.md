@@ -20,6 +20,8 @@ _This section is incomplete..._
 * Replace the invalid characters with empty characters without showing error messages. _(To be determined)_
 * Show error(notification) message when some action needs to be taken, for example: user should check at least one checkbox to finish the dialog. _(To be determined)_
 
+### Input validation
+
 * Show error messages directly below the input fields.
 * Fill out defaults where possible, for example name of a container, network bond, container etc.
 * Put the fields that are required closer to the top
