@@ -24,6 +24,8 @@ _This section is incomplete..._
 * If the operation completes successfully, the dialog is closed.
 * General (non-validation) errors are displayed in a patternfly alert above the dialog buttons, the dialog remains open, and controls become enabled again.
 
+Conceptually some dialogs begin a long running 'job' or 'task' (like Formatting a disk). The dialog's operation is considered comtplete once that job is created and displayed appropriately (usually in other UI).
+
 ### Input validation
 
 * Fill out defaults where possible, for example name of a container, network bond, container etc.
