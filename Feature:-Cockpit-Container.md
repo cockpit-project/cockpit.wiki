@@ -11,7 +11,8 @@
 
 *General brainstorming area ... broken out into specifics below*
 
- * ... (sign name)
+ * What about dependencies, such as NetworkManager?  They might not be installed, so we might need a basic UI for installing our dependencies. "In order to manage the network configuration of this machine, I need your permission to install some packages.  [Make it so.]" (mvollmer)
+
  * ... (sign name)
 
 ### Deploying the Bridge
