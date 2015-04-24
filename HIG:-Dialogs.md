@@ -30,5 +30,9 @@ _This section is incomplete..._
 * Avoid reflow: use `visibility: hidden` to hide errors once a field linked to its condition has changed
 * Remove the error for the condition on next submit, re-check
 
+### Example
+
+[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/5a0a470f9267aa99f8102c02280332a8dd3e2cae/kubernetes/scale.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/5a0a470f9267aa99f8102c02280332a8dd3e2cae/kubernetes/scale.png)
+
 ### See also
 https://www.patternfly.org/wikis/patterns/pattern-development/draft-patterns/forms/#validation
