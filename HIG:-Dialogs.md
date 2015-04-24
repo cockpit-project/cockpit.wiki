@@ -22,7 +22,7 @@ _This section is incomplete..._
 * While operation is happening, everything in the dialog is disabled, except the Cancel button
 * Clicking the cancel button during the operation cancels both the operation and closes the dialog.
 * If the operation completes successfully, the dialog is closed.
-* General (non-validation) errors are displayed in an alert above the dialog buttons, the dialog remains open, and controls become enabled again.
+* General (non-validation) errors are displayed in a patternfly alert above the dialog buttons, the dialog remains open, and controls become enabled again.
 
 ### Input validation
 
