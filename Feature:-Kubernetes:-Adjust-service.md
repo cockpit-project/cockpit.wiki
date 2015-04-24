@@ -45,7 +45,7 @@ Hermes:
 
 ### Wireframes
 
-[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/50c88dcb77b3b953cdccc8b04c8a9f3a2e2ab664/kubernetes/scale.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/50c88dcb77b3b953cdccc8b04c8a9f3a2e2ab664/kubernetes/scale.png)
+[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/5a0a470f9267aa99f8102c02280332a8dd3e2cae/kubernetes/scale.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/5a0a470f9267aa99f8102c02280332a8dd3e2cae/kubernetes/scale.png)
 
  * The button to show the above dialog is here: https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/kubernetes/dashboard.png
  * https://github.com/cockpit-project/cockpit-design/tree/master/kubernetes
