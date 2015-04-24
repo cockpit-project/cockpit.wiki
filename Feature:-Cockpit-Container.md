@@ -11,9 +11,7 @@
 
 *General brainstorming area ... broken out into specifics below*
 
- * What about dependencies, such as NetworkManager?  They might not be installed, so we might need a basic UI for installing our dependencies. "In order to manage the network configuration of this machine, I need your permission to install some packages.  [Make it so.]" (mvollmer)
-
- * Ultimately, the browser might be the component that downloads the missing UI resources from the general Internet.  Think of a stock Cockpit in Fedora 22.  People might expect it to have the same features as Cockpit-in-a-container. (mvollmer).
+ * Ultimately, the browser might be the component that downloads the missing UI resources from the general Internet. (mvollmer).
 
 ### Deploying the Bridge
 
