@@ -16,11 +16,15 @@ _This section is incomplete..._
   2. If there is only one input field, pressing Enter key behaves the same as clicking primary button.
   3. If there are more than one input field, pressing Enter key moves the focus from the previous input field to the next one sequentially. When the last input field gets Enter key stroke, it behaves the same as clicking primary button. 
 * Support Tab key for all interactive elements, the sequence of tab indices should be determined according to the positions of the elements, from top to bottom, from left to right. 
-* Show error messages below the input fields. _(To be determined)_
 * Show error messages if there are invalid characters inside the input fields, indicating the last invalid character in the error message. _(To be determined)_
 * Replace the invalid characters with empty characters without showing error messages. _(To be determined)_
 * Show error(notification) message when some action needs to be taken, for example: user should check at least one checkbox to finish the dialog. _(To be determined)_
-* ...
+
+* Show error messages directly below the input fields.
+* Fill out defaults where possible, for example name of a container, network bond, container etc.
+* Put the fields that are required closer to the top
+* Check for errors on form submit
+* Remove the error for the field if the input have changed and check again on submit
 
 _This section is incomplete..._
 
