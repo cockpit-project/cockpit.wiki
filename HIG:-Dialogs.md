@@ -22,10 +22,11 @@ _This section is incomplete..._
 
 ### Input validation
 
-* Show error messages directly below the input fields.
 * Fill out defaults where possible, for example name of a container, network bond, container etc.
 * Put the fields that are required closer to the top
+* Validate based on a set of conditions linked to their respective fields
 * Check for errors on form submit
+* Show error messages directly below the input fields.
 * Remove the error for the field if the input have changed and check again on submit
 
 _This section is incomplete..._
