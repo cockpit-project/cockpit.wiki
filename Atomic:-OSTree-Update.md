@@ -41,7 +41,7 @@ George:
 
 ### Wireframe
 
-[![Wireframe](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-ostree.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-ostree.png)
+[![Wireframe](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-ostree.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-ostree-v2.png)
 
  * Designs, HTML, Wireframes here: https://github.com/cockpit-project/cockpit-design/tree/master/software-updates
 
@@ -59,6 +59,8 @@ Please give feedback on the above!
  * Do we support multiple trees or only 1 previous version?  Just wondering if there are multiple, we'd want to consider George being able to look and find the previous tree easily vs. other trees. (Ju Lim)
   * Good question. I have no idea what's planned there. (Andreas)
  * We need a button to 'check for updates'. There is no automatic update scheduling currently in rpm-ostree. It would be nice to also provide a ui to setup a systemd timer to check for updates on a regular basis.
+  * fixed in the new version of the mockups
  * Since rpm-ostree by default only keeps 2 deployments around (current, previous) we may want to optimize the design for that use case.
+  * fixed in the new version of the mockups
  * It might be good to have some sort of indication of when the default deployment is not the booted deployment. Do we want to offer an option to update or rollback without reboot?
  * 
