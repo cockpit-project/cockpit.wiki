@@ -49,3 +49,9 @@ How to make releases.
  * Ensure that all target platforms are selected. (Include Rawhide builds, since the COPR will make them available to end-users more quickly as well as carrying the latest SELinux policy).
  * Paste the link to the SRPM into the textarea.
  * Click "Build"
+
+### Updating a Javascript Dependency
+ * Not for the faint of heart ... javascript dependencies are notorious for not having stable API. Dragons etc...
+ * Update the version number in ```tools/bower.json``` 
+ * Run 'make update-lib'
+ * Use git commands to examine what changed, make sure it matches expectations, and turn it into a pull request.
