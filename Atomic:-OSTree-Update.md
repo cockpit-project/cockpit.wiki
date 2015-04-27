@@ -63,4 +63,4 @@ Please give feedback on the above!
  * Since rpm-ostree by default only keeps 2 deployments around (current, previous) we may want to optimize the design for that use case.
   * fixed in the new version of the mockups
  * It might be good to have some sort of indication of when the default deployment is not the booted deployment. Do we want to offer an option to update or rollback without reboot?
- * 
+ * Future: Expose signatures in the UI somehow?
