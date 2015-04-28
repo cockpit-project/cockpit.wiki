@@ -5,4 +5,4 @@ Completed feature pages. There's massive amounts of work on Cockpit that is not 
 
 ### Kubernetes
 
-[Deploy application](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Deploy-application)
+ * [Deploy application](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Deploy-application)
