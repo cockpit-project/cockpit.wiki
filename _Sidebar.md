@@ -12,7 +12,7 @@
 
 **Features**
  * [Open](Features)
- * [Done](FeaturesDone)
+ * [Done](Done-Features)
  * [Template](New-Features)
 
 [**Mainenance**](https://github.com/cockpit-project/cockpit/wiki/Maintenance)
