@@ -1,0 +1,23 @@
+List of open features either being planned or worked on.
+
+ * [Cockpit Container](https://github.com/cockpit-project/cockpit/wiki/Feature:-Cockpit-Container)
+ * [Initial Setup](Initial-setup)
+ * [iSCSI Initiator](https://github.com/cockpit-project/cockpit/wiki/Feature:-iSCSI-Initiator)
+
+### Atomic
+
+ * [Adding a second machine](Adding-a-second-machine)
+ * [Docker Storage](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Docker-Storage)
+ * [OSTree Update](https://github.com/cockpit-project/cockpit/wiki/Atomic:-OSTree-Update)
+ * [Performance Data](performance-data)
+ * [Resource Controls](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Resource-Controls)
+ * [Subscriptions](https://github.com/cockpit-project/cockpit/wiki/Feature:-Subscriptions)
+
+### Kubernetes
+
+ * [Add Cluster Node](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Add-cluster-node)
+ * [Adjust Service](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Adjust-service)
+ * [Application Entities](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Application-Entities)
+ * [Basic Dashboard](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Dashboard)
+ * [Basic Graphs](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Graphs)
+ * [Internal View](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Internal-View)
