@@ -55,3 +55,5 @@ How to make releases.
  * Update the version number in ```tools/bower.json``` 
  * Run 'make update-lib'
  * Use git commands to examine what changed, make sure it matches expectations, and turn it into a pull request.
+
+[Merging Pull Requests](How-@mvollmer-merges-pull-requests)
