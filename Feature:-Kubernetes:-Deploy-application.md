@@ -37,7 +37,6 @@ Hermes:
    * Currently this is a JSON 'Items' format containing all the services and replication controllers involved.
  * Out of scope: Browsing for applications or searching for names in a registry. Later work.
  * In kube version 12 or 13, namespaces much be created as objects, just like pods/service/rc before they can be used.
- * *Research incomplete*
 
 ### Wireframes
 
