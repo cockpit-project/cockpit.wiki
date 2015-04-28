@@ -1,18 +1,18 @@
-[Home](https://github.com/cockpit-project/cockpit/wiki)
+[**Home**](https://github.com/cockpit-project/cockpit/wiki)
 
-[About](About)
+[**About**](About)
 
-[Contributing](Contributing)
+[**Contributing**](Contributing)
  * [Coding Guidelines](Cockpit-Coding-Guidelines)
  * [Workflow](Workflow)
 
-Design Guidelines
+**Design Guidelines**
  * [Dialogs](https://github.com/cockpit-project/cockpit/wiki/HIG:-Dialogs)
  * [Grammar](https://github.com/cockpit-project/cockpit/wiki/Grammar)
 
-Features
+**Features**
  * [Open](Features)
  * [Done](FeaturesDone)
  * [Template](New-Features)
 
-[Mainenance](https://github.com/cockpit-project/cockpit/wiki/Maintenance)
+[**Mainenance**](https://github.com/cockpit-project/cockpit/wiki/Maintenance)
