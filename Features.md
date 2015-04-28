@@ -1,4 +1,4 @@
-List of open features either being planned or worked on.
+Feature pages currently being planned or code in progress. Cockpit does design driven development, and feature pages are where things are designed, scoped and planned out. Use the [feature template](NewFeature) to create a new feature page, and then link it here.
 
  * [Cockpit Container](https://github.com/cockpit-project/cockpit/wiki/Feature:-Cockpit-Container)
  * [Initial Setup](Initial-setup)
