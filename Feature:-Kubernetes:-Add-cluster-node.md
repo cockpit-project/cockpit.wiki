@@ -61,7 +61,7 @@ Design wireframes go here. Usually these live in the cockpit-design repo, and ar
 
  * Add node button on dashboard wireframe: https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/kubernetes/dashboard.png
 
-[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/77163d3015c5e92386c514e9c19b45ef791cc706/kubernetes/node.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/77163d3015c5e92386c514e9c19b45ef791cc706/kubernetes/node.png)
+[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/d51b42b90497b35b6a4e19ec85060610a813e0e4/kubernetes/node.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/d51b42b90497b35b6a4e19ec85060610a813e0e4/kubernetes/node.png)
 
 ### Prior art
 
