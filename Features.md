@@ -20,4 +20,5 @@ Feature pages currently being planned or code in progress. Cockpit does design d
  * [Application Entities](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Application-Entities)
  * [Basic Dashboard](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Dashboard)
  * [Basic Graphs](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Graphs)
- * [Internal View](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Internal-View)
+ * [Containers View](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Containers-View)
+ * [Plumbing View](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Plumbing-View)
