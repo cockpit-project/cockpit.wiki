@@ -41,7 +41,7 @@ Phillip:
 
 ### Wireframes
 
-[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/8bf3762bff75d84240781b0ca00390e44b09dd08/kubernetes/appentity.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/8bf3762bff75d84240781b0ca00390e44b09dd08/kubernetes/appentity.png)
+[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/fc1bb51d0d164177096faff2872d57fe84c64a71/kubernetes/appentity.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/fc1bb51d0d164177096faff2872d57fe84c64a71/kubernetes/appentity.png)
 
 *Wireframes incomplete*
 
