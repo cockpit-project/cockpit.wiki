@@ -45,8 +45,7 @@ Hermes:
 
 ### Wireframes
 
-* Wireframes incomplete *
-
+[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/6d82f27ef173bb8e0b6839a9fb1a42cba14b108e/kubernetes/pods.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/6d82f27ef173bb8e0b6839a9fb1a42cba14b108e/kubernetes/pods.png)
 
 ### Feedback
 
