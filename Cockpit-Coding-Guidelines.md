@@ -121,6 +121,7 @@ define([
 
     return module;
 });
+```
 
 As a general rule: Modules that return API (as above) should avoid global side-effects. And modules that have global side-effects should not return or define API. 
 
