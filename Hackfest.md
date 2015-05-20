@@ -3,18 +3,18 @@
 http://cockpit-project.org
 
 You need:
- * Fedora 21 or rawhide
+ * Fedora 22 or rawhide
  * For Fedora 21 install this COPR: https://copr.fedoraproject.org/coprs/sgallagh/cockpit-preview/
    * ```yum install dnf dnf-plugins-core```
    * ```dnf copr enable sgallagh/cockpit-preview```
  * ```yum install cockpit``` or ```yum update cockpit```
-   * Maybe: ```yum remove cockpit*```
+ * ```systemctl enable cockpit.socket```
 
- * One time after installation: `systemctl start pmcd`  (workaround for bug)
+ * One time after installation, to run immediately: `systemctl start cockpit`
 
  * Login as "root" or as a user in "wheel"
    
-Handy links to get started:
+Handy links to get started hacking:
  * http://stef.thewalter.net/creating-plugins-for-the-cockpit-user-interface.html
  * http://stef.thewalter.net/using-dbus-from-javascript-in-cockpit.html
  * http://stef.thewalter.net/ideals-of-cockpit.html
