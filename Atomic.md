@@ -17,6 +17,7 @@ or:
 
  * Run the following command: ``` $ atomic run cockpit/ws ```
  * Access cockpit on port *9090* with a web browser.
+ * Use your atomic system user and password to log in. Usually this is ```fedora``` or sometimes ```cloud-user```.
 
 ## Known limitations
 
