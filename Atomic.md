@@ -15,7 +15,7 @@ or:
 
 **Run the Cockpit Webservice privileged container on your Atomic system.**
 
- * Run the following command: ``` $ atomic run cockpit/ws ```
+ * Run the following command: ``` $ sudo atomic run cockpit/ws ```
  * Access cockpit on port *9090* with a web browser.
  * Use your atomic system user and password to log in. Usually this is ```fedora``` or sometimes ```cloud-user```.
 
