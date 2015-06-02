@@ -113,5 +113,10 @@ Links to screenshots or documentation of other places this problem has been solv
 
 Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
 
- * ... (sign name) 
- * ... (sign name) 
+ * I think creating custom daemons is a bit of a workaround, it would be better to extend systemd to generate unit files as necessary. (Dominik Perpeet)
+ * Patternfly does support selecting multiple items from a list, see https://www.patternfly.org/widgets/#bootstrap-select (Dominik Perpeet)
+ * I don't think we've used vala in Cockpit yet. Our active set of languages consists of C, JavaScript, CSS/HTML and Python (see [wiki on coding guidelines](https://github.com/cockpit-project/cockpit/wiki/Cockpit-Coding-Guidelines)). If you have a good reason to pick something else, that is fine. (Dominik Perpeet)
+ * The user stories mostly center on creating timers, except for Bruce, who looks at timer summary page. Would it be worth adding a story about timer modification? What's the behavior if the user changes a running timer? Which modifications require special care? (Dominik Perpeet)
+ * Will service units with X-COCKPIT-TIMER attribute be deleted when they aren't needed anymore? What about possible user modifications? Do they matter, does it happen? (Dominik Perpeet)
+ * You said "We are limited by systemd capabilities" - which limits are you referring to? (Dominik Perpeet)
+ * It is good to sort out the UI / workflows first, this should identify early if something's wrong or missing in the design. (Dominik Perpeet)
