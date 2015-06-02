@@ -50,11 +50,31 @@ Bruce:
 
  * Timers running commands will be implemented using one .service unit and one .timer unit
  * .service unit created by cockpit will have X-COCKPIT-TIMER attribute set to true
- * We are limited by systemd capabilities (which are extensive)
+ * We are limited by systemd capabilities
  * We will need to create D-Bus API for creating and modifying timers.
 
 **D-Bus API**
 
+Method to create unit - here you specify name, and key-val pairs of config info.
+maybe this:
+
+            sa{sa{ss}}
+            |  |  ||
+          Name |  |Value
+     Section name |
+                 Key
+
+Method to modify unit:
+
+    sa{sa{ss}}
+
+Types are same as in previous. Empty value strings mean: delete this parameter.
+
+Question: What to implement this in? Is vala OK?
+
+This service will be D-Bus activated and will exit after first method call or timeout (1 minute?).
+
+Bus name: How about org.cockpit-project.SystemdUnit1
 
 ### Wireframes
 
@@ -73,11 +93,11 @@ Creation dialog:
 
 ### Implementation steps
 
-* Now I'm working on creation dialog (GUI only)
-* Next step is designing and implementing D-Bus API
-* Implement action on create button press
-* Next is edit button
-* Then page which shows up when you click on timer
+1. Now I'm working on creation dialog (GUI only)
+1. Next step is designing and implementing D-Bus API
+1. Implement action on create button press
+1. Next is edit button
+1. Then page which shows up when you click on timer
     * This page should show: .timer journal, .service journal and information which you input into creation dialog
 
 ### Prior art
