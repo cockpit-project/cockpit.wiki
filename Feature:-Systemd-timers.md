@@ -52,7 +52,9 @@ Bruce:
  * .service unit created by cockpit will have X-COCKPIT-TIMER attribute set to true
  * We are limited by systemd capabilities (which are extensive)
  * We will need to create D-Bus API for creating and modifying timers.
- * 
+
+**D-Bus API**
+
 
 ### Wireframes
 
@@ -68,6 +70,15 @@ Timer overview:
 
 Creation dialog:
 ![Creation](http://blog.skorepa.info/images/timers_cur_state.png)
+
+### Implementation steps
+
+* Now I'm working on creation dialog (GUI only)
+* Next step is designing and implementing D-Bus API
+* Implement action on create button press
+* Next is edit button
+* Then page which shows up when you click on timer
+    * This page should show: .timer journal, .service journal and information which you input into creation dialog
 
 ### Prior art
 
