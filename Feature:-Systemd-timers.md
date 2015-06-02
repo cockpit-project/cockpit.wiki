@@ -96,7 +96,8 @@ Creation dialog:
 1. Now I'm working on creation dialog (GUI only)
 1. Next step is designing and implementing D-Bus API
 1. Implement action on create button press
-1. Next is edit button
+1. Next is edit button -- dialog and action.
+    * This can reuse previous steps.
 1. Then page which shows up when you click on timer
     * This page should show: .timer journal, .service journal and information which you input into creation dialog
 
