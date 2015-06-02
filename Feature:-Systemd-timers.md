@@ -91,6 +91,8 @@ Timer overview:
 Creation dialog:
 ![Creation](http://blog.skorepa.info/images/timers_cur_state.png)
 
+![Flow](http://blog.skorepa.info/images/timer-flow.png)
+
 ### Implementation steps
 
 1. Now I'm working on creation dialog (GUI only)
