@@ -91,7 +91,7 @@ Timer overview:
 Creation dialog:
 ![Creation](http://blog.skorepa.info/images/timers_cur_state.png)
 
-![Flow](http://blog.skorepa.info/images/timer-flow.png)
+[![Flow](http://blog.skorepa.info/images/timer-flow.png)](http://blog.skorepa.info/images/timer-flow.png)
 
 ### Implementation steps
 
