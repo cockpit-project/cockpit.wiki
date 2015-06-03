@@ -71,6 +71,7 @@ Method to modify unit:
 Types are same as in previous. Empty value strings mean: delete this parameter.
 
 Question: What to implement this in? Is vala OK?
+ * A: I don't think we would want to gain another dependency. In general we should be calling systemd APIs from javascript to create these units. If that is not possible, then it's acceptable to create the files directly from javascript. (Stef Walter)
 
 This service will be D-Bus activated and will exit after first method call or timeout (1 minute?).
 
@@ -119,6 +120,7 @@ Please give feedback on the above! This is the place where those not working on 
      * That's not good for 200 items. I created work-around for this. (See updated flow picture)
  * I don't think we've used vala in Cockpit yet. Our active set of languages consists of C, JavaScript, CSS/HTML and Python (see [wiki on coding guidelines](https://github.com/cockpit-project/cockpit/wiki/Cockpit-Coding-Guidelines)). If you have a good reason to pick something else, that is fine. (Dominik Perpeet)
      * Reasons for using vala are **1.** It's temporary workaround **2.** It generates C(GObject) so it's code generator. **3.** It's really easy to create D-Bus services in it (you just create class annotate it and you're done)
+     * I don't understand why we need to make another DBus service besides systemd. In general we should be interacting with system services from the javascript in the browser. (Stef)
  * The user stories mostly center on creating timers, except for Bruce, who looks at timer summary page. Would it be worth adding a story about timer modification? What's the behavior if the user changes a running timer? Which modifications require special care? (Dominik Perpeet)
     * This part is handled by systemd.
     * I don't think that modifications require special case
