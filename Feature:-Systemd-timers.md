@@ -116,6 +116,7 @@ Please give feedback on the above! This is the place where those not working on 
  * I think creating custom daemons is a bit of a workaround, it would be better to extend systemd to generate unit files as necessary. (Dominik Perpeet)
      * I agree. I sent email to systemd-devel mailing list.
  * Patternfly does support selecting multiple items from a list, see https://www.patternfly.org/widgets/#bootstrap-select (Dominik Perpeet)
+     * That's not good for 200 items. I created work-around for this. (See updated flow picture)
  * I don't think we've used vala in Cockpit yet. Our active set of languages consists of C, JavaScript, CSS/HTML and Python (see [wiki on coding guidelines](https://github.com/cockpit-project/cockpit/wiki/Cockpit-Coding-Guidelines)). If you have a good reason to pick something else, that is fine. (Dominik Perpeet)
      * Reasons for using vala are **1.** It's temporary workaround **2.** It generates C(GObject) so it's code generator. **3.** It's really easy to create D-Bus services in it (you just create class annotate it and you're done)
  * The user stories mostly center on creating timers, except for Bruce, who looks at timer summary page. Would it be worth adding a story about timer modification? What's the behavior if the user changes a running timer? Which modifications require special care? (Dominik Perpeet)
