@@ -132,3 +132,4 @@ Please give feedback on the above! This is the place where those not working on 
  * The stories are a bit brief. Who are Phillip, Jan, Gregory and Bruce? Why are they carrying out these tasks and what is their end goal? How does this part fit in to a bigger story? (Andreas Nilsson)
  * Since the focus on Cockpit is on servers, does it make sense to have WakeSystem in there, or is that more of a laptop thing? (Andreas Nilsson)
      * I agree that it isn't really necessary for servers. Maybe cockpit on RaspberryPI 2?
+      * But would you suspend a Raspberry? It eats very little power regardless, and doesn't have support for Wake on LAN.
