@@ -16,9 +16,9 @@ He wants to run custom daily cleanups every day (delete files of non-premium use
 
 Wants to generate summaries: every hour, day, week, month, year. He does it by running custom commands. His commands work a lot with /tmp and he doesn't want to pollute it. It's also crucial that his commands are run even if his server is not running at specified time.
 
-**Jan**
+**Jan** wants to run application which is not really crucial for his work so he doesn't want it to slow down boot process.
 
-Wants to run existing unit one hour after system start.
+He wants to run existing unit one hour after system start.
 
 **Bruce**
 
