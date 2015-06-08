@@ -22,7 +22,8 @@ He wants to run existing unit one hour after system start.
 
 **Bruce** is curious how system works under the hood so he wants to monitor when default system timers are run.
 
-**Alfred** wants to run weekly backups because it's easy to forget running it by hand.
+**Alfred** works as a system administrator at a small startup. They have a file server where everyone in the company stores all the code for their upcoming product, as well as presentations, important documents and other data for the project. At his last employer, they once lost an entire month of project data due to a hard drive failure. Alfred wants to avoid this happening again, so he wants to make a backup of the file servers data every night.
+
 
 ### Workflows
 
