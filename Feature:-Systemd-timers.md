@@ -24,6 +24,7 @@ He wants to run existing unit one hour after system start.
 
 Wants to monitor when dnf generates cache
 
+**Alfred** wants to run weekly backups because it's easy to forget running it by hand.
 
 ### Workflows
 
@@ -45,6 +46,9 @@ Jan:
 
 Bruce:
  * Looks at timer summary page
+
+Alfred:
+ * Creates timer running command once a week
 
 ### Implementation Notes and Technical Limitations
 
