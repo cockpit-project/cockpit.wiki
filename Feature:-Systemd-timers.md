@@ -47,7 +47,7 @@ Bruce:
  * Looks at timer summary page
 
 Alfred:
- * Creates timer running command once a week
+ * Creates timer running command every day
 
 ### Implementation Notes and Technical Limitations
 
