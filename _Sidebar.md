@@ -15,4 +15,4 @@
  * [Done](Done-Features)
  * [Template](New-Features)
 
-[**Mainenance**](https://github.com/cockpit-project/cockpit/wiki/Maintenance)
+[**Maintenance**](https://github.com/cockpit-project/cockpit/wiki/Maintenance)
