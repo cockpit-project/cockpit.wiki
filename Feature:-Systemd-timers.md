@@ -20,9 +20,7 @@ Wants to generate summaries: every hour, day, week, month, year. He does it by r
 
 He wants to run existing unit one hour after system start.
 
-**Bruce**
-
-Wants to monitor when dnf generates cache
+**Bruce** is curious how system works under the hood so he wants to monitor when default system timers are run.
 
 **Alfred** wants to run weekly backups because it's easy to forget running it by hand.
 
