@@ -41,5 +41,4 @@ No wireframes yet.
 
 Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
 
- * ... (sign name)
- * ... (sign name) 
+ * It's usually not only one, but several NTP servers for redundancy and accuracy - andreasn
