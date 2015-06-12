@@ -1,0 +1,43 @@
+Configure which NTP servers the the local machine will sync its time with.
+
+### Notes
+
+ * The admin should be able to change the NTP server used for time syncing.
+ * Cockpit can already enable/disable NTP.
+ * Our current NTP features are all timedated based. Configuring non-systemd related time syncing is out of scope.
+ * Configuring an NTP server is out of scope.
+ * Checking or otherwise validating servers is out of scope.
+
+### Stories
+
+**Sue** is an admin at a law firm. She maintains several servers. It is against company policy that these servers connect to machines outside the firewall. Sue needs to configure the servers to use a local NTP server.
+
+### Workflows
+
+Sue:
+ * Logs into Cockpit
+ * Chooses the server in question
+ * On the server main page, brings up a dialog with NTP settings
+ * She types the address of the local NTP server, and saves her changes.
+
+### Implementation Notes and Technical Limitations
+
+ * Our current server page in general is systemd based. The NTP stuff should follow that lead.
+   * Someone could step up and make a non-systemd based server page, but that's out of scope.
+ * ```man timesyncd.conf```
+ * Suggest placing files in ```/etc/systemd/timesyncd.conf.d/*.conf``` as a way to perform configuration.
+
+### Wireframes
+
+No wireframes yet.
+
+### Prior art
+
+Links to screenshots or documentation of other places this problem has been solved.
+
+### Feedback
+
+Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
+
+ * ... (sign name)
+ * ... (sign name) 
