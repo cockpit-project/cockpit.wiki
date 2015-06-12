@@ -33,7 +33,9 @@ No wireframes yet.
 
 ### Prior art
 
-Links to screenshots or documentation of other places this problem has been solved.
+vSphere: http://www.packet6.com/wp-content/uploads/2014/06/04-vsphere-ntp-servers.png
+CentOS5: http://www.centos.org/docs/5/html/Deployment_Guide-en-US/images/rhl-common/dateconfig/date-time-ntp.png
+Windows: http://www.satsignal.eu/ntp/ntp-setup-H1.png
 
 ### Feedback
 
