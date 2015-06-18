@@ -29,3 +29,4 @@
   * Priority:low
  * Needs-discussion status
  * Split up into status (needsdesign, needswork etc.) and type (patternfly, ui-fixes, bug, enhancement etc.)
+ * OS labels: RHEL, Atomic, Fedora, CentOS
