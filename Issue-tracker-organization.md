@@ -23,5 +23,8 @@
 
 ## Suggested labels brainstorm
  * One for each category System, Network, Storage, Containers etc.
- * Priorities
+ * Priorities apart from "priority"
+  * Priority:high
+  * Priority:medium
+  * Priority:low
  * Needs-discussion
