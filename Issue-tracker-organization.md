@@ -2,7 +2,7 @@
  * [Docker](https://github.com/docker/docker/labels)
  * [Systemd](https://github.com/systemd/systemd/labels)
 
-## Current labels
+## Current labels - [list](https://github.com/cockpit-project/cockpit/labels)
  * blocked
  * bug
  * enhancement
