@@ -27,4 +27,5 @@
   * Priority:high
   * Priority:medium
   * Priority:low
- * Needs-discussion
+ * Needs-discussion status
+ * split up into status (needsdesign, needswork etc.) and type (patternfly, ui-fixes, bug, enhancement)
