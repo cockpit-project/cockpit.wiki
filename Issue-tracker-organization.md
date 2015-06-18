@@ -28,4 +28,4 @@
   * Priority:medium
   * Priority:low
  * Needs-discussion status
- * split up into status (needsdesign, needswork etc.) and type (patternfly, ui-fixes, bug, enhancement)
+ * Split up into status (needsdesign, needswork etc.) and type (patternfly, ui-fixes, bug, enhancement etc.)
