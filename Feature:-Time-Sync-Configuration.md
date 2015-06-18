@@ -42,3 +42,4 @@ No wireframes yet.
 Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
 
  * It's usually not only one, but several NTP servers for redundancy and accuracy - andreasn
+ * Say you have 3 NTP servers set up by default. Do you plain get rid of those, or does the config files have a sense of "Default" vs. "Custom"?
