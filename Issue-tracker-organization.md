@@ -37,7 +37,7 @@
   * do we need OS-specific labels? (dperpeet)
 
 ## Proposed list of labels
-* blocked
+ * blocked
  * bug (unexpected failure, needs fixing)
  * enhancement (good idea)
  * future (not currently being worked on)
