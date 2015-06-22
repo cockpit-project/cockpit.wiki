@@ -29,7 +29,7 @@ Sue:
 
 ### Wireframes
 
-No wireframes yet.
+![Mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/4f860993e9310c91fed292d9dc9062b0d8ee55c5/timendate/timendate-v2.png)
 
 ### Prior art
 
