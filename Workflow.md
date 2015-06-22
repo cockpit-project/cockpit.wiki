@@ -88,10 +88,16 @@ These are the rules we try to follow when working on Cockpit.
 
   When the commits of a pull request sit on top of the commits of another pull request, it's not easy to see from github where one pull request ends and the other begins.  Thus, it is import to note dependencies explicitly so that the reviewer is less likely to get confused.
 
-* New test machine images are made semi-manually.
+* New test machine images are made via pull requests.
+
+  [ This is work in progress, the following describes how it is supposed to work, but we haven't done this very much yet.  So there might be bugs. ]
 
   The filesystem images used to create the test machines for `check-verify` do not change spontaneously.  Thus, `check-verify` is reasonably isolated from changes in our base distributions.
 
   Of course, the test machine images should not get too old, and we need to change them when the dependencies of Cockpit change.
 
-  To update them, make a pull request (with or without changes) and add the `hubbot:makeimages` label to it.  This will cause hubbot to create fresh images before running `check-verify`.  When the test succeeds, the new images can be published for use by everyone.  This needs to be done manually on the CI machine, with the help of `vm-publish-image`.  (Details upon request.)
+  To update them, make a pull request and change the 'tag' of the flavor/os combinations that you want to create new images for.  The tags are defined in `.../test/cockpit.conf` and `.../test/ipa.conf`.  You should use a tag that has never been used before.  We don't have any fixed rules yet for how to choose a new tag, so this needs some coordination.
+
+  When hubbot works on that pull request for the first time, new images will be created and published automatically, regardless of whether the tests pass or not.  (Of course, when image creation fails, no images will be published.)
+
+  Once an image for a given tag has been created, it should never be changed.  If the image is wrong, you need to change the tag in the pull request again to trigger the creation of new images.
