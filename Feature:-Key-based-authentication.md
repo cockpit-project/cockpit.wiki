@@ -3,7 +3,7 @@ Many deployments only support ssh via key based authentication. Cockpit should a
 ### Notes
 
 ## Prior art
- * http://pasteboard.co/1Av22o6z.png
+ * [GitHub](http://pasteboard.co/1Av22o6z.png)
 
 ### Stories
 
