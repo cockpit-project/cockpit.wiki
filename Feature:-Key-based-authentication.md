@@ -2,6 +2,9 @@ Many deployments only support ssh via key based authentication. Cockpit should a
 
 ### Notes
 
+## Prior art
+ * GitHub
+
 ### Stories
 
 **Phillip J. Fry** leads a small IT at a moderately sized firm. His company runs their applications on a few virtual machines in the public cloud. Password based authentication is not permitted. SSH access is granted to those machines by adding his public key to his account with the providers API. 
