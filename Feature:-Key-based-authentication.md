@@ -17,3 +17,4 @@ Phillip:
 
 * Do we want to support logging into the system based on being able to unlock the users, private key? Similar to pam_ssh.
 * In the past there was some discussion of being able to log into a machine other than localhost. Do we want work that in here.
+ * Is this for server-to-server only, or also between client-and-server?
