@@ -19,7 +19,6 @@ Restructuring and enhancing the journal with things such as service chooser and 
  * Follows the timeline of events back to a job on the build server
  * Filters by the culpable service on the build machine
  * Realizes that a resource intensive test caused the network failures
-
  * **Sarah** logs in to Cockpit.
  * Stumbles upon the backup service issue.
  * Gets cold sweats and wonders how long this have been going on.
