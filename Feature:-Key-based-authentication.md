@@ -17,3 +17,4 @@ Phillip:
 
 * Do we want to support logging into the system based on being able to unlock the users, private key? Similar to pam_ssh.
 * In the past there was some discussion of being able to log into a machine other than localhost. Do we want work that in here.
+* I think we need something in the case where the sysadmin does not have a system that can do a cockpit install, for example, if he's running Windows, OSX or Ubuntu (even though I hope Cockpit will be packaged for Ubuntu).
