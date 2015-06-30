@@ -8,9 +8,9 @@ Restructuring and enhancing the journal with things such as service chooser and 
  * What happens when new messages arrive?
   * How do you keep your place in the list to keep reading? Suggestion: hovered items appear to remain stationary, they serve as anchors if content moves. A hard focus via clicking would be significantly slower and a click to open details is more in line with expected ui behavior. 
 
-**Robert Paulson** is a sysadmin at a small IT company. For one reason or another, he got tossed the sysadmin hat at the company. They have 3 servers, one as a file server, one as their build server and one for the company website. The file server shares both over NFS and SMB, since their developers are on Linux workstations and the executives run Windows. One afternoon the executives complain that "they can't get to the files" while none of the developers have any complaints.
+**Robert Paulson** is a developer at a small IT company. For one reason or another, he got tossed the sysadmin hat at the company. They have 3 servers, one as a file server, one as their build server and one for the company website. The file server shares both over NFS and SMB, since their developers are on Linux workstations and the executives run Windows. One afternoon the executives complain that "they can't get to the files" while none of the developers have any complaints.
 
-**Sarah**
+**Sarah Manning** is a part-time sysadmin at a IT startup, spending the other half of her work as a backend developer on the company's upcoming product. They have a server set up to do various tasks that they need for their work. Shared file server, print server, wiki etc. She don't want to lose any of their important data, so she does automated, weekly backups to a VPS using a timer. One days she checks the servers journal looking for a printing error and stumble upon an error from the backup timer. It says that it could not connect to the IP. She needs to find out if this has been going on for long and take a manual backup directly to a disk as soon as possible.
 
 ## Workflows
  * **Robert** opens journal in Cockpit
@@ -19,6 +19,15 @@ Restructuring and enhancing the journal with things such as service chooser and 
  * Follows the timeline of events back to a job on the build server
  * Filters by the culpable service on the build machine
  * Realizes that a resource intensive test caused the network failures
+
+ * **Sarah** logs in to Cockpit.
+ * Stumbles upon the backup service issue.
+ * Gets cold sweats and wonders how long this have been going on.
+ * Sorts on the backup service only and sees that it's been failing 4 times, ie four weeks.
+ * Brings out a spare disk from the storage room and takes a full backup right away.
+ * Investigates and finds that for some reason or another the script couldn't connect to the other machine.
+ * Logs in to her VPS and realizes that server hung 4 weeks ago.
+ * "OK, this will be a long day, but lets get to the bottom of this"
 
 ## Wireframes
 ![Mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/journal/journal-v3.png)
