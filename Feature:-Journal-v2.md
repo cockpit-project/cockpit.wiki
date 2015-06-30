@@ -13,12 +13,15 @@ Restructuring and enhancing the journal with things such as service chooser and 
 **Sarah Manning** is a part-time sysadmin at a IT startup, spending the other half of her work as a backend developer on the company's upcoming product. They have a server set up to do various tasks that they need for their work. Shared file server, print server, wiki etc. She don't want to lose any of their important data, so she does automated, weekly backups to a VPS using a timer. One days she checks the servers journal looking for a printing error and stumble upon an error from the backup timer. It says that it could not connect to the IP. She needs to find out if this has been going on for long and take a manual backup directly to a disk as soon as possible.
 
 ## Workflows
+### Robert
  * **Robert** opens journal in Cockpit
  * Sees a failure notification
  * Expands the view to also show messages from the other two servers
  * Follows the timeline of events back to a job on the build server
  * Filters by the culpable service on the build machine
  * Realizes that a resource intensive test caused the network failures
+
+### Sarah
  * **Sarah** logs in to Cockpit.
  * Stumbles upon the backup service issue.
  * Gets cold sweats and wonders how long this have been going on.
