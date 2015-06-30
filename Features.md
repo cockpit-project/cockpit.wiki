@@ -3,6 +3,7 @@ Feature pages currently being planned or code in progress. Cockpit does design d
  * [Cockpit Container](https://github.com/cockpit-project/cockpit/wiki/Feature:-Cockpit-Container)
  * [Initial Setup](Initial-setup)
  * [iSCSI Initiator](https://github.com/cockpit-project/cockpit/wiki/Feature:-iSCSI-Initiator)
+ * [Firewall](https://github.com/cockpit-project/cockpit/wiki/Feature:-Firewall)
 
 ### Atomic
 
