@@ -46,8 +46,8 @@ Restructuring and enhancing the journal with things such as service chooser and 
 ## Wireframes
 ![Mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/journal/journal-v3.png)
 ## Prior art
- * journalctl
- * 
+ * [journalctl](http://www.freedesktop.org/software/systemd/man/journalctl.html)
+ * [GNOME Logs](https://wiki.gnome.org/Apps/Logs)
 
 ## Related github issues
  * [#1535 filter box for the journal](https://github.com/cockpit-project/cockpit/issues/1535)
