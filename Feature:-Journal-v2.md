@@ -28,7 +28,7 @@ Restructuring and enhancing the journal with things such as service chooser and 
  * Sorts on the backup service only and sees that it's been failing 4 times, ie four weeks.
  * Brings out a spare disk from the storage room and takes a full backup right away.
  * Investigates and finds that for some reason or another the script couldn't connect to the other machine.
- * Logs in to her VPS and realizes that server hung 4 weeks ago.
+ * Logs in to her VPS and realizes that she changed IP address on it four weeks ago, making it unreachable from her backup script.
  * "OK, this will be a long day, but lets get to the bottom of this"
 
 ## Wireframes
