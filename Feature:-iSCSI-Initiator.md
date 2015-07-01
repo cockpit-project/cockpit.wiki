@@ -11,6 +11,7 @@ Cockpit should allow people to configure the iSCSI initiator on the host.
  * [Anaconda](https://youtu.be/PjgsGX7Hby8)
  * vSphere [screenshots](http://www.vladan.fr/how-to-connect-esx4-vsphere-to-openfiler-iscsi-nas/) and [video](https://youtu.be/THh2TsBqy5w)
  * [GlobalSAN iSCSI](http://www.readynas.com/?page_id=815)
+ * [Windows Desktop](http://www.readynas.com/?page_id=809) 
 
 ### Stories
 
