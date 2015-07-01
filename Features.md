@@ -5,6 +5,10 @@ Feature pages currently being planned or code in progress. Cockpit does design d
  * [iSCSI Initiator](https://github.com/cockpit-project/cockpit/wiki/Feature:-iSCSI-Initiator)
  * [Firewall](https://github.com/cockpit-project/cockpit/wiki/Feature:-Firewall)
  * [Key based authentication](https://github.com/cockpit-project/cockpit/wiki/Feature:-Key-based-authentication)
+ * [Journal v2](https://github.com/cockpit-project/cockpit/wiki/Feature:-Journal-v2)
+ * [SOS-reporting](https://github.com/cockpit-project/cockpit/wiki/Feature:SOS-reporting)
+ * [SELinux Policy management](https://github.com/cockpit-project/cockpit/wiki/Feature:-SELinux-Policy-Management)
+ * [NFS Client]()
 
 ### Atomic
 
