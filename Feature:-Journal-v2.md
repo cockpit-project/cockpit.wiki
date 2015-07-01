@@ -31,7 +31,7 @@ Restructuring and enhancing the journal with things such as service chooser and 
  * Brings out a spare disk from the storage room and takes a full backup right away.
  * Investigates and finds that for some reason or another the script couldn't connect to the other machine.
  * Logs in to the VPS and realize that the disk is full.
- * Clears out some very old backups, freeing some space. Then see buys some more space at the VPS.
+ * Clears out some very old backups, freeing some space. Then she buys some more space at the VPS.
 
 ### David
  * **David logs in to Cockpit.**
