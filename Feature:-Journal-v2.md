@@ -12,7 +12,7 @@ Restructuring and enhancing the journal with things such as service chooser and 
 
 **Sarah Manning** is a part-time sysadmin at a IT startup, spending the other half of her work as a backend developer on the company's upcoming product. They have a server set up to do various tasks that they need for their work. Shared file server, print server, wiki etc. She don't want to lose any of their important data, so she does automated, weekly backups to a VPS using a timer. One days she checks the servers journal looking for a printing error and stumble upon an error from the backup timer. It says that it could not connect to the IP. She needs to find out if this has been going on for long and take a manual backup directly to a disk as soon as possible.
 
-**David Jones** is a freelance web developer. For testing of his websites he wants to see what ports the firewall complains about.
+**David Jones** is a freelance web developer. He's setting up a Wordpress site, but for some reason uploading things with ftp to the site doesn't work. He suspects this might be a firewall issue.
 
 ## Workflows
 ### Robert
@@ -36,8 +36,8 @@ Restructuring and enhancing the journal with things such as service chooser and 
 ### David
  * **David logs in to Cockpit.**
  * Filters down on the firewalld service.
- * Sees that he gets complains about port 80 and 3306
- * Opens those ports in the firewall.
+ * Sees that he gets complains 21 from the firewall
+ * Opens that ports in the firewall.
  * Tests again and sees that he don't get any more errors for that and that his website works all right.
 
 ## Wireframes
