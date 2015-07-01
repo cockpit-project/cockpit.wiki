@@ -1,6 +1,8 @@
 ## Notes
 Restructuring and enhancing the journal with things such as service chooser and searching.
 
+ * [Trello card](https://trello.com/c/if88ORZv)
+
  * If messages from more than one host are present, there needs to be a column for the host
  * Filtering happens on two levels:
   * server-side (via ``journalctl``): filter box should suggest possible tags/fields and reduce list as user types
