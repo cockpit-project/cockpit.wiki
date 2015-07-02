@@ -6,7 +6,6 @@ Many deployments only support ssh via key based authentication. Cockpit should a
 ## Prior art
  * [GitHub](http://pasteboard.co/1Av22o6z.png)
  * [FreeIPA](http://pasteboard.co/1ESA5Wr9.png)
- * [OpenShift](https://blog.openshift.com/deploy-php-to-the-cloud-with-eclipse-openshift-and-pdt/)
 
 ### Stories
 
