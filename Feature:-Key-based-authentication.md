@@ -1,6 +1,7 @@
 Many deployments only support ssh via key based authentication. Cockpit should allow users to connect to remote machines via ssh using key based authentication.
 
 ### Notes
+ * [Pull request](https://github.com/cockpit-project/cockpit/pull/2448)
 
 ## Prior art
  * [GitHub](http://pasteboard.co/1Av22o6z.png)
