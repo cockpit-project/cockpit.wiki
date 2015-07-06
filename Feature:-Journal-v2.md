@@ -40,7 +40,7 @@ Restructuring and enhancing the journal with things such as service chooser and 
 ### David
  * **David logs in to Cockpit.**
  * Filters down on the firewalld service.
- * Sees that he gets complains 21 from the firewall
+ * Sees that he gets complains from the firewall
  * Opens that ports in the firewall.
  * Tests again and sees that he don't get any more errors for that and that his website works all right.
 
