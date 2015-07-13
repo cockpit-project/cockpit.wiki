@@ -24,7 +24,3 @@ Feature pages currently being planned or code in progress. Cockpit does design d
  * [Add Cluster Node](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Add-cluster-node)
  * [Adjust Service](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Adjust-service)
  * [Application Entities](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Application-Entities)
- * [Basic Dashboard](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Dashboard)
- * [Basic Graphs](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Graphs)
- * [Containers View](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Containers-View)
- * [Plumbing View](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Plumbing-View)
