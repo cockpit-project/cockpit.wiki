@@ -35,7 +35,10 @@ Hermes:
 
 ### Prior art
 
-...
+![](https://regmedia.co.uk/2015/04/06/tectonic.png)
+![screenshot from 2015-07-13 14-17-04](https://cloud.githubusercontent.com/assets/795070/8649379/05fdaa0a-296a-11e5-889d-d881dcee9c22.png)
+![screenshot from 2015-07-13 14-17-13](https://cloud.githubusercontent.com/assets/795070/8649381/06b12e9a-296a-11e5-89b3-782da3c04bef.png)
+![screenshot from 2015-07-13 14-17-15](https://cloud.githubusercontent.com/assets/795070/8649380/06b02f90-296a-11e5-906f-165627f1ba75.png)
 
 ### Feedback
 
