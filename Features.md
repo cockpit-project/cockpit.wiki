@@ -24,3 +24,6 @@ Feature pages currently being planned or code in progress. Cockpit does design d
  * [Add Cluster Node](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Add-cluster-node)
  * [Adjust Service](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Adjust-service)
  * [Application Entities](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Application-Entities)
+ * [Listing Objects](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Listing-objects)
+ * [Image Registry Admin](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Registry-admin)
+ * [Auth and Access Control](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Accounts-access)
