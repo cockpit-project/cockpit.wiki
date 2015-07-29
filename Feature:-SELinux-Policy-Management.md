@@ -1,6 +1,7 @@
 ## Notes
- * Boolean rules?
+ * Boolean rules
  * Alerts
+ * Fix errors?
 
 ## Stories
 ## Workflows
