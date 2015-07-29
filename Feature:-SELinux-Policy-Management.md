@@ -1,7 +1,8 @@
 ## Notes
-https://github.com/cockpit-project/cockpit/issues/1094
 ## Stories
 ## Workflows
 ## Wireframes
 ## Prior art
+https://pandeyarpit.wordpress.com/selinux-an-introduction/selinux-gui-overview/
+
 ## Feedback
