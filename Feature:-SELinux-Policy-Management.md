@@ -2,6 +2,7 @@
  * Boolean rules
  * Alerts
  * Fix errors?
+ * https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/SELinux_Users_and_Administrators_Guide/
 
 ## Stories
 ## Workflows
