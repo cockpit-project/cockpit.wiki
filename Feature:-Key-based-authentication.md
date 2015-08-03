@@ -23,7 +23,7 @@ Robert:
 
 ### Wireframes
 
-![Account Keys](https://github.com/cockpit-project/cockpit-design/blob/6eb8392bfbe574a4f1fdb6c6bf7b181b62dffbb3/users/administrator-accounts-keys.png)
+[![Account Keys](https://raw.githubusercontent.com/cockpit-project/cockpit-design/6eb8392bfbe574a4f1fdb6c6bf7b181b62dffbb3/users/administrator-accounts-keys.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/6eb8392bfbe574a4f1fdb6c6bf7b181b62dffbb3/users/administrator-accounts-keys.png)
 
 ### Implementation Notes and Technical Limitations
 
