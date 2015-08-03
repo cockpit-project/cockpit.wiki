@@ -21,6 +21,10 @@ Robert:
  * Logs in to cockpit using his work laptop.
  * He removes the ssh key associated with the stolen laptop.
 
+### Wireframes
+
+![Account Keys](https://github.com/cockpit-project/cockpit-design/blob/6eb8392bfbe574a4f1fdb6c6bf7b181b62dffbb3/users/administrator-accounts-keys.png)
+
 ### Implementation Notes and Technical Limitations
 
 * In the past there was some discussion of being able to log into a machine other than localhost. Do we want work that in here.
