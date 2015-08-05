@@ -27,7 +27,66 @@ Hermes:
 
 ### Implementation Notes and Technical Limitations
 
-...
+ * Details pane should still be present to show nitty gritty. Not all fields need to be displayed in listing.
+ * Show for all objects:
+   * Name
+   * Namespace/Project (unless filtered by project)
+   * Labels
+ * Nodes:
+   * Address
+   * Capacity: CPU, Memory, Pods
+   * Status: Ready state
+   * Operating system
+ * Services:
+   * Cluster address/port
+   * Endpoint address/port
+   * Status
+ * Pods:
+   * Containers sublisting
+     * Ports/protocol
+     * Volume mount names
+     * State: Restart count
+   * Status
+   * Age
+ * Replication Controllers 
+   * Replicas x of y
+ * Volumes
+   * Persistent Volume Claims
+   * Persistent Volumes
+ * Secrets
+   * Type
+   * Data
+ * Service Accounts
+   * Secrets
+ * Components
+
+Openshift Related
+ * Quota
+ * Limits
+ * DeploymentConfig
+   * Triggers
+   * Latest
+   * Version
+ * DeploymentConfigRollback
+ * ClusterNetwork
+ * ClusterPolicy
+ * ClusterPolicyBinding
+ * ClusterRole
+ * ClusterRoleBinding
+ * HostSubnet
+ * Identity
+ * Images
+ * Image Streams
+ * Roles, RoleBindings
+ * Routes
+ * Templates
+ * Users
+   * UserIdentityMapping
+
+Not sure about:
+ * Namespaces/Projects
+ * BuildConfig
+ * Build
 
 ### Wireframes
 
