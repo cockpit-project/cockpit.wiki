@@ -7,7 +7,7 @@ Obtain information about the logged-in users in the Openconnect VPN server.
 
 ## Design
 
-[[[http://people.redhat.com/nmavrogi/screenshot.png | height=800px]]](http://people.redhat.com/nmavrogi/screenshot.png)
+[[[http://people.redhat.com/nmavrogi/screenshot.png | height=600px]]](http://people.redhat.com/nmavrogi/screenshot.png)
 
 ## Implementation
 
