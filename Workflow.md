@@ -21,7 +21,7 @@ These are the rules we try to follow when working on Cockpit.
 
   Be careful when merging a pull request that isn't "Hubbot Green".  The integration tests performed by `check-verify` are slow and brittle, and not all failures are caused by bugs in the pull request, but don't just blame every failure on the crappy tests.
 
-  Hubbot only works on pull requests by a small number of explicitly trusted people.  (Otherwise it would be too easy to run arbitrary code on our CI machines.)  You can trigger hubbot manually for other pull requests with the `trigger-hubbot` script available from https://github.com/mvollmer/hubbot.
+  Hubbot only works on pull requests by a small number of explicitly trusted people.  (Otherwise it would be too easy to run arbitrary code on our CI machines.)  You can trigger hubbot manually for other pull requests with the `trigger-hubbot` script available from https://github.com/cockpit-project/hubbot or add the [`testable`](https://github.com/cockpit-project/cockpit/labels/testable) label on a pull request.
 
 * Review comments are made on the 'diff' of a pull request, not on its commits.
 
