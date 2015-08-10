@@ -7,6 +7,8 @@ These are the rules we try to follow when working on Cockpit.
 
   Historical accuracy of how you figured out the final form of a change is ususally not very interesting, but it doesn't need to be totally hidden of course.  If rewriting historical commits is tricky and has a high risk of introducing bugs, don't do it.
 
+* Each commit should adhere to the [Cockpit Coding Guidelines](https://github.com/cockpit-project/cockpit/wiki/Cockpit-Coding-Guidelines)
+
 * Each commit on master should always pass `make check` and `make check-memory`.
 
   This is 'obvious' but can be subtle in practice.  The tests behave differently depending on whether you run them as root or not and whether phantomjs is installed or not, for example.  Also, changes outside of Cockpit can cause them to fail, of course.  (Maybe glib introduced a new memory leak which our tests will find.)  So this needs some common sense, as always.
@@ -26,6 +28,12 @@ These are the rules we try to follow when working on Cockpit.
 * Review comments are made on the 'diff' of a pull request, not on its commits.
 
   Comments on commits disappear completely when those commits are rewritten.  Comments on outdated diffs remain accessible, and are by default hidden.
+
+* Whenever a pull request changes the API or makes other significant changes, the documentation needs to be updated. Documentation locations that require manual updating include:
+  * https://github.com/cockpit-project/cockpit/blob/master/README.md
+  * https://github.com/cockpit-project/cockpit/blob/master/HACKING.md
+  * https://github.com/cockpit-project/cockpit/blob/master/test/README
+  * the [documentation tree](https://github.com/cockpit-project/cockpit/tree/master/doc), used for [the guide](http://files.cockpit-project.org/guide/latest/)
 
 # Git-related / Merging Conventions
 
