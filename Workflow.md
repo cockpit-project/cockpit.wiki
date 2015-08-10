@@ -1,12 +1,7 @@
 These are the rules we try to follow when working on Cockpit.
 
-* No merge commits on master.
-
-  See https://sandofsky.com/blog/git-workflow.html for the motivation.  In brief, merge commits are confusing when rolling back history to find the commit that introduced a particular bug/feature.
-
-  Unfortunately, github does not seem to agree to the points made in the article above.  This means that we can't let github merge our pull requests. 
-  
-* Each commit on master should be easy to read.
+# Review Criteria
+* Each commit should be easy to read.
 
   Commits are for people to read, so try to tell the story of a new feature clearly.  For example, refactor the code in a preparatory commit to make the actual change in the next commit easier to understand.  Try to separate changes to separate pieces of the code base.
 
@@ -27,6 +22,18 @@ These are the rules we try to follow when working on Cockpit.
   Be careful when merging a pull request that isn't "Hubbot Green".  The integration tests performed by `check-verify` are slow and brittle, and not all failures are caused by bugs in the pull request, but don't just blame every failure on the crappy tests.
 
   Hubbot only works on pull requests by a small number of explicitly trusted people.  (Otherwise it would be too easy to run arbitrary code on our CI machines.)  You can trigger hubbot manually for other pull requests with the `trigger-hubbot` script available from https://github.com/mvollmer/hubbot.
+
+* Review comments are made on the 'diff' of a pull request, not on its commits.
+
+  Comments on commits disappear completely when those commits are rewritten.  Comments on outdated diffs remain accessible, and are by default hidden.
+
+# Git-related / Merging Conventions
+
+* No merge commits on master.
+
+  See https://sandofsky.com/blog/git-workflow.html for the motivation.  In brief, merge commits are confusing when rolling back history to find the commit that introduced a particular bug/feature.
+
+  Unfortunately, github does not seem to agree to the points made in the article above.  This means that we can't let github merge our pull requests. 
 
 * Each commit on master should have been reviewed.  (Almost each.)
 
@@ -67,10 +74,6 @@ These are the rules we try to follow when working on Cockpit.
   These commits should be fit for master and the pull request is merged by rebasing these commits onto master.
 
   The `Reviewed-by` and `Closes` lines are added by the reviewer during the rebase.
-
-* Review comments are made on the 'diff' of a pull request, not on its commits.
-
-  Comments on commits disappear completely when those commits are rewritten.  Comments on outdated diffs remain accessible, and are by default hidden.
 
 * A temporary commit with a change for a specific review comment is added to a pull request with a `FIXUP` prefix in its subject.
 
