@@ -13,7 +13,7 @@ In order to avoid duplicate work, it is advisable to show others what you are wo
 ### Source Code
 Cockpit encompasses different languages and is developed by multiple developers. When contributing, please adhere to the [coding style guidelines](Cockpit-Coding-Guidelines).
 
-Here is a detailed description of the [commit workflow](Workflow) and as an example, [how @mvollmer merges pull requests](How-@mvollmer-merges-pull-requests).
+Here is a detailed description of the [commit workflow](Workflow) (including [review criteria](https://github.com/cockpit-project/cockpit/wiki/Workflow#review-criteria)) and as an example, [how @mvollmer merges pull requests](How-@mvollmer-merges-pull-requests).
 
 ### User Interface / Design
 Cockpit's user interface is based on [PatternFly](https://www.patternfly.org/). Please be aware of this, especially of the [design patterns](https://www.patternfly.org/wikis/patterns/) when proposing changes to the user interface.
