@@ -4,7 +4,7 @@
 
 [**Contributing**](Contributing)
  * [Coding Guidelines](Cockpit-Coding-Guidelines)
- * [Workflow](Workflow)
+ * [Workflow and Review Criteria](Workflow)
 
 **Design Guidelines**
  * [Dialogs](https://github.com/cockpit-project/cockpit/wiki/HIG:-Dialogs)
