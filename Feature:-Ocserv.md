@@ -18,3 +18,11 @@ Obtain information about the logged-in users in the Openconnect VPN server.
   * Currently ocserv doesn't provide a subsystem for that; making an IPC dbus front-end may help.
 
 ## Feedback
+
+ * How will an admin initially setup ocserv?
+   * Does it work out of the box with systemctl enable?
+   * Or is there a configuration file that needs to be edited?
+ * What are the various actions that the admin should be able to perform on the list of users?
+   * Kill connection?
+   * Block user?
+ * Should we provide a link to documentation on how to configure various clients to connect to this VPN server? Perhaps a simple summary connection settings could be inline in Cockpit?
