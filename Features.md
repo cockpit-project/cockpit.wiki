@@ -9,6 +9,7 @@ Feature pages currently being planned or code in progress. Cockpit does design d
  * [SOS-reporting](https://github.com/cockpit-project/cockpit/wiki/Feature:SOS-reporting)
  * [SELinux Policy management](https://github.com/cockpit-project/cockpit/wiki/Feature:-SELinux-Policy-Management)
  * [NFS Client](https://github.com/cockpit-project/cockpit/wiki/Feature:-NFS-client)
+ * [OpenConnect VPN Server](https://github.com/cockpit-project/cockpit/wiki/Feature:-Ocserv)
 
 ### Atomic
 
