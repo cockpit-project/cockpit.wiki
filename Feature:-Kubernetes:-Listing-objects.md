@@ -90,7 +90,16 @@ Not sure about:
 
 ### Wireframes
 
-...
+The current wireframes for this are very minimal:
+
+[![Listing](https://raw.githubusercontent.com/cockpit-project/cockpit-design/9f8da08c70a19151569ab76191bcaafb5231436e/listing.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/9f8da08c70a19151569ab76191bcaafb5231436e/listing.png)
+
+Notes:
+ * Later: add labels and label selector, search, filtering
+ * Later: Use color to highlight status
+ * Later: Add other objects besides basic kube objects
+
+Livish demo: https://rawgit.com/cockpit-project/cockpit-design/999d0fde8452fd97e349b31ff2077cb09646770c/kubernetes/listing.html
 
 ### Prior art
 
