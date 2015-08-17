@@ -23,7 +23,13 @@ Cockpit should also help with tweaking the parameters of existing multipath setu
 
 There might be more complicated scenarios, such as when a singlepath device turns into a multipath device when the second cable has finally been found at the bottom of that drawer that you really need to clean up one of these days.
 
-### What will be done
+### What might be done
+
+Storaged exports a o.s.Storaged.MultipathMember interface on block device objects with these properties:
+- Master (o)
+- Active (b)
+- Error (s)
+- ...
 
 ### Random notes
 
