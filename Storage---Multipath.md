@@ -24,3 +24,13 @@ Cockpit should also help with tweaking the parameters of existing multipath setu
 There might be more complicated scenarios, such as when a singlepath device turns into a multipath device when the second cable has finally been found at the bottom of that drawer that you really need to clean up one of these days.
 
 ### What will be done
+
+### Random notes
+
+Multipath support needs to be explicitly enabled:
+```
+# dnf install device-mapper-multipath
+# mpathconf --enable
+# systemctl start multipathd
+```
+Cockpit/storaged could depend on device-mapper-multipath.
