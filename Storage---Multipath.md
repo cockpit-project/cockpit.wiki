@@ -47,3 +47,5 @@ sdc mpatha    running
 ```
 
 All changes to the topology/status seem to be done by multipathd, so it should be able to pass out notifications.
+
+It might be worthwhile to teach multipathd machine-readable output, maybe JSON.
