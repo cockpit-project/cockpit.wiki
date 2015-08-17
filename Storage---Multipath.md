@@ -1,7 +1,5 @@
-# Storage / Multipath
+### What is it?
 
-## What is it?
+### Why should Cockpit care?
 
-## Why should Cockpit care?
-
-## What will be done
+### What will be done
