@@ -36,3 +36,14 @@ Multipath support needs to be explicitly enabled:
 # systemctl start multipathd
 ```
 Cockpit/storaged could depend on device-mapper-multipath.
+
+The multipath topology/state can be retrieved like so:
+```
+multipathd list paths format '%d %m %o'
+dev multipath dev_st 
+sda [orphan]  running
+sdb mpatha    running
+sdc mpatha    running
+```
+
+All changes to the topology/status seem to be done by multipathd, so it should be able to pass out notifications.
