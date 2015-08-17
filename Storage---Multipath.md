@@ -27,6 +27,8 @@ There might be more complicated scenarios, such as when a singlepath device turn
 
 ### Random notes
 
+Virtio devices are silently blacklisted by default.  Use SCSI.
+
 Multipath support needs to be explicitly enabled:
 ```
 # dnf install device-mapper-multipath
