@@ -56,3 +56,4 @@ ID_FS_TYPE=mpath_member
 ```
 but this wasn't enitrely reliable.  I had a multipath device with a filesystem on it and only then started multipathd.  The members still had ID_FS_TYPE=ext4.  Needs more investigation.  Also, I would expect ID_FS_USAGE=mpath_member.
 
+sysfs also has topology in slaves/.  Storaged could export that generically.
