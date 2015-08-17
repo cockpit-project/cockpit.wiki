@@ -19,6 +19,8 @@ Question: If you put a UUID=xxx line into fstab, which block device does mount u
 Thus, Cockpit needs to be careful to always use the primary device mapper block device for a multipath device.
 If there is no such primary device, Cockpit needs to help setting it up.
 
+Cockpit should also help with tweaking the parameters of existing multipath setups.
+
 There might be more complicated scenarios, such as when a singlepath device turns into a multipath device when the second cable has finally been found at the bottom of that drawer that you really need to clean up one of these days.
 
 ### What will be done
