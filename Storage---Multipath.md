@@ -4,6 +4,8 @@
 
 This happens when a storage device is connected via multiple cables to a machine, to increase reliability and performance.
 
+This is achieved by combining the multiple block devices via the device mapper into a new, single block device.  However, the other block devices are still visible and accessible.  (XXX - check this.)
+
 ### Why should Cockpit care?
 
 Multipath devices must be used carefully since the normal exclusion mechanisms only work for single block devices.
@@ -11,5 +13,12 @@ Multipath devices must be used carefully since the normal exclusion mechanisms o
 For example, if one of the block devices of a multipath device is mounted as a filesystem somewhere, there is nothing in bare system that will stop (or even warn) someone from overwriting the storage device via another block device of the same multipath device. 
 
 As another example, if you create a filesystem via one block device, the udev properties of the other block devices are not updated.  (XXX - check this.)
- 
+
+Question: If you put a UUID=xxx line into fstab, which block device does mount use?
+
+Thus, Cockpit needs to be careful to always use the primary device mapper block device for a multipath device.
+If there is no such primary device, Cockpit needs to help setting it up.
+
+There might be more complicated scenarios, such as when a singlepath device turns into a multipath device when the second cable has finally been found at the bottom of that drawer that you really need to clean up one of these days.
+
 ### What will be done
