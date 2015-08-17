@@ -2,7 +2,7 @@
 
 "Multipath" is the situation where a storage device is reachable via more than one kernel block device.  Writing to a block number using one of the block devices will be visible when reading the same block number from any of the other block devices.
 
-This happens when a storage device is connected via multiple cables to a machine, to increase reliability and performance.
+This happens when a storage device is connected via multiple cables to a machine, to increase reliability and performance, or by accident.
 
 This is achieved by combining the multiple block devices via the device mapper into a new, single block device.  However, the other block devices are still visible and accessible.  (XXX - check this.)
 
