@@ -33,7 +33,9 @@ Cockpit identifies 'slaves' by looking for IdType=mpath_member.  If there is exa
 
 Cockpit should also show the state of multipathd, such as failed paths.  It could also show performance metrics for the individual paths.
 
-Cockpit should also help to properly setup multipath support.  This needs input from the multipath guys.  The easiest thing would be to have multipathd running by default in Fedora Server.  The second best option would be to automatically and invisibly start it as needed.
+Cockpit should also help to properly setup multipath support.  This needs input from the multipath guys about the things that should be offered for customization.
+
+One thing is know already: multipathd needs to be setup and started.  The easiest thing would be to have multipathd running by default in Fedora Server.  The second best option would be to automatically and invisibly start it as needed.
 
 ### Random notes
 
@@ -65,5 +67,6 @@ Multipath members have this udev property:
 ```
 ID_FS_TYPE=mpath_member
 ```
-
+but there aren't enough uevents to ensure that it is always correctly set.
+ 
 sysfs also has topology in slaves/ and holders/.  Storaged could export that generically.
