@@ -39,7 +39,8 @@ Multipath support needs to be explicitly enabled:
 ```
 # dnf install device-mapper-multipath
 # mpathconf --enable
-# systemctl start multipathd
+# systemctl restart multipathd
+# udevadm trigger
 ```
 Cockpit/storaged could depend on device-mapper-multipath.
 
@@ -52,7 +53,7 @@ sdb mpatha    running
 sdc mpatha    running
 ```
 
-All changes to the topology/status seem to be done by multipathd, so it should be able to pass out notifications.
+All changes to the topology/status seem to be done by multipathd, so it should be able to pass out notifications.  Uevents on the block devices should be enough.
 
 It might be worthwhile to teach multipathd machine-readable output, maybe JSON.
 
@@ -60,6 +61,5 @@ Multipath members have this udev property:
 ```
 ID_FS_TYPE=mpath_member
 ```
-but this wasn't enitrely reliable.  I had a multipath device with a filesystem on it and only then started multipathd.  The members still had ID_FS_TYPE=ext4.  Needs more investigation.  Also, I would expect ID_FS_USAGE=mpath_member.
 
 sysfs also has topology in slaves/ and holders/.  Storaged could export that generically.
