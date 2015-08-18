@@ -57,7 +57,7 @@ udevadm trigger
 ```
 Again, the `udevadm trigger` shouldn't be necessary.
 
-Multipathd ignores multipath devices that are already mounted.  Thus, when Cockpit finds a improperly configured multipath device, it needs to unmount all of its partitions, and then poke multipathd to reconfigure.
+Multipathd ignores multipath devices that are already mounted.  Thus, when Cockpit finds a improperly configured multipath device, it needs to unmount all of its partitions, and then poke multipathd to reconfigure (or enable/start it). 
 
 The multipath topology/state can be retrieved like so:
 ```
