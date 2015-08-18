@@ -23,13 +23,19 @@ Cockpit should also help with tweaking the parameters of existing multipath setu
 
 There might be more complicated scenarios, such as when a singlepath device turns into a multipath device when the second cable has finally been found at the bottom of that drawer that you really need to clean up one of these days.
 
-### What might be done
+### What will be done
 
-Storaged exports a o.s.Storaged.MultipathMember interface on block device objects with these properties:
-- Master (o)
-- Active (b)
-- Error (s)
-- ...
+As a first step, Cockpit is made "multipath safe".  It will show the multipath topology correctly, and will prevent people from using anything but the 'master' block device.  This will work both when multipathd is running and correctly configured and also when it is not running or not properly configured.
+
+Storaged already correctly identifies multiple paths to the same storage device by setting the Block.Drive property of all of them to point to the same Drive object.  Previously, Cockpit has ignored the possibility that a Drive might have multiple Block objects to it, and has simply picked one of them at random.
+
+Now Cockpit collects all Block objects that point to a single Drive object and displays them.
+
+Cockpit identifies 'slaves' by looking for IdType=mpath_member.  If there is exactly one non-slave, this is assumed to be the 'master' device mapper device.  If there is more than one (or no) 'master', then things haven't been properly set up for this multipath device and Cockpit doesn't let people make filesystems on it, etc.
+
+Cockpit should also show the state of multipathd, such as failed paths.  It could also show performance metrics for the individual paths.
+
+Cockpit should also help to properly setup multipath support.  This needs input from the multipath guys.  The easiest thing would be to have multipathd running by default in Fedora Server.  The second best option would be to automatically and invisibly start it as needed.
 
 ### Random notes
 
