@@ -45,7 +45,7 @@ Multipath support needs to be explicitly enabled:
 ```
 # dnf install device-mapper-multipath
 # mpathconf --enable
-# systemctl restart multipathd
+# multipathd reconfigure || systemctl start multipathd
 # udevadm trigger
 ```
 Cockpit/storaged could depend on device-mapper-multipath.  The final "udevadm trigger" should not be necessary and multipathd should trigger enough uevents.  https://bugzilla.redhat.com/show_bug.cgi?id=1254583
