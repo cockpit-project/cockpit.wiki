@@ -14,8 +14,6 @@ For example, if one of the block devices of a multipath device is mounted as a f
 
 As another example, if you create a filesystem via one block device, the udev properties of the other block devices are not updated.
 
-Question: If you put a UUID=xxx line into fstab, which block device does mount use?
-
 Thus, Cockpit needs to be careful to always use the primary device mapper block device for a multipath device.
 If there is no such primary device, Cockpit needs to help setting it up.
 
