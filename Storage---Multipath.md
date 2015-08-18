@@ -50,7 +50,14 @@ Multipath support needs to be explicitly enabled:
 ```
 Cockpit/storaged could depend on device-mapper-multipath.  The final "udevadm trigger" should not be necessary and multipathd should trigger enough uevents.  https://bugzilla.redhat.com/show_bug.cgi?id=1254583
 
-Multipathd ignores multipath devices that are already mounted.  Thus, when Cockpit finds a improperly configured multipath device, it needs to unmount all of its partitions, and then restart multipathd or otherwise poke it.
+Multipathd can be poked like so:
+```
+multipathd reconfigure
+udevadm trigger
+```
+Again, the `udevadm trigger` shouldn't be necessary.
+
+Multipathd ignores multipath devices that are already mounted.  Thus, when Cockpit finds a improperly configured multipath device, it needs to unmount all of its partitions, and then poke multipathd to reconfigure.
 
 The multipath topology/state can be retrieved like so:
 ```
@@ -61,14 +68,12 @@ sdb mpatha    running
 sdc mpatha    running
 ```
 
-All changes to the topology/status seem to be done by multipathd, so it should be able to pass out notifications.  Uevents on the block devices should be enough.
-
 It might be worthwhile to teach multipathd machine-readable output, maybe JSON.
 
 Multipath members have this udev property:
 ```
 ID_FS_TYPE=mpath_member
 ```
-but there aren't enough uevents to ensure that it is always correctly set.
+but there aren't enough uevents to ensure that it is always correctly set, see above.
  
 sysfs also has topology in slaves/ and holders/.  Storaged could export that generically.
