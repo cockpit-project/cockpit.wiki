@@ -42,7 +42,7 @@ Multipath support needs to be explicitly enabled:
 # systemctl restart multipathd
 # udevadm trigger
 ```
-Cockpit/storaged could depend on device-mapper-multipath.
+Cockpit/storaged could depend on device-mapper-multipath.  The final "udevadm trigger" should not be necessary and multipathd should trigger enough uevents.  I'll file a bug.
 
 The multipath topology/state can be retrieved like so:
 ```
