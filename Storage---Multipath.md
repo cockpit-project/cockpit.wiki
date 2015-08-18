@@ -50,14 +50,7 @@ Multipath support needs to be explicitly enabled:
 ```
 Cockpit/storaged could depend on device-mapper-multipath.  The final "udevadm trigger" should not be necessary and multipathd should trigger enough uevents.  https://bugzilla.redhat.com/show_bug.cgi?id=1254583
 
-Multipathd can be poked like so:
-```
-multipathd reconfigure
-udevadm trigger
-```
-Again, the `udevadm trigger` shouldn't be necessary.
-
-Multipathd ignores multipath devices that are already mounted.  Thus, when Cockpit finds a improperly configured multipath device, it needs to unmount all of its partitions, and then poke multipathd to reconfigure (or enable/start it). 
+Multipathd ignores multipath devices that are already mounted.  Thus, when Cockpit finds a improperly configured multipath device, it needs to unmount all of its partitions, and then enable/start/reconfigure  multipathd as above.
 
 The multipath topology/state can be retrieved like so:
 ```
