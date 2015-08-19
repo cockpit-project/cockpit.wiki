@@ -53,6 +53,7 @@ And when I say Cockpit, I mean Storaged.  The next step could be to add API for 
   Reconfigure()
   ForceQueueing()
   RestoreQueueing()
+  Blacklist()
   ...
   ```
 
@@ -61,6 +62,14 @@ And when I say Cockpit, I mean Storaged.  The next step could be to add API for 
   For state/actions of the device mapper device for a multipath device.
 
   ```
+  DisableQueueing()
+  RestoreQueueing()
+  Suspend()
+  Resume()
+  Resize()
+  Reset()
+  Reload()
+  ...
   ```
 
 - org.storaged.Storaged.MultipathMember on /org/storaged/Storaged/blocks/*
@@ -68,6 +77,12 @@ And when I say Cockpit, I mean Storaged.  The next step could be to add API for 
   For state/actions for the individual paths of a multipath device.
 
   ```
+  Master
+  dm_st (nicer name)
+  chk_st (nicer name)
+  dev_st (nicer name)
+  Fail()
+  ...
   ```
 
 ### Random notes
