@@ -49,6 +49,7 @@ And when I say Cockpit, I mean Storaged.  The next step could be to add API for 
 
   For global state/actions.
 
+  ```
   Reconfigure()
   ForceQueueing()
   RestoreQueueing()
