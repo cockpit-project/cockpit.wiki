@@ -39,7 +39,9 @@ Cockpit should show the state of multipathd, such as failed paths.  It could als
 
 Cockpit should help to properly setup multipath support.  This needs input from the multipath guys about the things that should be offered for customization.
 
-At the minimum: multipathd needs to be enabled and started.  The easiest thing would be to have multipathd running by default in Fedora Server.  The second best option would be to automatically and invisibly start it as needed.  This is a bit complicated since multipathd does not touch block devices that are mounted.
+At the minimum: multipathd needs to be enabled and started.  The easiest thing would be to have multipathd running by default in Fedora Server.
+
+Enabling multipathd at runtime without a reboot might be tricky, for the same reasons that turning a singlepath device into a multipath device at runtime is tricky.  Cockpit might thus play it safe and advice to reboot the system to enable multipathd.
 
 ### Random notes
 
@@ -54,7 +56,7 @@ Multipath support needs to be explicitly enabled:
 ```
 Cockpit/storaged could depend on device-mapper-multipath.  The final "udevadm trigger" should not be necessary and multipathd should trigger enough uevents.  https://bugzilla.redhat.com/show_bug.cgi?id=1254583
 
-Multipathd ignores multipath devices that are already mounted.  Thus, when Cockpit finds a improperly configured multipath device, it needs to unmount all of its partitions, and then enable/start/reconfigure  multipathd as above.
+Multipathd ignores multipath devices that are already mounted, are a physical volume in a volume group with at least one active logical volume on it, or are otherwise in use.  Thus, when Cockpit finds a improperly configured multipath device, it needs to unmount all of its partitions, deactivate all logical volumes, etc, and only then enable/start/reconfigure  multipathd as above.
 
 The multipath topology/state can be retrieved like so:
 ```
