@@ -43,6 +43,32 @@ At the minimum: multipathd needs to be enabled and started.  The easiest thing w
 
 Enabling multipathd at runtime without a reboot might be tricky, for the same reasons that turning a singlepath device into a multipath device at runtime is tricky.  Cockpit might thus play it safe and advice to reboot the system to enable multipathd.
 
+And when I say Cockpit, I mean Storaged.  The next step could be to add API for multipath to Storaged.
+
+- org.storaged.Storaged.MultipathManager on /org/storaged/Storaged/Manager
+
+  For global state/actions.
+
+  Reconfigure()
+  ForceQueueing()
+  RestoreQueueing()
+  ...
+  ```
+
+- org.storaged.Storaged.Multipath on /org/storaged/Storaged/blocks/*
+
+  For state/actions of the device mapper device for a multipath device.
+
+  ```
+  ```
+
+- org.storaged.Storaged.MultipathMember on /org/storaged/Storaged/blocks/*
+
+  For state/actions for the individual paths of a multipath device.
+
+  ```
+  ```
+
 ### Random notes
 
 Virtio devices are silently blacklisted by default.  Use SCSI.
