@@ -8,18 +8,29 @@ This reliability and performance improvement is achieved by combining the multip
 
 ### Why should Cockpit care?
 
-Multipath devices must be used carefully since the normal exclusion mechanisms only work for single block devices.
+Multipath devices must be used carefully.  Sometimes the members are protected, sometimes they are not.
 
-For example, if one of the block devices of a multipath device is mounted as a filesystem somewhere, there is nothing in bare system that will stop (or even warn) someone from overwriting the storage device via another block device of the same multipath device. 
+A multipath member that is in active use (is part of a device mapper table) is reasonably protected against accidents.  It can not be opened with O_EXCL, and thus mkfs, mount, wipefs, pvcreate, etc will refuse to touch it in the same way that they refuse to touch a block device with a mounted filesystem on it.
 
-As another example, if you create a filesystem via one block device, the udev properties of the other block devices are not updated.
+A multipath member that is not in active use, is not protected and it is dangerous to use it individually.  Opening it with O_EXCL will succeed, and it is thus for example possible to mount the same storage device in two places with disastrous results.
 
-Thus, Cockpit needs to be careful to always use the primary device mapper block device for a multipath device.
-If there is no such primary device, Cockpit needs to help setting it up.
+Multipath members might not be in active use for a number of reasons:
 
-Cockpit should also help with tweaking the parameters of existing multipath setups.
+ - Multipath support isn't enabled yet.
+ - Multipathd couldn't set up a device mapper table because some of the members are already (and dangerously) in use for something, like being mounted somehwere or used as a physical volume.
+ - A new path has appeared at run-time and multipathd has not yet been poked to process it.
+ - A path has failed and has been removed from the device mapper table.
+ - A path has been manually removed from the table.
 
-There might be more complicated scenarios, such as when a singlepath device turns into a multipath device when the second cable has finally been found at the bottom of that drawer that you really need to clean up one of these days.
+Thus, Cockpit needs to at least prevent people from using the individual members of a multipath device, both to avoid obscure error messages, and to prevent disasters.
+
+Since multipath is an important subsystem and does not work fully autonomously in the background, Cockpit should have a UI for it in general.
+
+In order of decreasing importance:
+
+ - Enable multipathd and start it.
+ - Managing the topology
+ - ...
 
 ### What has been done
 
@@ -29,61 +40,17 @@ Storaged already correctly identifies multiple paths to the same storage device 
 
 Now Cockpit collects all Block objects that point to a single Drive object and displays them.
 
-Cockpit identifies 'slaves' by looking for IdType=mpath_member.  If there is exactly one non-slave, this is assumed to be the 'master' device mapper device.  If there is more than one (or no) 'master', then things haven't been properly set up for this multipath device and Cockpit doesn't let people make filesystems on it, etc.
+Cockpit identifies 'slaves' by looking for IdType=mpath_member.  If there is exactly one non-slave, this is assumed to be the 'master' device mapper device.  If there is more than one (or no) 'master', then things haven't been properly set up for this multipath device and Cockpit will not show its content at all.
 
 https://github.com/cockpit-project/cockpit/pull/2596
 
 ### What still needs to be done
 
-Cockpit should show the state of multipathd, such as failed paths.  It could also show performance metrics for the individual paths.
+Cockpit should detect when multipathd is not running and offer to start it.
 
-Cockpit should help to properly setup multipath support.  This needs input from the multipath guys about the things that should be offered for customization.
+Cockpit should detect when multipathd is running but a expected device mapper 'master' device is not found.  It should give advice, which might need to be as blunt as "A reboot might help".
 
-At the minimum: multipathd needs to be enabled and started.  The easiest thing would be to have multipathd running by default in Fedora Server.
-
-Enabling multipathd at runtime without a reboot might be tricky, for the same reasons that turning a singlepath device into a multipath device at runtime is tricky.  Cockpit might thus play it safe and advice to reboot the system to enable multipathd.
-
-And when I say Cockpit, I mean Storaged.  The next step could be to add API for multipath to Storaged.
-
-- org.storaged.Storaged.MultipathManager on /org/storaged/Storaged/Manager
-
-  For global state/actions.
-
-  ```
-  Reconfigure()
-  ForceQueueing()
-  RestoreQueueing()
-  Blacklist()
-  ...
-  ```
-
-- org.storaged.Storaged.Multipath on /org/storaged/Storaged/blocks/*
-
-  For state/actions of the device mapper device for a multipath device.
-
-  ```
-  DisableQueueing()
-  RestoreQueueing()
-  Suspend()
-  Resume()
-  Resize()
-  Reset()
-  Reload()
-  ...
-  ```
-
-- org.storaged.Storaged.MultipathMember on /org/storaged/Storaged/blocks/*
-
-  For state/actions for the individual paths of a multipath device.
-
-  ```
-  Master
-  dm_st (nicer name)
-  chk_st (nicer name)
-  dev_st (nicer name)
-  Fail()
-  ...
-  ```
+Cockpit should show the state of multipathd, such as failed and excluded paths.  It could also show performance metrics for the individual paths.  It should allow adding and removing paths.
 
 ### Random notes
 
