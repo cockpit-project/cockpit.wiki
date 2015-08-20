@@ -56,6 +56,8 @@ https://github.com/cockpit-project/cockpit/pull/2601
 
 Cockpit should show the state of multipathd, such as failed and excluded paths.  It could also show performance metrics for the individual paths.  It should allow adding and removing paths.
 
+This is waiting for a multipath API, either in storaged or in multipathd.
+
 ### Random notes
 
 Virtio devices are silently blacklisted by default.  Use SCSI.
