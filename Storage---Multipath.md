@@ -44,11 +44,15 @@ Cockpit identifies 'slaves' by looking for IdType=mpath_member.  If there is exa
 
 https://github.com/cockpit-project/cockpit/pull/2596
 
+As a second step, Cockpit detects multipath devices that are in a non-working state and offers two kinds of advices:
+
+ - When multipathd is not running, it explains that and shows a "Activate" button that will hopefully start multipathd.  This is the state that people run into by default, since multipathd is not running by default.
+
+ - When multipathd is running, this is also exlained, but not corrective action is offered since there is nothing simple and obvious that needs doing.
+
+https://github.com/cockpit-project/cockpit/pull/2601
+
 ### What still needs to be done
-
-Cockpit should detect when multipathd is not running and offer to start it.
-
-Cockpit should detect when multipathd is running but a expected device mapper 'master' device is not found.  It should give advice, which might need to be as blunt as "A reboot might help".
 
 Cockpit should show the state of multipathd, such as failed and excluded paths.  It could also show performance metrics for the individual paths.  It should allow adding and removing paths.
 
