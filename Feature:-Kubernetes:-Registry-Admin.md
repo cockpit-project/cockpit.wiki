@@ -1,0 +1,49 @@
+Search/List/Delete Images in Cluster Registry
+
+### Notes
+
+ * Openshift, Origin and Atomic ship with a local image registry deployed as a service in the Kubernetes cluster.
+
+### Stories
+
+**Phillip J. Fry** leads IT at a moderatly sized firm. His company has a modest data center, and has deployed Atomic with Kubernetes as a way of scheduling containers in the data center.
+
+Phillip gets a complaint that one of of the containerized applications is out of date and not running the latest code. He wants to check that the required latest image tags are present.
+
+**Amy Wong** is an admin and helps with security of an Atomic cluster hardware.
+
+An audit of the images in the cluster shows that two images have been committed with secrets embedded in their layers. Amy wants to look at these images, their metadata, and then remove them from the cluster image registry.
+
+### Workflows
+
+... Workflows incomplete ...
+
+### Wireframes
+
+... Wireframes incomplete ...
+
+### Implementation Notes and Technical Limitations
+
+ * The Docker v2 REST Registry API is the basis for openshift's image registry.
+   * https://docs.docker.com/registry/spec/api/
+ * A client certificate is necessary to access the image registry.
+ * Ideally we should be able to interact with the REST API via HTTP directly (through a cockpit-bridge channel)
+   * ... instead of reconfiguring the docker client and docker daemon to do so and going through there.
+ * ... Research incomplete ...
+
+### Prior Art
+
+** 
+![screenshot from 2015-08-20 17-33-45](https://cloud.githubusercontent.com/assets/795070/9387631/c6e26bba-4761-11e5-9efc-c542c51fa959.png)
+
+**docker-registry-frontend**: https://github.com/kwk/docker-registry-frontend/wiki/Features
+
+![](https://github.com/kwk/docker-registry-frontend/raw/master/screenshots/002-browse-repositories.png?raw=true)
+
+![](https://github.com/kwk/docker-registry-frontend/raw/master/screenshots/003-browse-tags.png?raw=true)
+
+![](https://github.com/kwk/docker-registry-frontend/raw/master/screenshots/004-tag-details.png?raw=true)
+
+![](https://github.com/kwk/docker-registry-frontend/raw/master/screenshots/005-create-tag.png?raw=true)
+
+![](https://github.com/kwk/docker-registry-frontend/raw/master/screenshots/007-delete-tag.png?raw=true)
