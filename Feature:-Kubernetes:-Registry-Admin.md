@@ -33,7 +33,10 @@ An audit of the images in the cluster shows that two images have been committed 
 
 ### Prior Art
 
-** 
+**Docker Online**
+![](http://www.bogotobogo.com/DevOps/Docker/images/Docker_Registry_Hub/Docker_Registry_Search.png)
+
+**Unknown**
 ![screenshot from 2015-08-20 17-33-45](https://cloud.githubusercontent.com/assets/795070/9387631/c6e26bba-4761-11e5-9efc-c542c51fa959.png)
 
 **docker-registry-frontend**: https://github.com/kwk/docker-registry-frontend/wiki/Features
@@ -47,3 +50,10 @@ An audit of the images in the cluster shows that two images have been committed 
 ![](https://github.com/kwk/docker-registry-frontend/raw/master/screenshots/005-create-tag.png?raw=true)
 
 ![](https://github.com/kwk/docker-registry-frontend/raw/master/screenshots/007-delete-tag.png?raw=true)
+
+**Docker Registry Web**
+![](https://dsoprea.files.wordpress.com/2014/10/screen-shot-2014-10-12-at-2-36-19-pm.png)
+
+**Shipway**
+
+![](https://static.shipway.io/static/img/ss-build-list-7ce126c5.png)
