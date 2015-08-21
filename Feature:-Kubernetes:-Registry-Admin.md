@@ -35,8 +35,12 @@ An audit of the images in the cluster shows that two images have been committed 
    * Via a REST proxy URL in the API Server <br>```https://localhost:8443/api/v1/proxy/namespaces/default/services/docker-registry:5000-tcp/v2/```
  * Authenticating against the registry:
    * Registry doesn't seem to be listening on SSL
-   * Without SSL, authenticating against registry requires<br> ```Authentication: Basic B64(user:token)```
+   * Without SSL, authenticating against registry requires<br> ```Authentication: Basic B64(unused:token)```
    * If listening on SSL, we may be able to use admin certs. But lose the ability to use REST proxy above.
+   * Want to have a token for access. When logged in with a token, we can read from kube config.
+     * However when authenticated as system:admin no token is available.
+       * Ensure serivce account exists: ```openshift-infra/registry-admin``` with access ```system:image-pruner```
+       * Lookup token for this service account and use it
  * ... Research incomplete ...
 
 ### Prior Art
