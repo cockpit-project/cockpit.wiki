@@ -59,3 +59,8 @@ An audit of the images in the cluster shows that two images have been committed 
 **Shipway**
 
 ![](https://static.shipway.io/static/img/ss-build-list-7ce126c5.png)
+
+### Feedback
+
+Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
+ * ... (sign name)
