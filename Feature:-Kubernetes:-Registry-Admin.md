@@ -24,6 +24,8 @@ An audit of the images in the cluster shows that two images have been committed 
 
 ### Implementation Notes and Technical Limitations
 
+ * The registry is not an inherent part of Kubernetes but runs as a service in pods. So we should react intelligently if it's not running.
+   * Perhaps offer to add it to the cluster if not present?
  * The Docker v2 REST Registry API is the basis for openshift's image registry.
    * https://docs.docker.com/registry/spec/api/
  * A client certificate is necessary to access the image registry.
