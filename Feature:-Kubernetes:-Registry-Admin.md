@@ -29,8 +29,14 @@ An audit of the images in the cluster shows that two images have been committed 
  * The Docker v2 REST Registry API is the basis for openshift's image registry.
    * https://docs.docker.com/registry/spec/api/
  * A client certificate is necessary to access the image registry.
- * Ideally we should be able to interact with the REST API via HTTP directly (through a cockpit-bridge channel)
-   * ... instead of reconfiguring the docker client and docker daemon to do so and going through there.
+ * Three possible ways to connect to the image registry:
+   * Reconfigure docker (and restart it) to do so
+   * Lookup endpoint and access that address directly
+   * Via a REST proxy URL in the API Server: https://localhost:8443/api/v1/proxy/namespaces/default/services/docker-registry:5000-tcp/v2/
+ * Authenticating against the registry:
+   * Registry doesn't seem to be listening on SSL
+   * Without SSL, authenticating against registry requires ```Authentication: Basic B64(user:token)```
+   * If listening on SSL, we may be able to use admin certs. But lose the ability to use REST proxy above.
  * ... Research incomplete ...
 
 ### Prior Art
