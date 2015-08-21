@@ -32,10 +32,10 @@ An audit of the images in the cluster shows that two images have been committed 
  * Three possible ways to connect to the image registry:
    * Reconfigure docker (and restart it) to do so
    * Lookup endpoint and access that address directly
-   * Via a REST proxy URL in the API Server: https://localhost:8443/api/v1/proxy/namespaces/default/services/docker-registry:5000-tcp/v2/
+   * Via a REST proxy URL in the API Server <br>```https://localhost:8443/api/v1/proxy/namespaces/default/services/docker-registry:5000-tcp/v2/```
  * Authenticating against the registry:
    * Registry doesn't seem to be listening on SSL
-   * Without SSL, authenticating against registry requires ```Authentication: Basic B64(user:token)```
+   * Without SSL, authenticating against registry requires<br> ```Authentication: Basic B64(user:token)```
    * If listening on SSL, we may be able to use admin certs. But lose the ability to use REST proxy above.
  * ... Research incomplete ...
 
