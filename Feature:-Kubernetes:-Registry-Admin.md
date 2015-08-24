@@ -33,6 +33,14 @@ Phillip: Search by Name, View Repository, View Tag
 
 Amy: Search by Digest, Delete
 
+ * Phillip clicks the sidebar "Images" button.
+ * Amy pastes a digest (or image id?) into the search box
+   * TODO: Work out how she indicates that this is a digest or layer id
+ * Because she typed a digest she only sees tags
+ * Amy examines the list, and determines that she should delete them all
+ * She clicks into quick delete mode.
+ * Presses the trash icon next to each of them.
+
 ### Wireframes
 
 ... Wireframes incomplete ...
