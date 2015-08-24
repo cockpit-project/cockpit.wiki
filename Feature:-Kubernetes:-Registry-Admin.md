@@ -44,6 +44,11 @@ An audit of the images in the cluster shows that two images have been committed 
  * Image streams are sort of like docker repos
    * The images themselves can have UI tags
  * Need to find key to correlate between docker registry v2 API and Openshift API server Kubernetes style objects.
+ * Search is harder to implement than just filtering client side.
+ * Suggestion: Implement an image stream based UI.
+   * Listing image streams
+   * Click on an image stream to show info it, and the repository it tracks.
+ * Question: Does one ImageStream point to a single repository, or multiple tags in mulitple repositories.
  * ... Research incomplete ...
 
 ### Prior Art
