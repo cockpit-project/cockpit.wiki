@@ -14,6 +14,8 @@ Phillip gets a complaint that one of of the containerized applications is out of
 
 An audit of the images in the cluster shows that two images have been committed with secrets embedded in their layers. Amy wants to look at these images, their metadata, and then remove them from the cluster image registry.
 
+**Scruffy** is the cluster janitor. It sucks to be Scruffy, but since the automated tooling at Planet Express has not yet been implemented ... he gets to clean up ancient docker image builds that the system has left around taking up space.
+
 ### Workflows
 
 Phillip: Search by Name, View Repository, View Tag
@@ -40,6 +42,12 @@ Amy: Search by Digest, Delete
  * Amy examines the list, and determines that she should delete them all
  * She clicks into quick delete mode.
  * Presses the trash icon next to each of them.
+
+Scruffy: Delete stuff
+
+ * Scruffy can delete whole repositories
+ * Scruffy can delete tags
+ * Scruffy can delete layers
 
 ### Wireframes
 
