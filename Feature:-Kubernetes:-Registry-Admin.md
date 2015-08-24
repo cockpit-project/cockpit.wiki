@@ -85,6 +85,10 @@ Scruffy: Delete stuff
      * Docker v2 api does not support searching, you can list repos and list tags for repo, you cannot search for repos or find all repos with layer x.
      * While the docker api supports listing by image digests they aren't the same as the hashed images ids you see when doing docker images for example. The api only supports entire hashes not partial ones like docker cli commands.
    * Used to implement searching for and deleting an image that had bad/private data in it.
+* Deletes are not yet well supported upstream. When implemented by the backend only manifests and layers can be deleted.
+  * deleting a layer in use the complete images will not be resolvable.
+  * Unused layers are not cleaned up automatically.
+  * You cannot currently delete a repo.
 
 ### Prior Art
 
