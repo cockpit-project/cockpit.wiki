@@ -82,6 +82,8 @@ Scruffy: Delete stuff
  * Question: Does one ImageStream point to a single repository, or multiple tags in mulitple repositories.
  * ... Research incomplete ...
  * Can we search based on an image id? Can we find all images that have a given layer in their graph.
+     * Docker v2 api does not support searching, you can list repos and list tags for repo, you cannot search for repos or find all repos with layer x.
+     * While the docker api supports listing by image digests they aren't the same as the hashed images ids you see when doing docker images for example. The api only supports entire hashes not partial ones like docker cli commands.
    * Used to implement searching for and deleting an image that had bad/private data in it.
 
 ### Prior Art
