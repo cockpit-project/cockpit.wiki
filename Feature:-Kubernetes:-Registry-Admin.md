@@ -20,7 +20,7 @@ An audit of the images in the cluster shows that two images have been committed 
  * He sees a paginated list of the images in the registry.
  * There is a search box above the paginated list.
  * He types the name of the image of his application component, and clicks Search
- * Since there's only one result, and he typed the name exaxctly, he sees the repository details view.
+ * Since there's only one result, and he typed the name exactly, he sees the repository details view.
  * The view contains:
    * Tags, identified their name. For each one
      * Its digest and hash of top layer
