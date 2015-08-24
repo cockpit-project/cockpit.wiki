@@ -16,6 +16,19 @@ An audit of the images in the cluster shows that two images have been committed 
 
 ### Workflows
 
+ * Phillip clicks the sidebar "Images" button.
+ * He sees a paginated list of the images in the registry.
+ * There is a search box above the paginated list.
+ * He types the name of the image of his application component, and clicks Search
+ * Since there's only one result, and he typed the name exaxctly, he sees the repository details view.
+ * The view contains:
+   * Tags, identified their name. For each one
+     * Its digest and hash of top layer
+     * ImageStream that the tagged image is part of
+       * Any nested tags of that ImageStream
+     * The layers that make up the tag
+ * Phillip can identify which tags are present and what their hashes are.
+
 ... Workflows incomplete ...
 
 ### Wireframes
