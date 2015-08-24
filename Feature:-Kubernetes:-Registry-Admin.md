@@ -41,6 +41,9 @@ An audit of the images in the cluster shows that two images have been committed 
      * However when authenticated as system:admin no token is available.
        * Ensure serivce account exists: ```openshift-infra/registry-admin``` with access ```system:image-pruner```
        * Lookup token for this service account and use it
+ * Image streams are sort of like docker repos
+   * The images themselves can have UI tags
+ * Need to find key to correlate between docker registry v2 API and Openshift API server Kubernetes style objects.
  * ... Research incomplete ...
 
 ### Prior Art
