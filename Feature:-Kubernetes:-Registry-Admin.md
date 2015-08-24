@@ -16,6 +16,8 @@ An audit of the images in the cluster shows that two images have been committed 
 
 ### Workflows
 
+Phillip: Search by Name, View Repository, View Tag
+
  * Phillip clicks the sidebar "Images" button.
  * He sees a paginated list of the images in the registry.
  * There is a search box above the paginated list.
@@ -29,7 +31,7 @@ An audit of the images in the cluster shows that two images have been committed 
      * The layers that make up the tag
  * Phillip can identify which tags are present and what their hashes are.
 
-... Workflows incomplete ...
+Amy: Search by Digest, Delete
 
 ### Wireframes
 
