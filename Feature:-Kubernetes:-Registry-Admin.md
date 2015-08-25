@@ -57,9 +57,9 @@ Scruffy: Delete stuff
 
  * The registry is not an inherent part of Kubernetes but runs as a service in pods. So we should react intelligently if it's not running.
    * Perhaps offer to add it to the cluster if not present?
- * The Docker v2 REST Registry API is the basis for openshift's image registry.
+ * The Openshift Images and ImageStream resources are the main source of information about images.
+ * The Docker v2 REST Registry API is the basis for openshift's image registry backend.
    * https://docs.docker.com/registry/spec/api/
- * A client certificate is necessary to access the image registry.
  * Three possible ways to connect to the image registry:
    * Reconfigure docker (and restart it) to do so
    * Lookup endpoint and access that address directly
@@ -67,25 +67,20 @@ Scruffy: Delete stuff
  * Authenticating against the registry:
    * Registry doesn't seem to be listening on SSL
    * Without SSL, authenticating against registry requires<br> ```Authentication: Basic B64(unused:token)```
-   * If listening on SSL, we may be able to use admin certs. But lose the ability to use REST proxy above.
    * Want to have a token for access. When logged in with a token, we can read from kube config.
      * However when authenticated as system:admin no token is available.
        * Ensure serivce account exists: ```openshift-infra/registry-admin``` with access ```system:image-pruner```
        * Lookup token for this service account and use it
- * Image streams are sort of like docker repos
-   * The images themselves can have UI tags
- * Need to find key to correlate between docker registry v2 API and Openshift API server Kubernetes style objects.
+ * All images are represented as Image objects in the openshift API, along with docker information.
+ * The digest is the key to map between openshift API and registry API.
  * Search is harder to implement than just filtering client side.
- * Suggestion: Implement an docker repository v2 API.
-   * Listing repositories, searching for them
-   * Click on repositories to show info it, and the repository it tracks.
- * Question: Does one ImageStream point to a single repository, or multiple tags in mulitple repositories.
- * ... Research incomplete ...
- * Can we search based on an image id? Can we find all images that have a given layer in their graph.
+ * Suggestion: Implement a listing/filtering of Image resources
+   * Supplement this with info from the registry API as necessary
+ * Can we search docker registry based on an image id? Can we find all images that have a given layer in their graph.
      * Docker v2 api does not support searching, you can list repos and list tags for repo, you cannot search for repos or find all repos with layer x.
      * While the docker api supports listing by image digests they aren't the same as the hashed images ids you see when doing docker images for example. The api only supports entire hashes not partial ones like docker cli commands.
    * Used to implement searching for and deleting an image that had bad/private data in it.
-* Deletes are not yet well supported upstream. When implemented by the backend only manifests and layers can be deleted.
+ * Deletes are not yet well supported upstream. When implemented by the backend only manifests and layers can be deleted.
   * deleting a layer in use the complete images will not be resolvable.
   * Unused layers are not cleaned up automatically.
   * You cannot currently delete a repo.
