@@ -39,7 +39,8 @@ Amy
 
  * Namespace filtering is also an efficiency measure
    * Hence we actively discard all data that is not in the Namespace from the Kubernetes javascript client.
- * TODO: URL design
+ * URL design:
+   * /cluster/*view*?namespace=example&selection=uid1,uid2&label:name=value&label:name2=value2&options=only
 
 ### Prior Art
 
