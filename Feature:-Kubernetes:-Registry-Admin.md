@@ -51,7 +51,9 @@ Scruffy: Delete stuff
 
 ### Wireframes
 
-... Wireframes incomplete ...
+[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/8f3953bc13db21adc509489242e019f1605fb50e/kubernetes/images.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/8f3953bc13db21adc509489242e019f1605fb50e/kubernetes/images.png)
+
+Wireframes do not yet contain deletion aspect.
 
 ### Implementation Notes and Technical Limitations
 
