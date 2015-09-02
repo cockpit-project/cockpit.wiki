@@ -8,9 +8,7 @@
 ## Wireframes
 ## Prior art
 
-https://pandeyarpit.wordpress.com/selinux-an-introduction/selinux-gui-overview/
-
 ![SeLinux1](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/selinux1.png)
-[![SeLinux2](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/selinux2.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/selinux2.png)
+![SeLinux3](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/selinux3.png)
 
 ## Feedback
