@@ -1,10 +1,7 @@
 ## Notes
- * Boolean rules
- * Alerts
- * Fix errors?
+ * Only focus on the troubleshooting for now.
+ * Boolean rules, selinux users, etc. is out of scope for now.
  * https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/SELinux_Users_and_Administrators_Guide/
- * SELinux users/roles etc.
- * Is it possible to map systemd services to selinux boolean rules for that service?
 
 ## Stories
 ## Workflows
