@@ -11,5 +11,6 @@
 ![SeLinux1](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/selinux1.png)
 ![SeLinux3](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/selinux3.png)
 ![SeLinux4](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/selinux4.png)
+![SeLinux2](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/selinux2.png)
 
 ## Feedback
