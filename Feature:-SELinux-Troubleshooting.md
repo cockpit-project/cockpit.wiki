@@ -12,7 +12,17 @@ One of their machines is a web server that serves the company website. It's ther
 The developers at the company run their OS of choice. Some, like Sarah, runs Linux, some run OSX and some run Windows. There is a need for a way to easily share files between them. Some have suggested Dropbox, but Sarah doesn't feel comfortable relying on a centralized internet service when it should all be doable over the local network with their own server.
 Hence she decides to set up a file server using Samba as the file sharing protocol and giving each of the developers an account on it so they can serve the files from their home folders there. It works fine when she's testing with SELinux disabled, but stops working as soon as she sets it to enforcing.
 
+**Phillip J. Fry** leads a small IT at a moderately sized firm. He's setting up a web server for a webapp they are going to evaluate before putting in production. The machine have the OS on a SSD and 3 disks set up in RAID5 mounted on /media/storage. He decides to put the webapp on in a directory on the storage disk and changes the apache configuration to look in that place. It doesn't seem to work though.
+
 ## Workflows
+
+**Robert** logs in to the server with Cockpit. The system informs him that SELinux have blocked the request to serve http content in home directories. But that's just what he wants. So he enables the ability to do that in SELinux.
+
+**Sarah** logs in to the server with Cockpit. The system informs her that SELinux have blocked the request to serve Samba content in home directories. Sarah ponders the pro's and cons of ease of use versus security implications, but since it's an internal server only, it's OK in this case. She therefore decides to enable the ability to serve Samba content out of the users home directory.
+
+**Phillip** logs in to the server with cockpit. The system informs him that SELinux have blocked his attempt to have Apache serve files out of /media/storage/mywebapp since it's not in the expected /var/www/html
+He realizes that might not be a good idea to serve it from there. Instead he sets up a logical volume using a part of the storage disk, mounts it on /var/www/html and put the webapp files there instead. He then dismisses the SELinux alert. Now everything works as expected.
+
 ## Wireframes
 ## Prior art
 
