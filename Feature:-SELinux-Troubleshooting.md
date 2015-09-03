@@ -21,6 +21,7 @@ Hence she decides to set up a file server using Samba as the file sharing protoc
 **Sarah** logs in to the server with Cockpit. The system informs her that SELinux have blocked the request to serve Samba content in home directories. Sarah ponders the pro's and cons of ease of use versus security implications, but since it's an internal server only, it's OK in this case. She therefore decides to enable the ability to serve Samba content out of the users home directory.
 
 **Phillip** logs in to the server with cockpit. The system informs him that SELinux have blocked his attempt to have Apache serve files out of /media/storage/mywebapp since it's not in the expected /var/www/html
+
 He realizes that might not be a good idea to serve it from there. Instead he sets up a logical volume using a part of the storage disk, mounts it on /var/www/html and put the webapp files there instead. He then dismisses the SELinux alert. Now everything works as expected.
 
 ## Wireframes
