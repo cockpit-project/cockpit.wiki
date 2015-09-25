@@ -52,7 +52,7 @@ George:
  * The attached device is now also appearing in the regular storage device list and can be used to extend the existing Volume Group
 
 ### Wireframes
- * ...
+![mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/storage/iscsi-v2.png)
 
 ### Technical Notes
  * A good documentation of the process is here: <https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html-single/Storage_Administration_Guide/index.html#iscsi-config>
