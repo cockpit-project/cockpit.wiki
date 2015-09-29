@@ -25,6 +25,8 @@ Robert:
 
 [![Account Keys](https://raw.githubusercontent.com/cockpit-project/cockpit-design/6eb8392bfbe574a4f1fdb6c6bf7b181b62dffbb3/users/administrator-accounts-keys.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/6eb8392bfbe574a4f1fdb6c6bf7b181b62dffbb3/users/administrator-accounts-keys.png)
 
+[![Authentication Dialog](https://trello-attachments.s3.amazonaws.com/55f14b769262e42e89775936/3555x3301/0c0166255eaf092025c8a5c95f84f15f/ssh-keys-v2.png)]
+
 ### Implementation Notes and Technical Limitations
 
 * In the past there was some discussion of being able to log into a machine other than localhost. Do we want work that in here.
