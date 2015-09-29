@@ -41,7 +41,7 @@ George:
 
 ### Wireframe
 
-[![Wireframe](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-ostree.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-ostree-v2.png)
+[![Wireframe](https://raw.githubusercontent.com/cockpit-project/cockpit-design/4b30bf8b7fdf447b408c34cb43eb30a011b22f4e/software-updates/software-updates-ostree-alt.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/4b30bf8b7fdf447b408c34cb43eb30a011b22f4e/software-updates/software-updates-ostree-alt.png)
 
  * Designs, HTML, Wireframes here: https://github.com/cockpit-project/cockpit-design/tree/master/software-updates
 
