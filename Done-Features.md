@@ -3,6 +3,9 @@ Completed feature pages. There's massive amounts of work on Cockpit that is not 
  * [General Network](Network)
  * [General Storage](Storage)
 
+### Atomic
+ * [Subscriptions](https://github.com/cockpit-project/cockpit/wiki/Feature:-Subscriptions)
+
 ### Kubernetes
 
  * [Deploy application](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Deploy-application)
@@ -10,3 +13,6 @@ Completed feature pages. There's massive amounts of work on Cockpit that is not 
  * [Basic Graphs](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Basic-Graphs)
  * [Containers View](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Containers-View)
  * [Plumbing View](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Plumbing-View)
+ * [Listing objects](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Listing-objects)
+ * [Application Entities](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Application-Entities)
+ * [Adjust Service](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Adjust-service)
