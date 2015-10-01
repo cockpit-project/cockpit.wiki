@@ -26,6 +26,9 @@ He realizes that might not be a good idea to serve it from there. Instead he set
 **Phillip** logs in to the server with Cockpit. The system informs him that SELinux have blocked the request to serve http content in home directories. But that's just what he wants. So he enables the ability to do that in SELinux.
 
 ## Wireframes
+
+![Mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/selinux-troubleshooting/selinux-v5.png)
+
 ## Prior art
 
 ![SeLinux1](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/selinux1.png)
