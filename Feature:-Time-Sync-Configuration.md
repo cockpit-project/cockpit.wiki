@@ -10,7 +10,7 @@ Configure which NTP servers the the local machine will sync its time with.
 
 ### Stories
 
-**Sue** is an admin at a law firm. She maintains several servers. It is against company policy that these servers connect to machines outside the firewall. Sue needs to configure the servers to use a local NTP server.
+**Sue** is an admin at a law firm. She maintains several servers. Because of company policy, servers can not connect to machines outside the firewall. Sue needs to configure the servers to also try a local NTP server.
 
 ### Workflows
 
@@ -26,8 +26,7 @@ Sue:
    * Someone could step up and make a non-systemd based server page, but that's out of scope.
  * ```man timesyncd.conf```
  * Suggest placing files in ```/etc/systemd/timesyncd.conf.d/*.conf``` as a way to perform configuration.
-
-### Wireframes
+ * systemd-timesyncd does not have a easy way to say "use exactly these servers and no others".  Without reading and modifying all configuration sources of NTP servers, we can only offer "also try these servers and don't use the fallbacks or your builtin defaults". 
 
 ![Mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/4f860993e9310c91fed292d9dc9062b0d8ee55c5/timendate/timendate-v2.png)
 
