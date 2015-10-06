@@ -2,7 +2,6 @@
  * [Trello card](https://trello.com/c/0Qzzo9zY/148-sos-reports)
  * [Upstream git repo](https://github.com/sosreport/sos)
  * [Developer documentation](http://sos.readthedocs.org/en/latest/)
- * [End user documentation ](https://github.com/sosreport/sos/wiki)
  * Limit scope to only batch reporting for initial implementation?
 
 ## Stories
@@ -25,6 +24,7 @@ Sarah doesn't fully trust support (or anyone else for that matter), since they d
  * [uploading diagnostic information to VMware support](http://kb.vmware.com/selfservice/search.do?cmd=displayKC&docType=kc&docTypeID=DT_KB_1_1&externalId=1008525#AddSupportAssistant)
  * [How to Collect Diagnostic Bundle Files from a NetScaler Appliance](http://support.citrix.com/article/CTX127900)
  * [How to create a Dell Server E-Support Tool report](http://www.dell.com/support/article/us/en/19/SLN292237/EN)
+ * [SOSreport CLI tool](https://github.com/sosreport/sos/wiki)
 
 ## Feedback
 
