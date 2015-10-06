@@ -1,6 +1,6 @@
 # Goal
-* {Tuned}(https://fedorahosted.org/tuned/) provides a way to apply sets of sysctls and other options to optimize performance, battery life, disk throughput, or other performance profiles. It provides an easy mechanism for users and administrators to further match their system configuration to its intended use.
-* Tuned {already uses DBus}(https://git.fedorahosted.org/cgit/tuned.git/tree/tuned/admin/dbus_controller.py), and it will suggest a profile if desired, which makes adding support in Cockpit quick, clean, and easy.
+* [Tuned](https://fedorahosted.org/tuned/) provides a way to apply sets of sysctls and other options to optimize performance, battery life, disk throughput, or other performance profiles. It provides an easy mechanism for users and administrators to further match their system configuration to its intended use.
+* Tuned [already uses DBus](https://git.fedorahosted.org/cgit/tuned.git/tree/tuned/admin/dbus_controller.py), and it will suggest a profile if desired, which makes adding support in Cockpit quick, clean, and easy.
 
 # Stories
 * **Philip** is a sysadmin at a small company which is just getting started with virtualization. They've decided to repurpose two of their existing servers as virtual hosts, and one for shared storage, but Philip isn't sure what settings he can change to get the best possible experience.
