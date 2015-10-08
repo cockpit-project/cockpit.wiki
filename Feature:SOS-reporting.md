@@ -19,6 +19,8 @@ Sarah doesn't fully trust support (or anyone else for that matter), since they d
 
 
 ## Wireframes
+![mockups](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/sos-reports/create-sos-report.png)
+
 ## Prior art
 
  * [uploading diagnostic information to VMware support](http://kb.vmware.com/selfservice/search.do?cmd=displayKC&docType=kc&docTypeID=DT_KB_1_1&externalId=1008525#AddSupportAssistant)
