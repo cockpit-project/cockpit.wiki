@@ -1,6 +1,7 @@
 ## General
 * No trailing whitespace, no tab characters, except in Makefile.am files
 * Generally line length should be limited to 120 chars
+* Indentation: 4 spaces per level, no tabs
 
 ## Languages
 * [C](#cstyle)
