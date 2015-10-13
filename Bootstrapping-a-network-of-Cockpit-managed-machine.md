@@ -1,3 +1,5 @@
+*This page is out of date*
+
 ### Introduction
 
 Cockpit consists of roughly two parts: the interface and the agent.
