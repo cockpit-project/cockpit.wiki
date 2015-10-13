@@ -1,5 +1,6 @@
 Completed feature pages. There's massive amounts of work on Cockpit that is not listed here. This is just where completed feature pages come to rest.
 
+ * [Adding second machine](https://github.com/cockpit-project/cockpit/wiki/Adding-a-second-machine)
  * [General Network](Network)
  * [General Storage](Storage)
  * [Key based authentication](https://github.com/cockpit-project/cockpit/wiki/Feature:-Key-based-authentication)
