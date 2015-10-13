@@ -16,3 +16,9 @@ Completed feature pages. There's massive amounts of work on Cockpit that is not 
  * [Listing objects](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Listing-objects)
  * [Application Entities](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Application-Entities)
  * [Adjust Service](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Adjust-service)
+
+### Canned
+
+Stuff that's not implemented, at least not in its present state.
+
+ * [Initial setup](https://github.com/cockpit-project/cockpit/wiki/Initial-setup)
