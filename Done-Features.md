@@ -2,8 +2,7 @@ Completed feature pages. There's massive amounts of work on Cockpit that is not 
 
  * [General Network](Network)
  * [General Storage](Storage)
-
-### Atomic
+ * [Key based authentication](https://github.com/cockpit-project/cockpit/wiki/Feature:-Key-based-authentication)
  * [Subscriptions](https://github.com/cockpit-project/cockpit/wiki/Feature:-Subscriptions)
 
 ### Kubernetes
