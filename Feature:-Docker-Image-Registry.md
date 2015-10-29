@@ -8,5 +8,15 @@
 
 ## Prior art
 
+* OpenShift registry: registry, imagestream and auth components
+* [Suse Portus](https://github.com/SUSE/Portus)
+* [CoreOS Enterprise Registry](https://quay.io/)
+* Docker Hub Trusted Registry
+* [Google Enterprise Registry](https://cloud.google.com/container-registry/)
+* [Amazon Registry](https://aws.amazon.com/ecr/)
+* Former Artifact Repositories
+* [JFrog Artifactory](https://www.jfrog.com/artifactory/) 
+* [Sonatype Nexus](http://www.sonatype.org/nexus/)
+
 ## Feedback
 
