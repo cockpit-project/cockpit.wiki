@@ -10,7 +10,7 @@
 
 * OpenShift registry: registry, imagestream and auth components
 * [Suse Portus](https://github.com/SUSE/Portus)
-* [CoreOS Enterprise Registry](https://quay.io/)
+* [CoreOS Enterprise Registry](https://quay.io/tour/)
 * Docker Hub Trusted Registry
 * [Google Enterprise Registry](https://cloud.google.com/container-registry/)
 * [Amazon Registry](https://aws.amazon.com/ecr/)
