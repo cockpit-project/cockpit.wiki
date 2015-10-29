@@ -1,5 +1,9 @@
 ## Notes
 
+* Handle repositories
+* Handle image access per user and/or per group
+* Basic pull/push for all users/developers
+
 ## Stories
 
 ## Workflows
