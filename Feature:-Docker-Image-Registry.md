@@ -1,4 +1,5 @@
 ## Notes
+* Allow an organization to set up container repositories and handle the permissions to those for a group of developers.
 * [Trello card](https://trello.com/c/TgkJXxKY/232-docker-image-registry-admin)
 * Handle repositories
 * Handle image access per user and/or per group
