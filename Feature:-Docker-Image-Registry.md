@@ -8,7 +8,7 @@
 She wants full control over what individuals or what teams gets view and write access to what repositories and images. Everyone in the company is authenticated against the company's domain controller.
 Their development workflow go in 3 distinct phases: Development, Testing and Production. Images need to be able to move between those.
 
-**Josh** and **Eric** are devops at Sarah's company. **Jane is their team lead**
+**Josh** and **Eric** are devops at Sarah's company. **Jane** is their team lead
 
 ## Workflows
 
