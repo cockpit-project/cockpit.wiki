@@ -9,8 +9,18 @@ She wants full control over what individuals or what teams gets view and write a
 Their development workflow go in 3 distinct phases: Development, Testing and Production. Images need to be able to move between those.
 
 **Josh** and **Eric** are devops at Sarah's company. **Jane** is their team lead
+**Greg** and **Frank** are on the company's QA-team. They look very similar, and people mix them up all the time.
 
 ## Workflows
+
+This is a brand new repository server. It's joined to the domain hackershop.lan. Sarah logs in and creates the users "Josh", "Eric" and "Jane" (and maps them to the LDAP database??). She creates a repository called "Skyfield", same as the projects codename. Sarah gives all 3 users read/write access to the repository Skyfield.
+Greg and Frank from the QA team needs access as well, in order to test the images. Sarah creates their users and adds them to the group "QA". She sets the ability for the group to have read only access to the repository.
+
+Sarah then goes over to Jane's cubicle and let her know that everything is set up.
+Jane fires up a terminal and run "docker login" against the domain address images.hackershop.lan
+Jane logs in (does she need credentials here if she's connected to the domain??), tags an fedora base image (does she tag it Skylake?) and pushes it.
+
+Jane then asks Josh and Eric the address to the server and asks them to pull the skylake image.
 
 ## Wireframes
 
