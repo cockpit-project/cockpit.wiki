@@ -9,6 +9,7 @@ She wants full control over what individuals or what teams gets view and write a
 Their development workflow go in 3 distinct phases: Development, Testing and Production. Images need to be able to move between those.
 
 **Josh** and **Eric** are devops at Sarah's company. **Jane** is their team lead
+
 **Greg** and **Frank** are on the company's QA-team. They look very similar, and people mix them up all the time.
 
 ## Workflows
