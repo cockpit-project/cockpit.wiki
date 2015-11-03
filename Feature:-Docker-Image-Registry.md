@@ -11,6 +11,8 @@ Their development workflow go in 3 distinct phases: Development, Testing and Pro
 **Josh** and **Eric** are devops at Sarah's company. **Jane** is their team lead
 **Greg** and **Frank** are on the company's QA-team. They look very similar, and people mix them up all the time.
 
+Two weeks later Greg is test-running the images, he tweaks a config file in the image to see if it does any difference to a thing that he's failing to get running. Apparently it doesn't, so he wants to pull it again. He accidentally writes push instead of pull, but since he only has write access he's unable to push his changes to the central repository. 
+
 ## Workflows
 
 This is a brand new repository server. It's joined to the domain hackershop.lan. **Sarah** logs in and creates the users "Josh", "Eric" and "Jane" (and maps them to the LDAP database??). She creates a repository called "Skyfield", same as the projects codename. Sarah gives all 3 users read/write access to the repository Skyfield.
