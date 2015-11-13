@@ -3,10 +3,7 @@
 http://cockpit-project.org
 
 You need:
- * Fedora 22 or rawhide
- * For Fedora 21 install this COPR: https://copr.fedoraproject.org/coprs/sgallagh/cockpit-preview/
-   * ```yum install dnf dnf-plugins-core```
-   * ```dnf copr enable sgallagh/cockpit-preview```
+ * Fedora 22 or 23
  * ```yum install cockpit``` or ```yum update cockpit```
  * ```systemctl enable cockpit.socket```
 
