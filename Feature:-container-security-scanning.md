@@ -11,7 +11,23 @@
  * [Firefox plugins](http://cdn.ghacks.net/wp-content/uploads/2015/07/firefox-block-flash.jpg) [image2](http://pclosmag.com/html/Issues/201503/images/page01/Clipboard01.jpg)
 
 ### Stories
+
+Sarah Manning is a part-time backend developer, part-time sysadmin at her company.
+The company she in charge of two atomic systems. One staging server for internal testing and one public, production server that hosts their web service.
+She wants to know as soon as possible when a vulnerability shows up in any of her containers. The public one is more critical than the internal one.
+
+Robert Paulsson
+Robert is a developer at a small IT company. He's a senior engineer, but got tossed the sysadmin hat at the company.
+The company have 3 internal servers that runs various services that the R&D unit needs for their day to day basis.
+He checks in on the servers maybe once a week to make sure everything is running all right.
+
 ### Workflows
+
+**Sarah** logs in to the staging server. At the dashboard she's notified that there are 5 vulnerabilities that has been found across 3 of the running containers. She navigates to the container paga. She does another manual scan to make sure nothing new has come up since the last scan. It has, and there are now 7 vulnerabilities across 4 containers. All of the affected containers are based on the same base image.
+She updates the image and the affected containers. Everything is now up to date and safe and everything runs as expected. She pushes all the changes to the production server.
+
+**Robert** logs in to one of the servers. At the multi-machine dashboard he gets notified that there are several vulnerabilities, affecting several containers across 2 of the machines. He selects the machines and hit a button to update them both. Everything is now updated.
+
 ### Wireframes
 ### Feedback
 Please give feedback on the above!
