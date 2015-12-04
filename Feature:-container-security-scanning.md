@@ -31,3 +31,5 @@ She updates the image and the affected containers. Everything is now up to date 
 ### Wireframes
 ### Feedback
 Please give feedback on the above!
+
+ * It feels like especially Robert, but also Sarah really needs some timer that periodically scans the systems for vulnerabilities. - Andreas 
