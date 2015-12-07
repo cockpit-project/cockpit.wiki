@@ -18,3 +18,4 @@ Handy links to get started hacking:
  * http://stef.thewalter.net/protocol-for-web-access-to-system-apis.html
  * Documentation: http://files.cockpit-project.org/guide/latest/
  * Open starter issues: https://github.com/cockpit-project/cockpit/labels/starter
+ * Bigger feature ideas: https://github.com/cockpit-project/cockpit/Ideas
