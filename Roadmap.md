@@ -15,4 +15,4 @@ A card does not have to progress through these states in any set fashion, but is
 
 ## Ideas
 
-If you have an idea, but aren't able to contribute towards it yourself, then add it to the [Ideas page](../Ideas).
+If you have an idea, but aren't able to contribute towards it yourself, then add it to the [Ideas page](Ideas).
