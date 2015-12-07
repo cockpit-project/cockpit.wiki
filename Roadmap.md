@@ -12,3 +12,7 @@ Possible states for a feature/milestone:
 * Waiting for Release: Finished with review.
 
 A card does not have to progress through these states in any set fashion, but is moved around as necessary.
+
+## Ideas
+
+If you have an idea, but aren't able to contribute towards it yourself, then add it to the [Ideas page](../Ideas).
