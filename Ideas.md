@@ -2,7 +2,7 @@ A list of broader ideas for Cockpit functionality. This list is here to inspire 
 
 -----
 
-**Host Groups** For example, a web group that could contain all web servers? a mail group for mail servers and mailing list servers? workstations for local machines? @michaelwemoto #2791
+**Host Groups** For example, a web group that could contain all web servers? a mail group for mail servers and mailing list servers? workstations for local machines? @michaelwemoto [#2791](../../issues/2791)
 
 **Libvirt GUI** It would be really handy if Cockpit could provide monitoring for virtual machines similar to the way that it does for docker containers. Bonus points for implementing full virt-manager functionality. @sgallagh #2099
 
