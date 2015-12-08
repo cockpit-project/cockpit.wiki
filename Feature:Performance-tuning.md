@@ -2,9 +2,11 @@
 
 ## Stories
 
-**Sarah Manning** is a part-time sysadmin at a IT startup, spending the other half of her work as a backend developer on the company's upcoming product.
-
 **Phillip J Fry** is a junior sysadmin. 23 years old and fairly new on the job.
+He's been told the file server is too slow and it's his job to fix it.
+
+**Sarah Manning** is a part-time sysadmin at a IT startup, spending the other half of her work as a backend developer on the company's upcoming product.
+They have a new database server they set up last week, but Sarah think it's not performing as well as it could. She already set the most suitable performance profile, but feel it's not enough.
 
 ## Workflows
 
