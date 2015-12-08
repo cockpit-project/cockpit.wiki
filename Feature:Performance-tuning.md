@@ -11,5 +11,7 @@
 ## Wireframes
 
 ## Prior art
+ * [https://www.youtube.com/watch?v=gxyffdQHSa0](Selecting tuned profiles for file server workloads)
+ * [http://blogs.technet.com/b/josebda/archive/2012/11/10/windows-server-2012-file-server-tip-switch-to-the-high-performance-power-profile.aspx](Window Server 2012)
 
 ## Feedback
