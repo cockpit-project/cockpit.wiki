@@ -10,6 +10,10 @@ They have a new database server they set up last week, but Sarah think it's not 
 
 ## Workflows
 
+**Phillip** logs in to the server. He locates "performance profiles". As he knows a file server is dependant on storage and network throughput, he first selects throughput-performace, lets that run a bit and monitors the performance. The disk IO seems better, but the network numbers are not any better than before. He then goes and selects network-throughput, and that gives even better numbers, so he settles for that.
+
+**Sarah** 
+
 ## Wireframes
 
 ## Prior art
