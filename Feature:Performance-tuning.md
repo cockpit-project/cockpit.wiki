@@ -12,7 +12,7 @@ They have a new database server they set up last week, but Sarah think it's not 
 
 **Phillip** logs in to the server. He locates "performance profiles". As he knows a file server is dependant on storage and network throughput, he first selects throughput-performace, lets that run a bit and monitors the performance. The disk IO seems better, but the network numbers are not any better than before. He then goes and selects network-throughput, and that gives even better numbers, so he settles for that.
 
-**Sarah** 
+**Sarah** bases her new profile upon an existing one, but changes some of the values that she thinks will create the desired results. She benchmarks this new profile and it does indeed give her better results.
 
 ## Wireframes
 
