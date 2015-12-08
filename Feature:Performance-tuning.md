@@ -3,7 +3,7 @@
 ## Stories
 
 **Phillip J Fry** is a junior sysadmin. 23 years old and fairly new on the job.
-He's been told the file server is too slow and it's his job to fix it.
+He's been told the file server is too slow and it's his job to fix it. He thinks newer hardware could fix it, but the price for SSD's the size they need would break their budget, so he needs to tweak the performance settings of the server instead.
 
 **Sarah Manning** is a part-time sysadmin at a IT startup, spending the other half of her work as a backend developer on the company's upcoming product.
 They have a new database server they set up last week, but Sarah think it's not performing as well as it could. She already set the most suitable performance profile, but feel it's not enough.
