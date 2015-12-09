@@ -11,3 +11,5 @@ A list of broader ideas for Cockpit functionality. This list is here to inspire 
 **org.freedesktop.Problems support** org.freedesktop.Problems D-Bus interface [1] has been designed for management of application failures. Currently only ABRT implements this interface, however, it would be nice if cockpit could display the detected problems. The interface has not yet been standardized thus any changes needed will be immediately included and implemented in ABRT. -- @jfilak -- [original issue #95](../issues/95)
 
 **Easy way to install firmware** An easy way to install firmware could be implemented using the fwupd daemon  https://github.com/hughsie/fwupd/blob/master/README.md -- @andreasn -- [original issue #1922](../issues/1922)
+
+**Cockpit could build and run without systemd** Some people seem to want to build and use cockpit without systemd. This would help with running on RHEL 6 for instance. Lots of work here -- @stefwalter -- [original issue #1583](../issues/1583)
