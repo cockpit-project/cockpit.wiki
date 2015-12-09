@@ -16,6 +16,8 @@ They have a new database server they set up last week, but Sarah think it's not 
 
 ## Wireframes
 
+![Mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/performance-profiles/performance-profiles.png)
+
 ## Prior art
  * [Selecting tuned profiles for file server workloads on RHEL](https://www.youtube.com/watch?v=gxyffdQHSa0)
  * [Window Server 2012](http://blogs.technet.com/b/josebda/archive/2012/11/10/windows-server-2012-file-server-tip-switch-to-the-high-performance-power-profile.aspx)
