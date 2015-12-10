@@ -15,13 +15,13 @@ Managing Docker storage is an important feature for Atomic.
  * http://docs.docker.com/userguide/dockervolumes/
 
 **Tasks:**
-* Grow var/lib/docker quota :boom:
-* Create storage pool :boom:
-* Detach storage permanently :boom:
-* Allocate storage from pool :boom:
-* Detach storage for re-use :boom:
-* [Container quotas](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Resource-Controls)
-* Monitor storage utilization :boom:
+- [x] Grow var/lib/docker quota
+- [x] Create storage pool
+- [x] Detach storage permanently
+- [x] Allocate storage from pool
+- [x] Detach storage for re-use
+- [ ] [Container quotas](https://github.com/cockpit-project/cockpit/wiki/Atomic:-Resource-Controls)
+- [x] Monitor storage utilization
 
 ### Stories:
 
