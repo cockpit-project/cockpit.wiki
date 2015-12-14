@@ -112,3 +112,21 @@ These are the rules we try to follow when working on Cockpit.
   When hubbot works on that pull request for the first time, new images will be created and published automatically, regardless of whether the tests pass or not.  (Of course, when image creation fails, no images will be published.)
 
   Once an image for a given tag has been created, it should never be changed.  If the image is wrong, you need to change the tag in the pull request again to trigger the creation of new images.
+
+# Merge Workflow
+
+We don't merge requests from the GitHub Web UI. Make sure the Pull request meets above criteria and has passed tests. Review each commit properly.
+
+```
+$ git fetch origin master
+$ git fetch origin pulls/NNNN/head
+$ git rebase -i origin/master FETCH_HEAD
+# Add 'Reviewed-by: Me <me@example.com>' to each commit
+# ...
+$ git commit --amend
+# Add 'Closes #NNNN'
+$ git log
+# Check if everything looks good
+$ git push origin HEAD:master
+$ git checkout master
+```
