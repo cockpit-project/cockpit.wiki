@@ -32,9 +32,9 @@ Need to build the user stories and workflows that will drive design.
 **Robert** works at a small IT shop. For one reason or another, he got tossed the sysadmin hat at the company.
 They have a server running Atomic, acting as a file server. If the container is running short on space, he needs to know sooner than later and allocate more storage, possibly from a second disk.
 
-**Sarah** works at a company where they have a machine running Atomic and 5 main services served by containers. The server has 4 disks set up in a pool. The five main services are: Database server, AD server, Print server, Web server, Owncloud. There have been complains that the database data transfer is not fast enough. Sarah identified the bottleneck is not in the network, but in the spinning hard drive. She therefore wants to add a SSD disk to the machine and use that as the storage for the database container instead.
-
 **David** is a freelance web developer. He's using docker a lot under Atomic to develop different websites for his customers. [The default size of 8.5Gb](http://www.projectatomic.io/docs/docker-storage-recommendation/) is getting way too small for him. His hard drive has the space, but he needs to allocate it to Atomic.
+
+**Sarah** is a part-time backend developer, part-time sysadmin at her company. They have an atomic server in a VM that she's been using for various testing for a couple of months. It has 2 extra disks attached to it's docker storage pool. She wants to reset the machine to it's initial state, and get the storage allocated back.
 
 **Workflows:**
 
@@ -51,13 +51,9 @@ Robert:
 
 Sarah: 
 
- * Runs a performance test on the database. Identifies that the slowness is in the disk and not the network.
- * Sarah orders a new big SSD disk and gets it delivered the next day.
- * She pops in the new disk in the machine.
- * Opens Cockpit. Identifies and provisions the disk.
- * She Migrates the container with the database from the old disk the new disk.
- * As a positive side-effect, since the database is now on the SSD disk, there is more space left for the other containers to use.
- * She runs a performance test against the database. The numbers are much better now.
+ * She logs in to the vm.
+ * Performs the reset action.
+ * Delete the disks from the VM.
 
 David:
 
