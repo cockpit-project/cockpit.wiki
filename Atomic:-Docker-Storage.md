@@ -49,18 +49,18 @@ Robert:
  * He tries to access the samba share from his laptop. He confirms it works fine and logs out of Cockpit again.
  * When his colleagues comes back from lunch, they ask if all went well with the disk upgrade. He confirms it did.
 
-Sarah: 
-
- * She logs in to the vm.
- * Performs the reset action.
- * Delete the disks from the VM.
-
 David:
 
  * Since the default container volume is too small for all his containers, he needs to allocate more storage to it. He has plenty of space on the hard drive to spare.
  * He logs in to Cockpit. The system informs him that he's indeed low on space for containers.
  * He stops the containers running and changes the size of the volume from 8,5 to 30 GB.
  * The system informs him of the new size and that he now have over 20GB free for containers.
+
+Sarah: 
+
+ * She logs in to the vm.
+ * Performs the reset action.
+ * Delete the disks from the VM.
 
 ### Feedback
 Please give feedback on the above!
