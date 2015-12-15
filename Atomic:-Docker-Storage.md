@@ -32,7 +32,7 @@ Need to build the user stories and workflows that will drive design.
 **Robert** works at a small IT shop. For one reason or another, he got tossed the sysadmin hat at the company.
 They have a server running Atomic, acting as a file server. If the container is running short on space, he needs to know sooner than later and allocate more storage, possibly from a second disk.
 
-**David** is a freelance web developer. He's using docker a lot under Atomic to develop different websites for his customers. [The default size of 8.5Gb](http://www.projectatomic.io/docs/docker-storage-recommendation/) is getting way too small for him. His hard drive has the space, but he needs to allocate it to Atomic.
+**David** is a freelance web developer. He's using docker a lot under Atomic to develop different websites for his customers. [The default size of 8.5Gb](http://www.projectatomic.io/docs/docker-storage-recommendation/) is getting way too small for him.
 
 **Sarah** is a part-time backend developer, part-time sysadmin at her company. They have an atomic server in a VM that she's been using for various testing for a couple of months. It has 2 extra disks attached to it's docker storage pool. She wants to reset the machine to it's initial state, and get the storage allocated back.
 
@@ -51,16 +51,17 @@ Robert:
 
 David:
 
- * Since the default container volume is too small for all his containers, he needs to allocate more storage to it. He has plenty of space on the hard drive to spare.
+ * Since the default docker pool is too small for all his containers, he needs to allocate more storage to it. The storage machine has plenty of space shared over iscsi.
  * He logs in to Cockpit. The system informs him that he's indeed low on space for containers.
- * He stops the containers running and changes the size of the volume from 8,5 to 30 GB.
+ * He connects to their storage server and selects a LUN of 20 GB.
+ * He uses this disk to expand his docker pool with 20 GB to a total of 28GB.
  * The system informs him of the new size and that he now have over 20GB free for containers.
 
 Sarah: 
 
- * She logs in to the vm.
- * Performs the reset action.
- * Delete the disks from the VM.
+ * She logs in to the VM.
+ * She performs the reset action.
+ * She then deletes the disks from the VM and has free up the storage to use for other stuff.
 
 ### Feedback
 Please give feedback on the above!
