@@ -21,7 +21,7 @@ Need to build the user stories and workflows that will drive design.
 **User stories:**
 
 **Robert** works at a small IT shop. For one reason or another, he got tossed the sysadmin hat at the company.
-They have a server running Atomic, acting as a file server. If the container is running short on space, he needs to know sooner than later and allocate more storage, possibly from a second disk.
+They have a server running Atomic that they run a number of containers on. If the server is running out of space, he needs to know sooner than later.
 
 **David** is a freelance web developer. He's using docker a lot under Atomic to develop different websites for his customers. [The default size of 8.5Gb](http://www.projectatomic.io/docs/docker-storage-recommendation/) is getting way too small for him.
 
@@ -32,10 +32,10 @@ They have a server running Atomic, acting as a file server. If the container is 
 Robert:
 
  * Robert gets informed that the file server is running low on disk space.
- * He tells his colleagues that the file server will be down during lunch since he's going to fix the storage space issue that they are running into. He takes an early lunch himself.
+ * He tells his colleagues that the server will be down during lunch since he's going to fix the storage space issue that they are running into. He takes an early lunch himself.
  * Back at the office when everyone else have left for lunch he turns off the server and pops in a new hard drive.
  * He starts up the server again and logs in to it with Cockpit from his laptop.
- * He identifies the new disk. Provisions it and adds it to the container volume group.
+ * He identifies the new disk. Provisions it and adds it to the docker storage pool.
  * The system informs him that the volume now has a lot more space and most importantly, more free space.
  * He tries to access the samba share from his laptop. He confirms it works fine and logs out of Cockpit again.
  * When his colleagues comes back from lunch, they ask if all went well with the disk upgrade. He confirms it did.
