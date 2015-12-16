@@ -4,6 +4,7 @@ Managing Docker storage is an important feature for Atomic.
 
  * For adding local or remote storage to the container storage pool.
  * Docker volume is out of scope for this feature.
+ * http://www.projectatomic.io/docs/docker-storage-recommendation/
 
 **Tasks:**
 - [x] Grow var/lib/docker quota
