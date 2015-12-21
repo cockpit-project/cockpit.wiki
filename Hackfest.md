@@ -6,10 +6,16 @@ You need:
  * Fedora 22 or 23
  * ```yum install cockpit``` or ```yum update cockpit```
  * ```systemctl enable cockpit.socket```
-
  * One time after installation, to run immediately: `systemctl start cockpit`
-
  * Login as "root" or as a user in "wheel"
+
+Or you need Vagrant:
+
+```
+$ git clone http://github.com/cockpit-project/cockpit
+$ cd cockpit
+$ sudo vagrant up
+```
    
 Handy links to get started hacking:
  * http://stef.thewalter.net/creating-plugins-for-the-cockpit-user-interface.html
