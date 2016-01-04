@@ -28,6 +28,13 @@ Two weeks later Greg is test-running the images, he tweaks a config file in the 
 
 ## Wireframes
 
+
+## Implementation
+
+ * Missing Functionality
+   * Searching for images
+   * Paginating and ordering results from API server
+
 ## Prior art
 
 * OpenShift registry: registry, imagestream and auth components
