@@ -2,6 +2,10 @@
 
 http://cockpit-project.org
 
+Connect: 
+ * Freenode IRC #cockpit
+ * [Mailing list](https://lists.fedorahosted.org/pipermail/cockpit-devel/)
+
 You need:
  * A system with Cockpit installed, like Fedora 23
  * ```yum install cockpit``` or ```yum update cockpit```
