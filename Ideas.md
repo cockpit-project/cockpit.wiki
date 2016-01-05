@@ -1,4 +1,6 @@
-A list of broader ideas for Cockpit functionality. This list is here to inspire and track things that are interesting enhancements, but nobody has actually decided to contribute (yet).
+A list of broader ideas for Cockpit functionality. This list is here to inspire and track enhancements that people have submitted but nobody has actually decided to contribute (yet).
+
+More concrete plans typically show up as [feature pages](https://github.com/cockpit-project/cockpit/wiki/Features) or [on the roadmap](https://trello.com/b/mtBhMA1l/cockpit).
 
 -----
 
