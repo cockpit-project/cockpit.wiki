@@ -121,7 +121,8 @@ We don't merge requests from the GitHub Web UI. Make sure the Pull request meets
 $ git fetch origin master
 $ git fetch origin pull/<PR-ID>/head
 $ git rebase -i origin/master FETCH_HEAD
-# Add 'Reviewed-by: Me <me@example.com>' to each commit
+# In case of multiple commits, 'reword' each commit and add
+#  'Reviewed-by: Me <me@example.com>' to each commit at the bottom of log message
 # ...
 $ git commit --amend
 # Add 'Closes #NNNN'
