@@ -20,9 +20,11 @@ He goes ahead and installs, gets the process of the operation and when it's done
 
 **Philip** logs in to the server and clicks the "Join Domain" button. He gets informed that this will bring in additional software. He goes ahead and is able to successfully join the domain.
 
-## Wireframes
 ## Prior art
 [GNOME Codec installation](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/totem-screenshot.png)
 [Firefox flash](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/firefox-flash.png)
+
+## Wireframes (work-in-progress)
+![mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/additional-software.png)
 
 ## Feedback
