@@ -23,5 +23,6 @@ He goes ahead and installs, gets the process of the operation and when it's done
 ## Wireframes
 ## Prior art
 [GNOME Codec installation](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/totem-screenshot.png)
+[Firefox flash](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/firefox-flash.png)
 
 ## Feedback
