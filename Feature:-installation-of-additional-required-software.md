@@ -24,7 +24,7 @@ He goes ahead and installs, gets the process of the operation and when it's done
 [GNOME Codec installation](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/totem-screenshot.png)
 [Firefox flash](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/firefox-flash.png)
 
-## Wireframes (work-in-progress)
+## Wireframes
 ![mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/additional-software.png)
 
 ## Feedback
