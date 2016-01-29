@@ -9,21 +9,11 @@ These are the rules we try to follow when working on Cockpit.
 
 * Each commit should adhere to the [Cockpit Coding Guidelines](https://github.com/cockpit-project/cockpit/wiki/Cockpit-Coding-Guidelines)
 
-* Each commit on master should always pass `make check` and `make check-memory`.
+* The tip of master must always pass the interation test suite
 
-  This is 'obvious' but can be subtle in practice.  The tests behave differently depending on whether you run them as root or not and whether phantomjs is installed or not, for example.  Also, changes outside of Cockpit can cause them to fail, of course.  (Maybe glib introduced a new memory leak which our tests will find.)  So this needs some common sense, as always.
+  A fleet of robots run the integration tests for each pull request.
 
-  Travis runs these checks for pull requests and you shouldn't merge any pull request that is not "Travis Green".  Travis will only check the tip of a pull request, so for extra perfection points, run "make check-memory" on each commit when you add your "Reviewed-by" line.
-
-* The tip of master must always pass `check-verify`.
-
-  Since `check-verify` takes so long and is so annoying to use, we only require the current tip to pass it, not each individual commit.  This ensures that people always have a stable base for new work.
-
-  Hubbot runs check-verify for each pull request.  It rebases the pull request onto master and it will thus also find pull requests that need manual rebasing.
-
-  Be careful when merging a pull request that isn't "Hubbot Green".  The integration tests performed by `check-verify` are slow and brittle, and not all failures are caused by bugs in the pull request, but don't just blame every failure on the crappy tests.
-
-  Hubbot only works on pull requests by a small number of explicitly trusted people.  (Otherwise it would be too easy to run arbitrary code on our CI machines.)  You can trigger hubbot manually for other pull requests with the `trigger-hubbot` script available from https://github.com/cockpit-project/hubbot or add the [`testable`](https://github.com/cockpit-project/cockpit/labels/testable) label on a pull request.
+  Be careful when merging a pull request that have failed a few integration tests.  The integration tests performed are slow and brittle, and not all failures are caused by bugs in the pull request, but don't just blame every failure on the crappy tests.
 
 * Review comments are made on the 'diff' of a pull request, not on its commits.
 
@@ -98,20 +88,6 @@ These are the rules we try to follow when working on Cockpit.
 * A pull request that depends on other pull requests declares that in its description.
 
   When the commits of a pull request sit on top of the commits of another pull request, it's not easy to see from github where one pull request ends and the other begins.  Thus, it is import to note dependencies explicitly so that the reviewer is less likely to get confused.
-
-* New test machine images are made via pull requests.
-
-  [ This is work in progress, the following describes how it is supposed to work, but we haven't done this very much yet.  So there might be bugs. ]
-
-  The filesystem images used to create the test machines for `check-verify` do not change spontaneously.  Thus, `check-verify` is reasonably isolated from changes in our base distributions.
-
-  Of course, the test machine images should not get too old, and we need to change them when the dependencies of Cockpit change.
-
-  To update them, make a pull request and change the 'tag' of the flavor/os combinations that you want to create new images for.  The tags are defined in `.../test/cockpit.conf` and `.../test/ipa.conf`.  You should use a tag that has never been used before.  We don't have any fixed rules yet for how to choose a new tag, so this needs some coordination.
-
-  When hubbot works on that pull request for the first time, new images will be created and published automatically, regardless of whether the tests pass or not.  (Of course, when image creation fails, no images will be published.)
-
-  Once an image for a given tag has been created, it should never be changed.  If the image is wrong, you need to change the tag in the pull request again to trigger the creation of new images.
 
 # Merge Workflow
 
