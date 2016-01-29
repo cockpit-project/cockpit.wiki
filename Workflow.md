@@ -9,11 +9,11 @@ These are the rules we try to follow when working on Cockpit.
 
 * Each commit should adhere to the [Cockpit Coding Guidelines](https://github.com/cockpit-project/cockpit/wiki/Cockpit-Coding-Guidelines)
 
-* The tip of master must always pass the interation test suite
+* The tip of master must always pass the test suites
 
-  A fleet of robots run the integration tests for each pull request.
+  A fleet of robots run the test suites for each pull request.  This includes unit tests, integration tests, and browser-compatability tests.
 
-  Be careful when merging a pull request that have failed a few integration tests.  The integration tests performed are slow and brittle, and not all failures are caused by bugs in the pull request, but don't just blame every failure on the crappy tests.
+  The integration tests performed are slow and brittle, and not all failures are caused by bugs in the pull request, but don't just blame every failure on the crappy tests.
 
 * Review comments are made on the 'diff' of a pull request, not on its commits.
 
