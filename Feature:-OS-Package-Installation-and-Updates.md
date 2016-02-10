@@ -4,7 +4,7 @@ This happens in a couple of cases in Cockpit, such as for docker (won't be insta
  * Error cases for failures of installation.
  * Number of dependencies before installation.
  * Avoid offering from unsigned repos if possible, and just hide those.
- * Enabling repositories of things you pay for
+ * We need some way of finding software you paid for, but that is in repositories that are not enabled.
 
 ## Stories
 
