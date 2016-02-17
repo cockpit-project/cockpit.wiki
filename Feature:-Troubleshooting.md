@@ -2,7 +2,7 @@
 Overview and workflow of high-level issues in Cockpit.
 Type of issues:
  * [SELinux Errors](https://github.com/cockpit-project/cockpit/wiki/Feature:-SELinux-Troubleshooting)
- * [Coverty scans](https://trello.com/c/sE5cjZ6C/217-container-image-scanning)
+ * [Container Image Scanning](https://trello.com/c/sE5cjZ6C/217-container-image-scanning)
  * Storage errors
 
 ## Stories
