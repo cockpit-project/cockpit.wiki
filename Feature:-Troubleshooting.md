@@ -28,4 +28,9 @@ He looks at the container error. It's an old image they don't use any more, so h
 
 ## Wireframes
 ## Prior art
+ * [Windows server 2012](http://social.technet.microsoft.com/wiki/contents/articles/13443.windows-server-2012-server-manager-troubleshooting-guide-part-i-overview.aspx)
+ * [Oracle Enterprise manager](http://www.bluemedora.com/blog/oracle-em-plug-in-for-vmware-fp1-deep-dive-part-1-the-20000-foot-view-of-vsphere/)
+[vSphere web client](https://www.youtube.com/watch?v=jmNHjcL5668)
+[vSphere thick client](http://www.virtualizationadmin.com/articles-tutorials/vmware-esx-and-vsphere-articles/general/5-things-need-know-about-vmware-vsphere-alarms.html)
+
 ## Feedback
