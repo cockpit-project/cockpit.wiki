@@ -30,6 +30,8 @@ The page says it can't run the system, because a component is missing and sugges
 
 
 ## Prior art
+ * GNOME Software [1](https://blogs.gnome.org/hughsie/files/2014/03/gnome-software-312-installing.png) [2](https://fedoraproject.org/w/uploads/a/af/Gnome_software_updates_1.png) [3](https://fedoraproject.org/w/uploads/e/ec/Gnome_software_updates_2.png)
+
 
 ## Wireframes
 
