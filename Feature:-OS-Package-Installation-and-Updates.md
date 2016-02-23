@@ -34,7 +34,7 @@ The page says it can't run the system, because a component is missing and sugges
  * Wordpress [Guide](http://www.sitepoint.com/a-guide-to-updating-wordpress/) [Screenshot](https://wpengine.com/wp-content/uploads/2012/05/Wordpress-Updates-3.png)
  * Windows Server [1](https://msdnshared.blob.core.windows.net/media/TNBlogsFS/prod.evol.blogs.technet.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/00/46/91/metablogapi/4035.image_7D82365C.png)
 [2](http://winsupersite.com/site-files/winsupersite.com/files/uploads/2013/06/ur2-ws2012e.jpg)
- * [Synology Diskstation 5.0](http://blog.steelooper.com/2014/08/synology-make-sure-it-is-up-to-date.html)
+ * Synology Diskstation 5.0 [Article](http://blog.steelooper.com/2014/08/synology-make-sure-it-is-up-to-date.html) [Video](https://www.youtube.com/watch?v=M8q-Wt_2PqY)
 ## Wireframes
 
 ## Feedback
