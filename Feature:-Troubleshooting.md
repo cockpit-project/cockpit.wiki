@@ -4,6 +4,9 @@ Type of issues:
  * [SELinux Errors](https://github.com/cockpit-project/cockpit/wiki/Feature:-SELinux-Troubleshooting)
  * [Container Image Scanning](https://trello.com/c/sE5cjZ6C/217-container-image-scanning)
  * Storage errors
+  * Degenerated RAID
+  * S.M.A.R.T Errors about failing disks.
+  * Low disk space
 
 ## Stories
 
