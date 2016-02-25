@@ -30,6 +30,12 @@ Robert logs in to the server for the first time in a while. He gets SELinux erro
 He looks at the container error. It's an old image they don't use any more, so he deletes it. He then moves on to the SELinux error. It seems it was due to a misconfiguration in one of their apps, so he fixes that.
 
 ## Wireframes
+
+![Troubleshooting flow](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/error-flow.png)
+
+![Troubleshooting](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/troubleshooting.png)
+
+
 ## Prior art
  * [Windows server 2012](http://social.technet.microsoft.com/wiki/contents/articles/13443.windows-server-2012-server-manager-troubleshooting-guide-part-i-overview.aspx)
  * [Oracle Enterprise manager](http://www.bluemedora.com/blog/oracle-em-plug-in-for-vmware-fp1-deep-dive-part-1-the-20000-foot-view-of-vsphere/)
