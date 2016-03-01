@@ -7,6 +7,7 @@ Type of issues:
   * Degenerated RAID
   * S.M.A.R.T Errors about failing disks.
   * Low disk space
+  * Disks with multiple device files but no multipath device
 
 ## Stories
 
