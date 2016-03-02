@@ -1,3 +1,7 @@
+## Overview
+The idea here is to give high level notifications about problems going on with the system.
+[Trello card](https://trello.com/c/EAqZACNS/269-troubleshooting)
+
 ## Scope
 Overview and workflow of high-level issues in Cockpit.
 Type of issues:
