@@ -36,7 +36,7 @@ He looks at the container error. It's an old image they don't use any more, so h
 
 ## Wireframes
 
-![Troubleshooting flow](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/error-flow.png)
+[![Troubleshooting flow](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/error-flow.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/error-flow.png)
 
 ![Troubleshooting](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/troubleshooting.png)
 
