@@ -44,3 +44,6 @@ He looks at the container error. It's an old image they don't use any more, so h
  * [vSphere thick client](http://www.virtualizationadmin.com/articles-tutorials/vmware-esx-and-vsphere-articles/general/5-things-need-know-about-vmware-vsphere-alarms.html)
 
 ## Feedback
+
+A surprisingly difficult question for Phillip to work out is which physical disk to pull. He has to translate some information, e.g., a device file, a multipath device node, a serial number, a WWID into, sometimes but not always, a particular bay in an enclosure device. If he has had unusual foresight,
+he has a piece of paper, showing the layout of the enclosures and labels attached with, for example, the WWIDs of the disks in each enclosure. If not, he may be able to locate the offending disk by blinking a status LED. It is lucky that he has only three arrays to deal with, and they are in the same rack, so he will probably be looking in the correct direction if the LED blinks. -mulkieran
