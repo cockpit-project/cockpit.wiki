@@ -36,14 +36,11 @@ He looks at the container error. It's an old image they don't use any more, so h
 
 ## Wireframes
 
-[![Troubleshooting flow](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/error-flow.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/error-flow.png)
+[![Troubleshooting Flow][troubleshooting-flow]][troubleshooting-flow]
+[![Troubleshooting][troubleshooting]][troubleshooting]
 
-[![Troubleshooting](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/troubleshooting.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/troubleshooting.png)
-
-[![Troubleshooting Flow][error-flow]][error-flow]
-
-
-[error-flow]: https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/error-flow.png
+[troubleshooting-flow]: https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/error-flow.png
+[troubleshooting]: https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/troubleshooting/troubleshooting.png
 
 ## Prior art
  * [Windows server 2012](http://social.technet.microsoft.com/wiki/contents/articles/13443.windows-server-2012-server-manager-troubleshooting-guide-part-i-overview.aspx)
