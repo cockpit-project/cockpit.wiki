@@ -30,7 +30,7 @@ The page says it can't run the system, because a component is missing and sugges
 
 
 ## Prior art
- * GNOME Software - Updates [2](https://fedoraproject.org/w/uploads/a/af/Gnome_software_updates_1.png)
+ * [GNOME Software - Updates](https://fedoraproject.org/w/uploads/a/af/Gnome_software_updates_1.png)
  * GNOME Software - Disabled repositories [Blog post](https://blogs.gnome.org/hughsie/2015/01/09/finding-hidden-applications-with-gnome-software/)
 * GNOME Software - Installed packages
  * Wordpress - Updates [Guide](http://www.sitepoint.com/a-guide-to-updating-wordpress/) [Screenshot](https://wpengine.com/wp-content/uploads/2012/05/Wordpress-Updates-3.png)
