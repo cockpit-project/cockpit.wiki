@@ -32,7 +32,7 @@ The page says it can't run the system, because a component is missing and sugges
 ## Prior art
  * [GNOME Software - Updates](https://fedoraproject.org/w/uploads/a/af/Gnome_software_updates_1.png)
  * [GNOME Software - Disabled repositories](https://blogs.gnome.org/hughsie/2015/01/09/finding-hidden-applications-with-gnome-software/)
-* [GNOME Software - Installed packages](https://blogs.gnome.org/hughsie/files/2014/03/gnome-software-312-installing.png)
+ * [GNOME Software - Installed packages](https://blogs.gnome.org/hughsie/files/2014/03/gnome-software-312-installing.png)
  * Wordpress - Updates [Guide](http://www.sitepoint.com/a-guide-to-updating-wordpress/) [Screenshot](https://wpengine.com/wp-content/uploads/2012/05/Wordpress-Updates-3.png)
  * Windows Server [1](https://msdnshared.blob.core.windows.net/media/TNBlogsFS/prod.evol.blogs.technet.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/00/46/91/metablogapi/4035.image_7D82365C.png)
 [2](http://winsupersite.com/site-files/winsupersite.com/files/uploads/2013/06/ur2-ws2012e.jpg)
