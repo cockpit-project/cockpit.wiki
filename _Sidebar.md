@@ -7,6 +7,7 @@
  * [Workflow and Review Criteria](Workflow)
 
 **Design Guidelines**
+ * [Interface Styleguide](https://github.com/cockpit-project/cockpit/wiki/Interface-Styleguide)
  * [Dialogs](https://github.com/cockpit-project/cockpit/wiki/HIG:-Dialogs)
  * [Grammar](https://github.com/cockpit-project/cockpit/wiki/Grammar)
 
