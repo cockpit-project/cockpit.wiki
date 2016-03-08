@@ -1,5 +1,3 @@
-# Interface Styleguide for Cockpit
-
 ## Introduction
 
 [TBD: add intro]
