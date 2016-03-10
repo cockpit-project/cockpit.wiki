@@ -9,7 +9,7 @@ last year's description [here](https://fedoraproject.org/wiki/Summer_coding_idea
 
 Systemd provides timers for calendar time events and monotonic time events (http://www.freedesktop.org/software/systemd/man/systemd.timer.html, https://wiki.archlinux.org/index.php/Systemd/Timers). A major component of the Fedora Server is the Cockpit Project, a web-based management console for servers.
 
-Some preliminary designs for timers in Cockpit exist at https://trello.com/c/1B2lZViZ/74-timers-and-cron, although these are just intended as guidelines to get started.
+Some designs for timers in Cockpit exist at https://trello.com/c/1B2lZViZ/74-timers-and-cron.
 
 Required:
 * JavaScript (ideally jQuery)
