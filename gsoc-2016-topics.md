@@ -43,7 +43,7 @@ FreeIPA is a domain and directory server. This task implements a UI for setting 
 
 The Rolekit Project provides a platform API for deploying Server Roles such as FreeIPA onto a system. Currently, it supports creating a Domain Controller (based on FreeIPA) or a Database Server (based on PostgreSQL). A major component of the Fedora Server is the Cockpit Project, a web-based management console for servers. The goal of this effort would be to enhance the Cockpit UI so that an administrator could deploy the FreeIPA role.
 
-Some preliminary designs for timers in Cockpit exist at https://trello-attachments.s3.amazonaws.com/546da321cb461443a7f2bd50/2458x3456/e4f09eb85deb1c95d132b77646cb1463/roles.png, and will be updated as the time for summer of code nears.
+Some designs for rolekit integration into Cockpit exist at https://trello.com/c/7CZqL9AQ/54-rolekit-integration-for-domain-controller.
 
 Required:
 * JavaScript (ideally jQuery)
@@ -64,6 +64,8 @@ Difficulty Level:
 * Intermediate
 
 Expected outcomes
-Success Conditions: A user of the Cockpit UI must be able to deploy a Domain Controller while providing the minimum set of necessary information to the UI. The UI must optionally allow more advanced settings to be selected. The UI must also provide a link post-deployment that allows the user to browse to the Domain Controller administration UI.
+* A user of the Cockpit UI is able to deploy a Domain Controller while providing the minimum set of necessary information to the UI
+* The UI allows more advanced settings to be selected
+* The UI also provides a link post-deployment that allows the user to browse to the Domain Controller administration UI
 
 Mentor(s): Dominik Perpeet, Peter Volpe
