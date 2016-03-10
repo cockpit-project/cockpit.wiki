@@ -1,9 +1,5 @@
 Fedora ideas go [here](https://fedoraproject.org/wiki/Summer_coding_ideas_for_2016)
 
-Mentors from Cockpit
-* Dominik Perpeet
-* Peter Volpe
-
 # Cockpit support for systemd timers
 last year's description [here](https://fedoraproject.org/wiki/Summer_coding_ideas_for_2015#Cockpit_support_for_systemd_timers)
 
@@ -31,9 +27,55 @@ Expected outcomes
 * The UI optionally allows more advanced settings to be selected
 * Functionality of added features is tested via unit and/or integration tests
 
-Mentor(s): Dominik Perpeet, Peter Volpe
+# OStree Repositories
 
-# ostree
+Cockpit provides an interface for updating the installed software on Atomic systems using rpm-ostree. Admins should be able to examine the OSTree repos enabled on a machine, and add/edit/remove them via Cockpit.
+
+Required:
+* JavaScript (ideally angular)
+* Fedora or other Linux
+
+Bonus Skills:
+* Familiarity with D-BUS
+* Familiarity with Python (2.7)
+* Familiarity with OSTree
+* Experience working in Linux distributions
+
+Libraries and Software:
+* cockpit (http://cockpit-project.org/)
+* rpm-ostree (https://github.com/projectatomic/rpm-ostree)
+
+Difficulty Level:
+* Beginner to intermediate
+
+Expected outcomes
+* A user of the Cockpit UI is able to examine the OSTree repos enabled on a machine, and add/edit/remove them.
+* Functionality of added features is tested via unit and/or integration tests
+
+# OStree Rebases
+
+Cockpit provides an interface for updating the installed software on Atomic systems using rpm-ostree. Admins should be able to 'rebase' to a different operating system channel or timeline via Cockpit.
+
+Required:
+* JavaScript (ideally angular)
+* Fedora or other Linux
+
+Bonus Skills:
+* Familiarity with D-BUS
+* Familiarity with Python (2.7)
+* Familiarity with OSTree
+* Experience working in Linux distributions
+
+Libraries and Software:
+* cockpit (http://cockpit-project.org/)
+* rpm-ostree (https://github.com/projectatomic/rpm-ostree)
+
+Difficulty Level:
+* Beginner to intermediate
+
+Expected outcomes
+* A user of the Cockpit UI is able to be able to 'rebase' to a different operating system channel or timeline via Cockpit.
+* Functionality of added features is tested via unit and/or integration tests
 
 # Setup a FreeIPA server in Cockpit using Rolekit
 
@@ -67,5 +109,3 @@ Expected outcomes
 * A user of the Cockpit UI is able to deploy a Domain Controller while providing the minimum set of necessary information to the UI
 * The UI allows more advanced settings to be selected
 * The UI also provides a link post-deployment that allows the user to browse to the Domain Controller administration UI
-
-Mentor(s): Dominik Perpeet, Peter Volpe
