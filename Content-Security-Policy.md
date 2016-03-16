@@ -16,11 +16,15 @@ Some javascript libraries need to be aware of CSP, and adjust their behavior to 
 
  * **angular**: Works
    * Has a CSP mode, which makes it somewhat slower because eval() is disabled.
- * **bootstrap-select**: Doesn't work
+ * **bootstrap-select**: Doesn't work.
+   * Removing its use.
  * **jQuery**: Works
  * **less**: Fails when used in the browser
    * Requires: ```style-src 'self' 'unsafe-inline' 'unsafe-eval'```
+   * TODO: Change less to support an nonce
+ * **react**: Works
+   * TODO: Update a browser based JSX transformer to support an nonce
  * **term.js**: Needs patches
-   * Patches are available to make this work
+   * https://github.com/chjj/term.js/pull/115
 
 The list is incomplete.
