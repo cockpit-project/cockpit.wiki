@@ -1,4 +1,6 @@
-Search/List/Delete Images in Cluster Registry
+[Further work here](https://github.com/cockpit-project/cockpit/wiki/Image-Registry)
+
+Scope: Search/List/Delete Images in Cluster Registry
 
 ### Notes
 
