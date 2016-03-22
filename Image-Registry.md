@@ -16,7 +16,7 @@ The registry implementation in an Openshift, Origin or Atomic Platform Kubernete
 
 **No image search**: The API does not support searching for images. Images are categorized by project.
 
-**Cannot use normal credentials at ```docker login```**: One must paste a long docker login command from the interface into the command line before it used. One cannot simply type their usual Origin or Openshift credentials at the ```docker login``` prompts.
+**Cannot use normal credentials at ```docker login```**: One must paste a long docker login command from the interface into the command line before it used. One cannot simply type their usual Origin or Openshift credentials at the ```docker login``` prompts. [Card](https://trello.com/c/XWtly5p1/621-spike-support-integrating-docker-registry-login-with-openshift-credentials)
 
 **```docker login``` expires after 24 hours**: A login on the command-line (copied as described above) expires after 24 hours. It stops being valid even though it's cached by the docker client.
 
