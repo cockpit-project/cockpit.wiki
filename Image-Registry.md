@@ -22,13 +22,12 @@ The registry implementation in an Openshift, Origin or Atomic Platform Kubernete
 
 **Doesn't scale**: The API does not support paging or sorting. Therefore the interface loads all the images in the selected projects. If many images are present, then scaling issues will be present.
 
-**Projects not tracked properly**: Unlike the rest of the interface, one will not see a new project immediately when adding a project from the command line or another tool that interacts with the API. 
+**Projects not tracked properly**: Unlike the rest of the interface, one will not see a new project immediately when adding a project from the command line or another tool that interacts with the API. [Issue](https://github.com/openshift/origin/issues/6630)
 
-**Cannot see Docker Image layers as non-admin user**: The interface displays the layers that make up an image. However due to API limitations one cannot see these layers as a non-admin user.
+**Cannot see Docker Image layers as non-admin user**: The interface displays the layers that make up an image. However due to API limitations one cannot see these layers as a non-admin user. [Issue](https://github.com/openshift/origin/issues/7880)
 
 **Cluster admin cannot ues docker command line**: The token based API authentication used by ```docker login``` is not available to the Cluster ```system:admin``` account. Another account must be used.
 
-**Same image pushed twice shown multiple times**: The same image tagged twice and then pushed into the registry twice will have different named identifiers in the API. The interface will show them separately.
+**Same image pushed twice shown multiple times**: The same image tagged twice and then pushed into the registry twice will have different named identifiers in the API. The interface will show them separately. [Issue](https://github.com/openshift/origin/issues/6564)
 
 **Cannot discover the name of the registry to access**: The various command lines displayed in the interface will often not display the correct registry address to use. There's no way to discover this via the API for normal users.
-
