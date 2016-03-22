@@ -47,5 +47,3 @@ Two weeks later Greg is test-running the images, he tweaks a config file in the 
 * [JFrog Artifactory](https://www.jfrog.com/artifactory/) 
 * [Sonatype Nexus](http://www.sonatype.org/nexus/)
 
-## Feedback
-
