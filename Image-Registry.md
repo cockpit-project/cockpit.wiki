@@ -1,49 +1,34 @@
-## Notes
-* Allow an organization to set up container repositories and handle the permissions to those for a group of developers and allow those developers to pull and push from and to that repository.
-* [Trello card](https://trello.com/c/TgkJXxKY/232-docker-image-registry-admin)
+When running Origin, Openshift or Atomic Platform as a Kubernetes cluster, the images in the inbuilt registry will be listed in the Cluster view.
 
-## Stories
+You can also run just the registry view directly, for both project admins, and other users of the cluster.
 
-**Sarah** is a part-time backend developer, part-time sysadmin at a mid-sized software developer consultancy. They have moved most of their development to a container-based model. A lot of the projects they are working on are not public, and she's valuing her customers privacy, so she needs a self-hosted solution.
-She wants full control over what individuals or what teams gets view and write access to what repositories and images. Everyone in the company is authenticated against the company's domain controller.
-Their development workflow go in 3 distinct phases: Development, Testing and Production. Images need to be able to move between those.
+## Running the Registry interface
 
-**Josh** and **Eric** are devops at Sarah's company. **Jane** is their team lead
+...
 
-**Greg** and **Frank** are on the company's QA-team. They look very similar, and people mix them up all the time.
+## Limitations
 
-## Workflows
+The registry implementation in an Openshift, Origin or Atomic Platform Kubernetes cluster and its API have several limitations. Since the UI just talks to the cluster, these issues need to be solved at the cluster level, rather thin in the user interface.
 
-This is a brand new repository server. It's joined to the domain hackershop.lan. **Sarah** logs in and creates the users "Josh", "Eric" and "Jane". She creates a repository called "Skyfield", same as the projects codename. Sarah gives all 3 users read/write access to the repository Skyfield.
-**Greg and Frank** from the QA team needs access as well, in order to test the images. Sarah creates their users and adds them to the group "QA". She sets the ability for the group to have read only access to the repository.
+**Deletion of images**: Deleting an image doesn't actually remove its data from the registry storage. This will happen opportunistically later when the cluster decides the image is no longer in use.
 
-Sarah then goes over to **Jane's** cubicle and let her know that everything is set up.
-Jane fires up a terminal and run "docker login" against the domain address images.hackershop.lan
-Jane logs in, tags an fedora base image (does she tag it Skylake?) and pushes it.
+**Replacing an image**: Replacing an image doesn't actually replace its data in the registry store. It is stored as history, and cleaned up opportunistically later when the cluster decides the image is no longer in use.
 
-Jane then asks **Josh and Eric** the address to the server and asks them to pull the skylake image.
-Eric makes some rudimentary changes, tags the image and pushes it to the server.
+**No image search**: The API does not support searching for images. Images are categorized by project.
 
-Two weeks later Greg is test-running the images, he tweaks a config file in the image to see if it does any difference to a thing that he's failing to get running. Apparently it doesn't, so he wants to pull it again. He accidentally writes push instead of pull, but since he only has write access he's unable to push his changes to the central repository. 
+**Cannot use normal credentials at ```docker login```**: One must paste a long docker login command from the interface into the command line before it used. One cannot simply type their usual Origin or Openshift credentials at the ```docker login``` prompts.
 
-## Wireframes
+**```docker login``` expires after 24 hours**: A login on the command-line (copied as described above) expires after 24 hours. It stops being valid even though it's cached by the docker client.
 
+**Doesn't scale**: The API does not support paging or sorting. Therefore the interface loads all the images in the selected projects. If many images are present, then scaling issues will be present.
 
-## Implementation
+**Projects not tracked properly**: Unlike the rest of the interface, one will not see a new project immediately when adding a project from the command line or another tool that interacts with the API. 
 
- * Missing Functionality
-   * Searching for images
-   * Paginating and ordering results from API server
+**Cannot see Docker Image layers as non-admin user**: The interface displays the layers that make up an image. However due to API limitations one cannot see these layers as a non-admin user.
 
-## Prior art
+**Cluster admin cannot ues docker command line**: The token based API authentication used by ```docker login``` is not available to the Cluster ```system:admin``` account. Another account must be used.
 
-* OpenShift registry: registry, imagestream and auth components
-* [Suse Portus](https://github.com/SUSE/Portus)
-* [CoreOS Enterprise Registry](https://quay.io/tour/)
-* Docker Hub Trusted Registry
-* [Google Enterprise Registry](https://cloud.google.com/container-registry/)
-* [Amazon Registry](https://aws.amazon.com/ecr/)
-* Former Artifact Repositories
-* [JFrog Artifactory](https://www.jfrog.com/artifactory/) 
-* [Sonatype Nexus](http://www.sonatype.org/nexus/)
+**Same image pushed twice shown multiple times**: The same image tagged twice and then pushed into the registry twice will have different named identifiers in the API. The interface will show them separately.
+
+**Cannot discover the name of the registry to access**: The various command lines displayed in the interface will often not display the correct registry address to use. There's no way to discover this via the API for normal users.
 
