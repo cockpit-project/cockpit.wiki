@@ -18,5 +18,4 @@ Feature pages currently being planned or code in progress. Cockpit does design d
 ### Kubernetes
 
  * [Add Cluster Node](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Add-cluster-node)
- * [Image Registry Admin](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Registry-admin)
  * [Auth and Access Control](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Accounts-access)
