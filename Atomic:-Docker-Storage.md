@@ -55,5 +55,9 @@ Sarah:
  * She performs the reset action.
  * She then deletes the disks from the VM and has free up the storage to use for other stuff.
 
+### Mockup
+
+[![Atomic Docker container storage mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/containers/container-storage.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/containers/container-storage.png)
+
 ### Feedback
 Please give feedback on the above!
