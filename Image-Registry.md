@@ -6,11 +6,11 @@ You can also run just the registry view directly, for both project admins, and o
 
 Running software on Openshift requires forethought, planning and configuration. In particular, in order to run the registry interface as a pod you need to first decide the host name that it will be accessible at. This is the host name part of its URL.
 
-Next use the following commands to deploy the registry pod and service. You'll need to have admin access to the Openshift cluster, as an OAuth client needs to be created. Replace the ```XXX``` with the host name you want to make the registry accessible at. In addition replace ```YYY``` with the host name of the Openshift API server.
+Next use the following commands to deploy the registry pod and service. You'll need to have admin access to the Openshift cluster, as an OAuth client needs to be created. Replace the ```XXX``` with the host name you want to make the registry accessible at. In addition replace ```YYY``` with the host name of the Openshift API server. Replace ```ZZZ``` with the host name of the Openshift registry itself.
 
 ```
 $ curl -o openshift-cockpit.template https://raw.githubusercontent.com/cockpit-project/cockpit/master/containers/openshift-cockpit.template
-$ oc process -f openshift-cockpit.template -v COCKPIT_KUBE_URL=https://XXX,OPENSHIFT_OAUTH_PROVIDER_URL=https://YYY:8443,REGISTRY_ONLY=true | oc create -f -
+$ oc process -f openshift-cockpit.template -v COCKPIT_KUBE_URL=https://XXX,OPENSHIFT_OAUTH_PROVIDER_URL=https://YYY:8443,REGISTRY_ONLY=true,REGISTRY_HOST=ZZZ | oc create -f -
 ```
 
 You'll now need to setup a Route object to expose the pod at the URL you decided on above. You can access the registry interface on port 9000 of the host name you chose.
@@ -35,7 +35,7 @@ The registry implementation in an Openshift, Origin or Atomic Platform Kubernete
 
 **Cannot see Docker Image layers as non-admin user**: The interface displays the layers that make up an image. However due to API limitations one cannot see these layers as a non-admin user. [Issue](https://github.com/openshift/origin/issues/7880)
 
-**Cluster admin cannot ues docker command line**: The token based API authentication used by ```docker login``` is not available to the Cluster ```system:admin``` account. Another account must be used.
+**Cluster admin cannot use docker command line**: The token based API authentication used by ```docker login``` is not available to the Cluster ```system:admin``` account. Another account must be used.
 
 **Same image pushed twice shown multiple times**: The same image tagged twice and then pushed into the registry twice will have different named identifiers in the API. The interface will show them separately. [Issue](https://github.com/openshift/origin/issues/6564)
 
