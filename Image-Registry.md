@@ -13,7 +13,7 @@ $ curl -o openshift-cockpit.template https://raw.githubusercontent.com/cockpit-p
 $ oc process -f openshift-cockpit.template -v COCKPIT_KUBE_URL=https://XXX,OPENSHIFT_OAUTH_PROVIDER_URL=https://YYY:8443,REGISTRY_ONLY=true,REGISTRY_HOST=ZZZ | oc create -f -
 ```
 
-You'll now need to setup a Route object to expose the pod at the URL you decided on above. You can access the registry interface on port 9000 of the host name you chose.
+You'll now need to setup a Route object to expose the pod at the URL you decided on above. You can access the registry interface on https port of the host name you chose.
 
 ## Limitations
 
