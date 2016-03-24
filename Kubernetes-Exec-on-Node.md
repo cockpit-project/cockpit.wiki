@@ -63,8 +63,10 @@ Characteristics:
  * The PAM module gets the the API server address from kubelet kubeconfig.
  * The PAM module authenticates and connects to API server using (ssh) login credentials.
  * The PAM module checks access against the API server.
+ * Compatible with tools that use SSH access, but not compatible with SSH keys.
 
 Cons:
  * Not resilient to kubelet failure. If kubelet dies, access to the node is gone.
  * Access control is challenging here, done during login by the PAM module against the API server. 
  * Due to above probably not compatible with stock kubernetes, just Origin/Openshift/Atomic
+ * Requires adaptation of calling tools to be able to load credentials or tokens ... usually not something implemented in SSH using tools.
