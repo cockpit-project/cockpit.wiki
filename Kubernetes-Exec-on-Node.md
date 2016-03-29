@@ -4,7 +4,7 @@ In a pure cloud environment Nodes are often designed to be managed by a complete
 
 **Goal:** Gate access to an operating system cluster based on Kubernetes access. Both [Commissaire](https://github.com/projectatomic/commissaire) and Cockpit and other hybrid cloud management/configuration scripts want to have access to a node without inventing yet another form of authentication and access control.
 
-Notable failure modes:
+Notable failure modes, an ideal solution solves all of these:
 
  * Cluster related: kubelet API master, certificate expiry. Execute commands on non-healthy members of a cluster.
  * Docker or container related: Docker daemon failed to start or cannot execute a container, disk space or security problems.
@@ -25,6 +25,7 @@ Use SSH keys to continue to access Kubernetes nodes, but use an AuthorizedKeysCo
    * Removes keys that have expired.
 
 **Characteristics:**
+ * Covers all of above failure modes.
  * Whoever has access to write to a kubernetes Node object has access to nodes that have opted in. 
  * Opt in by either an operating system or deployment mechanism by setting/clearing AuthorizedKeysCommand
  * Access does not disappear if kubelet dies.
@@ -45,7 +46,7 @@ Kubernetes API has a facility for connecting to TCP sockets on the node via ```/
  * Access control is via a new verb / resource
 
 **Cons:**
- * Not resilient to kubelet failure. If kubelet dies, access to the node is gone.
+ * Not resilient to cluster failure. If kubelet dies or doesn't come up after a reboot, access to the node is gone.
  * Opt in needs to be at the kubelet argument level.
  * New API needs retrofiting into all the callers, or wrappers built.
    * For example Ansible doesn't work out of the box.
@@ -73,7 +74,7 @@ Add a PAM module installed on the nodes that validates credentials against the A
  * Compatible with tools that use SSH access, but not compatible with SSH keys.
 
 **Cons:**
- * Not resilient to kube master failure. Without access to the master the login credentials
+ * Not resilient to kube master failure. Without access to the master the login credentials cannot be validated.
  * Access control is challenging here, done during login by the PAM module against the API server. 
  * Due to above probably not compatible with stock kubernetes, just Origin/Openshift/Atomic
  * Requires adaptation of calling tools to be able to use credentials or tokens ... less often implemented in SSH using tools.
