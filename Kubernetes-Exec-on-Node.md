@@ -66,7 +66,7 @@ Add a PAM module installed on the nodes that validates credentials against the A
  * Compatible with tools that use SSH access, but not compatible with SSH keys.
 
 **Cons:**
- * Not resilient to kubelet failure. If kubelet dies, access to the node is gone.
+ * Not resilient to kube master failure. Without access to the master the login credentials
  * Access control is challenging here, done during login by the PAM module against the API server. 
  * Due to above probably not compatible with stock kubernetes, just Origin/Openshift/Atomic
  * Requires adaptation of calling tools to be able to load credentials or tokens ... usually not something implemented in SSH using tools.
