@@ -2,7 +2,7 @@
 
 In a pure cloud environment Nodes are often designed to be managed by a completely different persona than Kubernetes admins. In a hybrid cloud environment, it's far more common that the same DevOps cluster admin would want access to the Nodes, when troubleshooting issues and so on.
 
-**Goal:** Gate access to an operating system cluster based on Kubernetes access. Both [Commissaire](https://github.com/projectatomic/commissaire) and Cockpit and other hybrid cloud management/configuration scripts want to have access to a node's without inventing yet another form of authentication and access control.
+**Goal:** Gate access to an operating system cluster based on Kubernetes access. Both [Commissaire](https://github.com/projectatomic/commissaire) and Cockpit and other hybrid cloud management/configuration scripts want to have access to a node without inventing yet another form of authentication and access control.
 
 Brainstormed ideas follow.
 
