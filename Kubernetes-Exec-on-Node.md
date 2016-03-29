@@ -4,6 +4,13 @@ In a pure cloud environment Nodes are often designed to be managed by a complete
 
 **Goal:** Gate access to an operating system cluster based on Kubernetes access. Both [Commissaire](https://github.com/projectatomic/commissaire) and Cockpit and other hybrid cloud management/configuration scripts want to have access to a node without inventing yet another form of authentication and access control.
 
+Notable failure modes:
+
+ * Cluster related: kubelet API master, certificate expiry. Execute commands on non-healthy members of a cluster.
+ * Docker or container related: Docker daemon failed to start or cannot execute a container, disk space or security problems.
+ * Upgrade failures: Used to work, but failure after a node OS upgrade and reboot.
+ * Misconfiguration failure: Used to work, but after configuration
+
 Brainstormed ideas follow.
 
 ### 1. SSH public keys stored in Kubernetes Node object
@@ -69,4 +76,22 @@ Add a PAM module installed on the nodes that validates credentials against the A
  * Not resilient to kube master failure. Without access to the master the login credentials
  * Access control is challenging here, done during login by the PAM module against the API server. 
  * Due to above probably not compatible with stock kubernetes, just Origin/Openshift/Atomic
- * Requires adaptation of calling tools to be able to load credentials or tokens ... usually not something implemented in SSH using tools.
+ * Requires adaptation of calling tools to be able to use credentials or tokens ... less often implemented in SSH using tools.
+
+### 5. Execute in a privileged container
+
+Run a command as a privileged pod on the given node. 
+
+**Characteristics:**
+
+ * Run a a privileged pod on the given node.
+ * Use either nodePort or spec.host to run the pod on a specific node.
+ * Use /exec API to run a specific command inside the pod.
+ * The ```--allow-privileged``` kubelet option needs to driven by access control (certain users can start privileged containers) rather than a kubelet flag.
+
+**Cons:**
+ * Not resilient to kubernetes or container failures.
+ * Opt in needs to be at the kubelet argument level.
+ * New API needs retrofiting into all the callers, or wrappers built.
+   * Requires adaptation of calling tools to be able to use the /exec API.
+   * For example Ansible doesn't work out of the box.
