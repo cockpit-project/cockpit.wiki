@@ -20,8 +20,8 @@ Some javascript libraries need to be aware of CSP, and adjust their behavior to 
    * Removing its use.
  * **jQuery**: Works
  * **less**: Fails when used in the browser
-   * Requires: ```style-src 'self' 'unsafe-inline' 'unsafe-eval'```
-   * TODO: Change less to support an nonce
+   * https://github.com/less/less.js/pull/2855
+   * Requires: ```'nonce-...'``` when used in a brwoser
  * **react**: Works
    * TODO: Update a browser based JSX transformer to support an nonce
  * **term.js**: Needs patches
