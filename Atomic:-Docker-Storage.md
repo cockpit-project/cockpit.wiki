@@ -38,7 +38,6 @@ Robert:
  * He starts up the server again and logs in to it with Cockpit from his laptop.
  * He identifies the new disk. Provisions it and adds it to the docker storage pool.
  * The system informs him that the volume now has a lot more space and most importantly, more free space.
- * He tries to access the samba share from his laptop. He confirms it works fine and logs out of Cockpit again.
  * When his colleagues comes back from lunch, they ask if all went well with the disk upgrade. He confirms it did.
 
 David:
