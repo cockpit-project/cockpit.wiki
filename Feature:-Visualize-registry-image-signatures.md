@@ -1,1 +1,1 @@
-Blah
+A design is developing to store detached signatures for images as annotations to the image object. Displaying these and having an icon displayed that communicates signing would be a useful feature.
