@@ -6,6 +6,13 @@ See what Operating System version they are on and upgrade those.
 
 ### Stories
 
+**Robert Paulsson** is a developer at a small IT company. He's 52 years old. He's a senior engineer, but got tossed the sysadmin hat at the company. They are running several applications in their cluster across 5 nodes. He needs to upgrade the nodes to a newer version of the Operating System running on them.
+
+**Sarah Manning**
+Sarah is a part-time backend developer, part-time sysadmin at her company.
+Her employer runs their web apps on a 8 node cluster.
+The nodes keeps going down on a fairly regular basis, but she can't figure out why. She needs to fix this sooner than later.
+
 ### Workflows
 
 ### Wireframes
