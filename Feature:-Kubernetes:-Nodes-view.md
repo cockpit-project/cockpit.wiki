@@ -3,6 +3,7 @@ See what Operating System version they are on and upgrade those.
 
 ### Notes
 * Sample output of node using OC http://pastebin.com/JLdWFsHY
+* Trello card https://trello.com/c/ow1cf8w5/286-atomic-nodes-view
 
 ### Stories
 
