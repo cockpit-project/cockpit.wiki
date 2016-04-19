@@ -20,5 +20,6 @@ The nodes keeps going down on a fairly regular basis, but she can't figure out w
 ### Wireframes
 
 ### Prior art
+* http://richieescarez.github.io/kubernetes/v1.0/docs/user-guide/ui.html
 
 ### Feedback
