@@ -23,5 +23,6 @@ The nodes keeps going down on a fairly regular basis, but she can't figure out w
 * http://richieescarez.github.io/kubernetes/v1.0/docs/user-guide/ui.html
 * http://blog.arungupta.me/getting-started-docker-cloud/
 * https://coreos.com/products/coreupdate/screenshots/
+* https://docs.mirantis.com/openstack/fuel/fuel-6.1/user-guide.html
 
 ### Feedback
