@@ -13,7 +13,7 @@ See what Operating System version they are on and upgrade those.
 **Sarah Manning**
 Sarah is a part-time backend developer, part-time sysadmin at her company.
 Her employer runs their web apps on a 8 node cluster.
-The nodes keeps going down on a fairly regular basis, but she can't figure out why. She needs to fix this sooner than later.
+Two of the nodes keeps having problems, but she can't figure out why. She thinks it might be because they are running short on disk space.
 
 ### Workflows
 
