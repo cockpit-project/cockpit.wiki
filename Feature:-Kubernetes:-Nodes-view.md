@@ -17,6 +17,28 @@ Her employer runs their web apps on a 8 node cluster.
 Two of the nodes keeps having problems, but she can't figure out why. She thinks it might be because they are running short on disk space. For now she needs to wall them of so that the apps don't try to run on them while she investigates things.
 
 ### Workflows
+***Robert***
+* Navigates to the server in his web browser
+* Logs in to the server
+* Sees on the dashboard what OS version the Nodes are on
+* Goes to the Node view
+* Selects the action to upgrade all nodes.
+* The nodes indicate that they are being updated
+* After the update is done across all the nodes, Robert is experiencing some issues due to a regression in the latest OS version.
+
+
+
+***Sarah***
+* Navigates to the server in her web browser
+* Logs in to the server
+* Sees on the cluster dashboard that two of the nodes are having problems
+* Navigates to the Nodes view
+* Marks the two troublesome nodes as unscheduled
+* Dives into one of the nodes. Sees that there is indeed a storage issue. The node is running short on space. She adds a new disk to it.
+* Goes back to the Nodes overview and dives into the other node. This one has a network issue. She fixes that.
+* She goes back to the Nodes overview and marks the two nodes as scheduled again.
+* Everything works well now. Sarah is satisfied and logs out of the server. 
+
 
 ### Wireframes
 
