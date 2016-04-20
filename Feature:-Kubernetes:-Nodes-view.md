@@ -14,7 +14,7 @@ See what Operating System version they are on and upgrade those.
 **Sarah Manning**
 Sarah is a part-time backend developer, part-time sysadmin at her company.
 Her employer runs their web apps on a 8 node cluster.
-Two of the nodes keeps having problems, but she can't figure out why. She thinks it might be because they are running short on disk space.
+Two of the nodes keeps having problems, but she can't figure out why. She thinks it might be because they are running short on disk space. For now she needs to wall them of so that the apps don't try to run on them while she investigates things.
 
 ### Workflows
 
