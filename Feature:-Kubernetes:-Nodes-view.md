@@ -47,6 +47,5 @@ Two of the nodes keeps having problems, but she can't figure out why. She thinks
 * http://blog.arungupta.me/getting-started-docker-cloud/
 * https://coreos.com/products/coreupdate/screenshots/
 * https://docs.mirantis.com/openstack/fuel/fuel-6.1/user-guide.html
-* https://coreos.com/assets/images/screenshots/Dashboard-HiDPI.png
 
 ### Feedback
