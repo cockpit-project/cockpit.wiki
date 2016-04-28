@@ -124,7 +124,31 @@ define([
 });
 ```
 
-As a general rule: Modules that return API (as above) should avoid global side-effects. And modules that have global side-effects should not return or define API. 
+As a general rule: Modules that return API (as above) should avoid global side-effects. And modules that have global side-effects should not return or define API.
+
+React/JSX conventions:
+* Wrap multiline jsx in parentheses
+* Inside JSX code, simple variables or expressions don't require spaces in curly braces, complex ones do, `{key.val}` and `{key}` but `{ this.props.fun_stuff.map(myMapFunction) }`
+
+```jsx
+var panel = (
+    <tr className="listing-panel">
+        <td colSpan={ header_entries.length + (expand_toggle?1:0) }>
+            <div className="listing-head">
+                <div className="listing-actions">
+                    {this.props.listingActions}
+                </div>
+                <ul className="nav nav-tabs nav-tabs-pf">
+                    {links}
+                </ul>
+            </div>
+            {tabs}
+        </td>
+    </tr>
+);
+```
+
+
 
 <a name="cssstyle"/>
 ## CSS/HTML style
