@@ -41,6 +41,7 @@ Two of the nodes keeps having problems, but she can't figure out why. She thinks
 
 
 ### Wireframes
+![mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/kubernetes/node-view.png)
 
 ### Prior art
 * http://richieescarez.github.io/kubernetes/v1.0/docs/user-guide/ui.html
