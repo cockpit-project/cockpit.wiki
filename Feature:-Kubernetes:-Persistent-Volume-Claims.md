@@ -24,7 +24,7 @@ There is apparently no volume that can forfill that claim.
 * Sees that he doesn't have the appropiate permissions to add a volume.
 * Goes to Sarah, who's the admin and ask for a volume with that size.
 * Sarah creates a iscsi LUN on the company's storage server and adds it in the Cluster UI.
-* Once that is done, the claim is forfilled and Phillips Pod is up and running.
+* Once that is done, the claim is fulfilled and Phillips Pod is up and running.
 * Sarah lets Phillip know it's been taken care of.
 
 ### Wireframes
