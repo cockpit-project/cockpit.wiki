@@ -111,7 +111,8 @@ Creation dialog:
 
 Links to screenshots or documentation of other places this problem has been solved.
 
- * None?
+ * https://doc.freenas.org/9.3/freenas_tasks.html
+ * https://www.easycron.com/screenshots
 
 ### Feedback
 
