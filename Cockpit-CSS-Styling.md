@@ -33,15 +33,14 @@ Renamed:
 
 Removed these styles:
 
-```.cockpit-graph```
-```.cockpit-graph-label```
-```.cockpit-graph-text```
-```.filter-unimportant```
-```.waiting```
-```.cell-buttons```
-```.spinner-white```
-```.content-header-extra```
-```.cockpit-modal-md```
-```.modal-scrollable```
-```.password-strength-meter```
-
+ * ```.cockpit-graph```
+ * ```.cockpit-graph-label```
+ * ```.cockpit-graph-text```
+ * ```.filter-unimportant```
+ * ```.waiting```
+ * ```.cell-buttons```
+ * ```.spinner-white```
+ * ```.content-header-extra```
+ * ```.cockpit-modal-md```
+ * ```.modal-scrollable```
+ * ```.password-strength-meter```
