@@ -1,6 +1,6 @@
-# Feature: Docker Image Signatures
+# Feature: Atomic Container Image Signatures
 
-Docker image signing provides the ability to cryptographically ensure the image you pull is the same the author or builder created.
+Atomic container image signing provides the ability to cryptographically ensure the docker image you pull is the same the author or builder created.
 
 ### Notes
 
@@ -8,7 +8,7 @@ Docker image signing provides the ability to cryptographically ensure the image 
  * OpenShift features an integrated registry. Support for image signature objects is being added. External tooling is being developed that integrates with these objects.
  * There are two primary use cases that will be implemented in order.
     1. **Stand-alone**: OpenShift stores signatures for managed images. This allows "external" clients (atomic CLI, build pods, etc) to create, verify and manage signatures.
-    1. **Integrated**: OpenShift actively manages signatures. It has capability to sign, verify and expire signatures. This extends the stand-alone use case leveraging lessons learned from experience with a decoupled workflow.
+    1. **Integrated**: OpenShift actively manages signatures. It has capability to verify/trust and create (sign) signatures. This extends the stand-alone use case leveraging lessons learned from experience with a decoupled workflow.
 
 ### Stories
 
@@ -16,7 +16,7 @@ Docker image signing provides the ability to cryptographically ensure the image 
 
 **Sue** is a software developer. Part of her job is to package and deliver software as docker images. During the early development cycles she builds docker images locally and pushes them to an internal registry. She doesn't place any value signing these images. Doesn't care. Now that she has a working application she must integrate with the build system. Corporate policy requires her to build on a corporate signed image, to sign each build and to verify these signatures during the test phase.
 
-Sue uses the registry console to figure out if the base image she has been using during development has a signature. It does not. She uses the console to filter for images that have a signature. She finds what looks like a corporate standard image. She pulls down the image, uses command line tooling to validate the signature using the "Trust on First Use" (TOFU) method. She then gets the application working on this image, signs it with her private key and pushes the new image to her development project namespace in the registry. This new image shows that it is signed by her. With this her colleagues could test validating the signature of this new image while the official release candidate image is submitted.
+Sue uses the registry console to figure out if the base image she has been using during development has a signature. It does not. She uses the console to filter for images that have a signature. She finds what looks like a corporate standard image. She pulls down the image, uses command line tooling to validate the signature to comply with corporate policy to used signed images from trusted vendors. She then gets the application working on this image, signs it with her private key and pushes the new image to her development project namespace in the registry. This new image shows that it is signed by her. With this her colleagues could test validating the signature of this new image while the official release candidate image is submitted.
 
 Next she submits her Dockerfile source to the build system, which has its own tooling and signing server.
 
