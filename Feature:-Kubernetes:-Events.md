@@ -16,5 +16,6 @@ It seems the pod wants a 10Gi volume. He fixes this, and the service starts work
 
 ### Prior art
  * http://i.stack.imgur.com/q6xU1.png
+ * [Kubectl sample output](http://pastebin.com/raw/KSxw6rhG)
 
 ### Feedback
