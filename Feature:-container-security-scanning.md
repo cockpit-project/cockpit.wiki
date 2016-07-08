@@ -22,7 +22,7 @@ The company have 3 internal servers that runs various services that the R&D unit
 He checks in on the servers maybe once a week to make sure everything is running all right.
 
 Simon Legree
-Simon Legree is the security officer for large company XYZ.  He hears about a new vulnerability Sledgehammer, and gets his scanning containers updated that can discover sledgehammer.  He wants to run an on demand scan of all of his containers.
+Simon is the security officer for large company XYZ.  He hears about a new vulnerability Sledgehammer, and gets his scanning containers updated that can discover sledgehammer.  He wants to run an on demand scan of all of his containers.
 
 ### Workflows
 
