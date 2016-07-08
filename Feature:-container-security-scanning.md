@@ -43,6 +43,8 @@ She updates the image and the affected containers. Everything is now up to date 
  * One can choose between different targets/scan-types/profiles to target.
    * For example one can search for anything that has a CVE. Or one can be stricter.
 
+* Currently, a call to the scan will return a JSON dictionary with all the information related to the scan such as vulnerabilities.
+
 ### Feedback
 Please give feedback on the above!
 
