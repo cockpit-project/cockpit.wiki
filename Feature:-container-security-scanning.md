@@ -36,6 +36,8 @@ She updates the image and the affected containers. Everything is now up to date 
 
  * There are more than one scanning backend to choose from.
    * Perhaps one should be a default, user not forced to choose every time.
+   * Currently, a call to the Python DBus can get a list of all scanners configured for the system and can also list a default scanner.
+
  * Scanning information seems to be cached.
    * Need to go through atomic API/command to get cached data.
  * One can choose between different targets/scan-types/profiles to target.
