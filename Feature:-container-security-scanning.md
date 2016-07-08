@@ -36,8 +36,12 @@ She updates the image and the affected containers. Everything is now up to date 
 
  * There are more than one scanning backend to choose from.
    * Perhaps one should be a default, user not forced to choose every time.
+ * Scanning information seems to be cached.
+   * Need to go through atomic API/command to get cached data.
 
 ### Feedback
 Please give feedback on the above!
 
  * It feels like especially Robert, but also Sarah really needs some timer that periodically scans the systems for vulnerabilities. - Andreas 
+ * The UI needs filtering - Stef
+ * The UI needs to be able to dive into scan details for an image - Stef
