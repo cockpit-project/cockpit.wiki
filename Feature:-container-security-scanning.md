@@ -45,3 +45,5 @@ Please give feedback on the above!
  * It feels like especially Robert, but also Sarah really needs some timer that periodically scans the systems for vulnerabilities. - Andreas 
  * The UI needs filtering - Stef
  * The UI needs to be able to dive into scan details for an image - Stef
+ * What happens when I click the 'Scan Again' button? Is there a Dialog shown? What does it look like. - Stef
+ * Where do I schedule periodic scans? - Stef
