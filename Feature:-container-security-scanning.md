@@ -35,15 +35,20 @@ She updates the image and the affected containers. Everything is now up to date 
 ### Implementation
 
  * There are more than one scanning backend to choose from.
-   * Perhaps one should be a default, user not forced to choose every time.
-   * Currently, a call to the Python DBus can get a list of all scanners configured for the system and can also list a default scanner.
+   * Each container backend can run one or more scan types
+   * Each container backend has a default scan type
+ * There is a default scanning backend for a host.
+   * A user will not be forces to choose every time.
+ * We have an DBus API to list of all scanner backends and the scanner types available, including the default scanner and scan types.
 
- * Scanning information seems to be cached.
-   * Need to go through atomic API/command to get cached data.
+ * Scanning information is cached on by date as JSON information, based on scan/scan type.
+   * Need to add DBUS API that will bring back json data based on image id for the last scan/scantype results for this particular image .
  * One can choose between different targets/scan-types/profiles to target.
    * For example one can search for anything that has a CVE. Or one can be stricter.
+   * We would need a new API to return vulnerabilties for all containers.  IE Give back a list of container images which have a particular vulnerability.  Probably use a simple search.
 
 * Currently, a call to the scan will return a JSON dictionary with all the information related to the scan such as vulnerabilities.
+* Users should be able to schedule certain scans or run scans on demand on all containers/images/both as well as run scans on particular container images, and even on a rootfs.
 
 ### Feedback
 Please give feedback on the above!
