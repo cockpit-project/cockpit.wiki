@@ -38,6 +38,8 @@ She updates the image and the affected containers. Everything is now up to date 
    * Perhaps one should be a default, user not forced to choose every time.
  * Scanning information seems to be cached.
    * Need to go through atomic API/command to get cached data.
+ * One can choose between different targets/scan-types/profiles to target.
+   * For example one can search for anything that has a CVE. Or one can be stricter.
 
 ### Feedback
 Please give feedback on the above!
