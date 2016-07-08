@@ -29,6 +29,12 @@ She updates the image and the affected containers. Everything is now up to date 
 **Robert** logs in to one of the servers. At the multi-machine dashboard he gets notified that there are several vulnerabilities, affecting several containers across 2 of the machines. He selects the machines and hit a button to update them both. Everything is now updated.
 
 ### Wireframes
+
+### Implementation
+
+ * There are more than one scanning backend to choose from.
+   * Perhaps one should be a default, user not forced to choose every time.
+
 ### Feedback
 Please give feedback on the above!
 
