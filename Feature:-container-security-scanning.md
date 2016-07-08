@@ -21,6 +21,9 @@ Robert is a developer at a small IT company. He's a senior engineer, but got tos
 The company have 3 internal servers that runs various services that the R&D unit needs for their day to day basis.
 He checks in on the servers maybe once a week to make sure everything is running all right.
 
+Simon Legree
+Simon Legree is the security officer for large company XYZ.  He hears about a new vulnerability Sledgehammer, and gets his scanning containers updated that can discover sledgehammer.  He wants to run an on demand scan of all of his containers.
+
 ### Workflows
 
 **Sarah** logs in to the staging server. At the dashboard she's notified that there are 5 vulnerabilities that has been found across 3 of the running containers. She navigates to the container paga. She does another manual scan to make sure nothing new has come up since the last scan. It has, and there are now 7 vulnerabilities across 4 containers. All of the affected containers are based on the same base image.
