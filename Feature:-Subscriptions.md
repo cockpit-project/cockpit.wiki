@@ -45,6 +45,9 @@ Error handling:
  * The system will be subscribed via ```subscription-manager register --auto-attach```, with parameters that the user can provide input for:
   * serverurl (optional)
   * username and password
+  * organization
+  * activation key(s)
+  * proxy
  * For a subscribed system, Cockpit shows details from ```subscription-manager list``` output.
 
 ## Future Work or Out of Scope
