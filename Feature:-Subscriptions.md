@@ -52,3 +52,6 @@ Error handling:
  * Service levels
  
 ## Feedback
+
+## Related
+ * [candlepin/subscription-manager #1404: Subscription Manager vs deployment configs](https://github.com/candlepin/subscription-manager/issues/1404)
