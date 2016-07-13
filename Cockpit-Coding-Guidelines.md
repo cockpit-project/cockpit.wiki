@@ -48,9 +48,21 @@ if (len > 2)
 <a name="jsstyle"/>
 ## JavaScript style
 
-* Use private scopes to reduce exposure of variables when they are not relevant to other callers.
+* Private scopes are only necessary in code that is not bundled with webpack.
+* ```"use strict"``` should be set on code that is not bundled with webpack.
 * [Crockford](http://javascript.crockford.com/code.html) with lots of exceptions
 * Chained calls may be placed on separate lines for readability (see example below)
+
+Don't indent top level code, even if using a top level private scope (see above).
+
+```javascript
+(function() {
+"use strict";
+
+console.log("not indented");
+
+}());
+```
 
 Variables should be declared outside of loops or condition braces.
 
