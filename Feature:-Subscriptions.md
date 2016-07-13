@@ -1,6 +1,9 @@
 ## Goal
 Subscribe a RHEL system to be able to receive OS updates (security and otherwise).
 
+* See current subscription state
+* Modify subscriptions and registration
+
 ## User stories:
 
 * Sarah is a developer, but got tossed the "sysadmin hat" at the 20 people IT company she works at. They are currently in the process to migrate their 3 servers from Windows 2012 to RHEL.
