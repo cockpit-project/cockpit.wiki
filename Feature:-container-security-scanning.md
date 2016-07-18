@@ -33,7 +33,7 @@ She updates the image and the affected containers. Everything is now up to date 
 
 ### Wireframes
 
-![Wireframes](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/containers/image-scanning.png)
+TBD
 
 ### Implementation
 
