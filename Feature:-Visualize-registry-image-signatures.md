@@ -59,6 +59,7 @@ TBA
 ### Prior art
 
 * Docker Notary <https://github.com/docker/notary> CLI only
+* [https://cdn.levvel.io/blog_content/DTR-Notary-Signed-Images.png](Notary signed images)
 
 ### Feedback
 
