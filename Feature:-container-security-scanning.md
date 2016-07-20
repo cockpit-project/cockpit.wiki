@@ -61,3 +61,4 @@ Please give feedback on the above!
  * The UI needs to be able to dive into scan details for an image - Stef
  * What happens when I click the 'Scan Again' button? Is there a Dialog shown? What does it look like. - Stef
  * Where do I schedule periodic scans? - Stef
+ * Scanning for configuration compliance is missing. Or is it part of scan type? - Martin
