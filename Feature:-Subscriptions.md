@@ -35,6 +35,10 @@ Error handling:
 
 [[[https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions-errors.png | height=400px]]](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions-errors.png)
 
+Activation keys, organization:
+[[[https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions-keys-v2.png | height=400px]]](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions-keys-v2.png)
+
+
 ## Implementation
 
  * https://trello.com/c/szxKULKA/116-rhel-subscriptions
