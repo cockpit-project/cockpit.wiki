@@ -65,5 +65,8 @@ TBA
 
 Please give feedback on the above! This is the place where those not working on the feature can provide insight, questions, limitations, notes etc.
 
+ * What happens in the cases where this chain of trust breaks down? Is there a chance Sue to get tricked to build upon the wrong image? What are the risks involved? (Andreas)
+ * What happens further down the line? How can the end user of the software Sue packaged be sure that it really comes from where it's said to come from? (Andreas)
+
  * Aaron Weitekamp <aweiteka@redhat.com>
  * Miloslav Trmač <mitr@redhat.com>
