@@ -1,8 +1,11 @@
 ## Goal
 Subscribe a RHEL system to be able to receive OS updates (security and otherwise).
 
+* Long term goal: provide at least the functionality provided by subscription-manager GUI
 * See current subscription state
 * Modify subscriptions and registration
+* Work with pools (view+filter, attach, remove)
+* Related: Enable/disable software repositories
 
 ## User stories:
 
@@ -41,9 +44,13 @@ Activation keys, organization:
 
 ## Implementation
 
- * https://trello.com/c/szxKULKA/116-rhel-subscriptions
- * Currently there's just one subscription-manager DBus Signal in RHEL: http://www.candlepinproject.org/docs/subscription-manager/dbus.html
-   * Note that the Property documented on that page is not available in RHEL, just the ```entitlement_status``` signal and ```check_status``` method.
+ * https://trello.com/c/szxKULKA/116-basic-rhel-subscriptions
+ * https://trello.com/c/ocNp1IlO/338-subscriptions-interact-with-pools
+ * https://trello.com/c/HIPgedLN/246-subscriptions-guided-repo-enabling
+ * https://trello.com/c/CVKjHpVa/247-subscriptions-exposed-detailed-entitlement-information
+ * https://trello.com/c/0LwsHGxs/331-subscriptions-overall-status-on-system-page
+ * Currently there's just one subscription-manager DBus Signal in RHEL: http://www.candlepinproject.org/docs/subscription-manager/dbus.html, API is under development
+   * Note that the Property documented on that page is not available in RHEL as of 7.2.x, just the ```entitlement_status``` signal and ```check_status``` method.
  * Whenever the subscription status changes (notification via DBus signal), the actual status is read via ```subscription-manager list```.
  * When loading the subscription page and Cockpit doesn't have information on the current subscription status, Cockpit calls the DBus ```check_status``` method, which in turn will trigger the update.
  * The system will be subscribed via ```subscription-manager register --auto-attach```, with parameters that the user can provide input for:
@@ -56,8 +63,6 @@ Activation keys, organization:
 
 ## Future Work or Out of Scope
  * In order to implement more features than just these simple workflows, we would need a proper subscription-manager DBus API. Rough idea: https://gist.github.com/stefwalter/62c4a5aaedd120e9834b
- * Subscription and registration options.
- * Removing and/or unregistering a system.
  * Separate Register and Attach concepts.
  * Service levels
  
