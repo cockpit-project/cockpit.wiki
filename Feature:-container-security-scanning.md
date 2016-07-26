@@ -25,12 +25,23 @@ He checks in on the servers maybe once a week to make sure everything is running
 Simon Legree
 is the security officer for large company XYZ.  He hears about a new vulnerability Sledgehammer, and gets his scanning containers updated that can discover sledgehammer.  He wants to run an on demand scan of all of his containers.
 
+Phillip J Fry
+has been tasked with migrating their e-commerse system to a container running on Atomic host. He needs to make sure that the container is PCI-DSS compliant for them to be allowed to make card payments.
+
 ### Workflows
 
 **Sarah** logs in to the staging server. At the dashboard she's notified that there are 5 vulnerabilities that has been found across 3 of the running containers. She navigates to the container paga. She does another manual scan to make sure nothing new has come up since the last scan. It has, and there are now 7 vulnerabilities across 4 containers. All of the affected containers are based on the same base image.
 She updates the image and the affected containers. Everything is now up to date and safe and everything runs as expected. She pushes all the changes to the production server.
 
 **Robert** logs in to one of the servers. At the multi-machine dashboard he gets notified that there are several vulnerabilities, affecting several containers across 2 of the machines. He selects the machines and hit a button to update them both. Everything is now updated.
+
+**Phillip J Fry**
+ * Installs the system.
+ * Logs in via Cockptit and goes to the containers page.
+ * runs the compliance scan
+ * Notices that it passes all the checks but one.
+ * Fixes that issue and runs the scan again.
+ * The compliance scan passes.
 
 ### Wireframes
 
