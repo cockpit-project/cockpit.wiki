@@ -3,6 +3,7 @@
 
 ### Previous art
  * [openscap HTML report redesign](http://martin.preisler.me/2014/07/openscap-html-report-redesign-part-2/)
+ * [SCAP Workbench](https://www.open-scap.org/resources/documentation/make-a-rhel7-server-compliant-with-pci-dss/)
  * [Microsoft Baseline Security Analyzer](https://www.youtube.com/watch?v=uF0DShyTmNs)
  * [OpenVAS](http://www.openvas.org/screenshots.html)
  * [Nexpose](http://www.rapid7.com/products/nexpose/)
