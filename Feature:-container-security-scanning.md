@@ -5,6 +5,7 @@
  * [openscap HTML report redesign](http://martin.preisler.me/2014/07/openscap-html-report-redesign-part-2/)
  * [SCAP Workbench](https://www.open-scap.org/resources/documentation/make-a-rhel7-server-compliant-with-pci-dss/)
  * [SCAP Security compliance of RHEL7 Docker containers](https://www.open-scap.org/resources/documentation/security-compliance-of-rhel7-docker-containers/)
+ * [SCAP in Satellite 6.1](https://youtu.be/p4uNlzYld-Y)
  * [Microsoft Baseline Security Analyzer](https://www.youtube.com/watch?v=uF0DShyTmNs)
  * [OpenVAS](http://www.openvas.org/screenshots.html)
  * [Nexpose](http://www.rapid7.com/products/nexpose/)
