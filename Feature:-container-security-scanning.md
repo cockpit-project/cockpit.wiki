@@ -45,6 +45,7 @@ She updates the image and the affected containers. Everything is now up to date 
  * Fixes that issue and runs the scan again.
  * The compliance scan passes.
  * After some additional testing, he pushes to production.
+ * The office supplier is now able to take card payments in their webshop.
 
 ### Wireframes
 
