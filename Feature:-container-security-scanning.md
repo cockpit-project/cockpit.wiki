@@ -15,20 +15,17 @@
 
 ### Stories
 
-Sarah Manning is a part-time backend developer, part-time sysadmin at her company.
+**Sarah Manning** is a part-time backend developer, part-time sysadmin at her company.
 The company she in charge of two atomic systems. One staging server for internal testing and one public, production server that hosts their web service.
 She wants to know as soon as possible when a vulnerability shows up in any of her containers. The public one is more critical than the internal one.
 
-Robert Paulsson
-is a developer at a small IT company. He's a senior engineer, but got tossed the sysadmin hat at the company.
+**Robert Paulsson** is a developer at a small IT company. He's a senior engineer, but got tossed the sysadmin hat at the company.
 The company have 3 internal servers that runs various services that the R&D unit needs for their day to day basis.
 He checks in on the servers maybe once a week to make sure everything is running all right.
 
-Simon Legree
-is the security officer for large company XYZ.  He hears about a new vulnerability Sledgehammer, and gets his scanning containers updated that can discover sledgehammer.  He wants to run an on demand scan of all of his containers.
+**Simon Legree** is the security officer for large company XYZ.  He hears about a new vulnerability Sledgehammer, and gets his scanning containers updated that can discover sledgehammer.  He wants to run an on demand scan of all of his containers.
 
-Phillip J Fry
-is a junior sysadmin at a company that sells office materials. He has been tasked with setting up a e-commerse system in a container running on a Atomic host. He needs to make sure that the container is PCI-DSS compliant so the webshop on their company website can allow their customers to do card payments.
+**Phillip J Fry** is a junior sysadmin at a company that sells office materials. He has been tasked with setting up a e-commerse system in a container running on a Atomic host. He needs to make sure that the container is PCI-DSS compliant so the webshop on their company website can allow their customers to do card payments.
 
 ### Workflows
 
@@ -37,7 +34,9 @@ She updates the image and the affected containers. Everything is now up to date 
 
 **Robert** logs in to one of the servers. At the multi-machine dashboard he gets notified that there are several vulnerabilities, affecting several containers across 2 of the machines. He selects the machines and hit a button to update them both. Everything is now updated.
 
-**Phillip J Fry**
+**Simon** TBD
+
+**Phillip**
  * Installs the system.
  * Logs in to the system via Cockpit and goes to the containers page.
  * Runs the compliance scan.
