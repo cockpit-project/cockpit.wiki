@@ -28,7 +28,7 @@ Simon Legree
 is the security officer for large company XYZ.  He hears about a new vulnerability Sledgehammer, and gets his scanning containers updated that can discover sledgehammer.  He wants to run an on demand scan of all of his containers.
 
 Phillip J Fry
-has been tasked with migrating their e-commerse system to a container running on Atomic host. He needs to make sure that the container is PCI-DSS compliant for them to be allowed to make card payments.
+is a junior sysadmin at a company that sells office materials. He has been tasked with setting up a e-commerse system in a container running on a Atomic host. He needs to make sure that the container is PCI-DSS compliant so the webshop on their company website can allow their customers to do card payments.
 
 ### Workflows
 
@@ -39,11 +39,12 @@ She updates the image and the affected containers. Everything is now up to date 
 
 **Phillip J Fry**
  * Installs the system.
- * Logs in via Cockptit and goes to the containers page.
- * runs the compliance scan
+ * Logs in to the system via Cockpit and goes to the containers page.
+ * Runs the compliance scan.
  * Notices that it passes all the checks but one.
  * Fixes that issue and runs the scan again.
  * The compliance scan passes.
+ * After some additional testing, he pushes to production.
 
 ### Wireframes
 
