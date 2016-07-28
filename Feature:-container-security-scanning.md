@@ -34,17 +34,11 @@ She updates the image and the affected containers. Everything is now up to date 
 
 **Robert** logs in to one of the servers. At the multi-machine dashboard he gets notified that there are several vulnerabilities, affecting several containers across 2 of the machines. He selects the machines and hit a button to update them both. Everything is now updated.
 
-**Simon** TBD
+**Simon** logs in to the server running the containers and runs a scan across all the containers. A couple of vulnerabilities comes up. Since he's particularly concerned about the "Sledgehammer" vulnerability, he searches for the CVE number for that. One of the containers does indeed contain that vulnerability. He updates it to a newer version that contains a fix against "Sledgehammer".
 
-**Phillip**
- * Installs the system.
- * Logs in to the system via Cockpit and goes to the containers page.
- * Runs the compliance scan.
- * Notices that it passes all the checks but one.
- * Fixes that issue and runs the scan again.
- * The compliance scan passes.
- * After some additional testing, he pushes to production.
- * The office supplier is now able to take card payments in their webshop.
+**Phillip** Installs the system, and then logs in to the system via Cockpit and goes to the containers page.
+He runs the compliance scan and notice that it passes all the checks but one. He fixes that issue and runs the scan again, and this time the compliance scan passes.
+After some additional testing, he pushes to production. The office supplier is now able to take card payments in their webshop.
 
 ### Wireframes
 
