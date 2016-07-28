@@ -21,7 +21,7 @@ She wants to know as soon as possible when a vulnerability shows up in any of he
 
 **Robert Paulsson** is a developer at a small IT company. He's a senior engineer, but got tossed the sysadmin hat at the company.
 The company have 3 internal servers that runs various services that the R&D unit needs for their day to day basis.
-He checks in on the servers maybe once a week to make sure everything is running all right.
+He checks in on the servers maybe once a week to make sure everything is running all right. The company has a contract with Cyberduck, so they use that for his vulnerability scan.
 
 **Simon Legree** is the security officer for large company XYZ.  He hears about a new vulnerability Sledgehammer, and gets his scanning containers updated that can discover sledgehammer.  He wants to run an on demand scan of all of his containers.
 
