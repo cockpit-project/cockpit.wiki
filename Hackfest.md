@@ -13,6 +13,13 @@ You need:
  * One time after installation, to run immediately: `systemctl start cockpit`
  * Login as "root" or as a user in the "wheel" group
 
+Clone Cockpit:
+
+```
+$ git clone http://github.com/cockpit-project/cockpit
+$ cd cockpit
+```
+
 Handy links to get started hacking:
  * A simple Cockpit plugin: http://stef.thewalter.net/creating-plugins-for-the-cockpit-user-interface.html
  * Make a DBus based plugin: http://stef.thewalter.net/using-dbus-from-javascript-in-cockpit.html
