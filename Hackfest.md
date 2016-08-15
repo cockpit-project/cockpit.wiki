@@ -26,6 +26,6 @@ Handy links to get started hacking:
  * Goals of Cockpit: http://stef.thewalter.net/ideals-of-cockpit.html
  * Learn about the Protocol: http://stef.thewalter.net/protocol-for-web-access-to-system-apis.html
  * Embed Cockpit: https://github.com/cockpit-project/cockpit/blob/master/examples/embed-cockpit/application.html https://www.youtube.com/watch?v=xbxvEFXaIGw&feature=youtu.be
- * Documentation: http://files.cockpit-project.org/guide/latest/
+ * Documentation: http://cockpit-project.org/guide/latest/
  * Open starter issues: https://github.com/cockpit-project/cockpit/labels/starter
  * Bigger feature ideas: https://github.com/cockpit-project/cockpit/Ideas
