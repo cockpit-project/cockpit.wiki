@@ -96,3 +96,17 @@ https://trello.com/c/1B2lZViZ/74-timers-and-cron
 
 ![First design mockup](https://trello-attachments.s3.amazonaws.com/547365780135f0832e93a8b4/1809x3288/7801736e9b624b557a14b57039f20815/timers.png)
 
+### Issues
+
+* RFE: Allow creating persistent units via D-Bus
+   https://github.com/systemd/systemd/issues/3234
+* RFE: Support for scheduling end of the month days on timers
+   https://github.com/systemd/systemd/issues/3861
+* RFE: Crontab management
+   https://github.com/cockpit-project/cockpit/issues/1297
+
+### Pull Requests
+
+* Add an option to create systemd timers. https://github.com/cockpit-project/cockpit/pull/4645
+
+* Display of next run and last run time of timers in timer page. https://github.com/cockpit-project/cockpit/pull/4503
