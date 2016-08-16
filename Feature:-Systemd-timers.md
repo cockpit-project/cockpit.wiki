@@ -4,6 +4,7 @@ Create, inspect and modify systemd timers using Cockpit.
 * Interesting properties for commands: ExecStart, wants, Description
 * Needs D-BUS methods to set timer property in systemd
 * Interesting pages: [systemd.timer](https://www.freedesktop.org/software/systemd/man/systemd.timer.html), [dbus reference](https://www.freedesktop.org/wiki/Software/systemd/dbus/), [Modifying units](https://wiki.archlinux.org/index.php/systemd#Editing_provided_units).
+* Notes on already merged parts: [creating a timer with Cockpit (GSoC 2016)](https://medium.com/@harishanand95/gsoc-creating-timers-in-cockpit-f4034c79df51#.ct2mystja)
 
 
 ### Stories
