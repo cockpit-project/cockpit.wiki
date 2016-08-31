@@ -13,6 +13,8 @@
 ### Wireframes
 
 ### Prior art
+ * http://crtech.tips/updating-firmware-via-idrac7-webgui/
+ * [GNOME Software](https://raw.githubusercontent.com/gnome-design-team/gnome-mockups-software/master/wireframes/atomic-updates-wires.png)
 
 ### Feedback
 
