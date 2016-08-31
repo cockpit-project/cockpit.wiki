@@ -4,7 +4,7 @@
 
 ### Notes
 
-**User stories:**
+### User stories
 
 ### Workflows
 
