@@ -1,12 +1,19 @@
 # Feature: Firmware updates
 
-### Stories
-
 ### Notes
+ * uses fwupd.org database
+ * A timer to check for updates on maybe a daily basis?
+ * Should the updates be online or offline?
 
 ### User stories
 
+ * Robert is a sysadmin at a small company. They have a Dell Poweredge server that they use for simple file sharing and code hosting across the company. There is an firmware update available for the server BIOS.
+
 ### Workflows
+ * Robert logs in to the system he gets notified there is a new firmware update.
+ * He dives in to the details and it says it's a change that brings performance improvements.
+ * It looks OK, so he hits update.
+ * The new firmware gets applied.
 
 ### Implementation Notes and Technical Limitations
 
