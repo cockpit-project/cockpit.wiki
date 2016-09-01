@@ -4,6 +4,8 @@
  * uses fwupd.org database
  * A timer to check for updates on maybe a daily basis?
  * Should the updates be online or offline?
+ * Rollback support (future?)?
+ * Manual file upload? (weakens the carrot part of the fwupd database)
 
 ### User stories
 
