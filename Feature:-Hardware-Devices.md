@@ -12,7 +12,8 @@ The design will be similar to the 'Services' screen, it means:
 * Bus-specific view is rendered, for
   * PCI: The Group-By Selector (either by Class or IOMMU Group)
     * by Class:
-       * panels listing basic devices classes with >0 device count (like 'Network controller (3)' or 'Display controller (1)')
+       * panels listing basic devices classes with >0 device count 
+         * (like 'Network controller (3)' or 'Display controller (1)')
        * panel body lists all devices of the class with details and buttons, expanding row to further details
        * special class for the Unclassified devices (might happen)
     * or by IOMMU Group
