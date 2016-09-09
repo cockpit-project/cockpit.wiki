@@ -32,6 +32,7 @@ The design will be similar to the 'Services' screen, it means:
 * react/redux, probably no other libs will be needed
 * slow rate of change is expected - state refresh upon 60 secs timeout 
 * new cockpit plugin will be added - accessed by 'Devices' from Cockpit't main menu
+* [PCI device classes](http://pci-ids.ucw.cz)
   
 ## Implementation Roadmap
   - list of pci devices in the by-Class hierarchy
