@@ -42,7 +42,7 @@ After some additional testing, he pushes to production. The office supplier is n
 
 ### Wireframes
 
-TBD
+![mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/containers/container-security-scanning.png)
 
 ### Implementation
 
