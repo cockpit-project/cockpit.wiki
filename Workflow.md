@@ -27,11 +27,9 @@ These are the rules we try to follow when working on Cockpit.
 
   See https://sandofsky.com/blog/git-workflow.html for the motivation.  In brief, merge commits are confusing when rolling back history to find the commit that introduced a particular bug/feature.
 
-  Unfortunately, github does not seem to agree to the points made in the article above.  This means that we can't let github merge our pull requests. 
+  Thus, we use "Rebase and Merge" when merging pull requests.
 
 * Each commit on master should have been reviewed.  (Almost each.)
-
-  And have a `Reviewed-by` line at the bottom.
 
   The commits made during a release to bump the version number etc don't need to be formally reviewed.
 
@@ -67,37 +65,18 @@ These are the rules we try to follow when working on Cockpit.
 
   These commits should be fit for master and the pull request is merged by rebasing these commits onto master.
 
-  The `Reviewed-by` and `Closes` lines are added by the reviewer during the rebase.
-
-* A temporary commit with a change for a specific review comment is added to a pull request with a `FIXUP` prefix in its subject.
-
-  This might make the re-review easier.  It's best to agree with the reviewer how to handle this in detail.  Usually it doesn't matter much.
-
-  Of course, these `FIXUP` commits need to be merged into the 'real' commits before the pull request can be merged into master.
-
-* The top commit of a pull request should have a `Closes #NNN` line.
-
-  At the bottom, before the `Reviewed-by` line.
-
-  This is our usual way to signal to github that a pull request has been merged.  Unfortunately, github labels them as "closed" which looks like they have been rejected.
-
 * A pull request that depends on other pull requests declares that in its description.
 
   When the commits of a pull request sit on top of the commits of another pull request, it's not easy to see from github where one pull request ends and the other begins.  Thus, it is import to note dependencies explicitly so that the reviewer is less likely to get confused.
 
 # Merge Workflow
 
-We don't merge requests from the GitHub Web UI. Make sure the Pull request meets above criteria and has passed tests. Review each commit properly.
+We usually merge requests from the GitHub Web UI with the "Rebase and Merge" button, but sometimes you might want to make cosmetic changes during merge.  Most of the time it is better to let the original make these changes and have him push a new version of the pull request, but sometimes...
 
 ```
 $ git fetch origin master
 $ git fetch origin pull/<PR-ID>/head
 $ git rebase -i origin/master FETCH_HEAD
-# In case of multiple commits, 'reword' each commit and add
-#  'Reviewed-by: Me <me@example.com>' to each commit at the bottom of log message
-# ...
-$ git commit --amend
-# Add 'Closes #NNNN'
 $ git log
 # Check if everything looks good
 $ git push origin HEAD:master
