@@ -15,10 +15,6 @@ These are the rules we try to follow when working on Cockpit.
 
   The integration tests performed are slow and brittle, and not all failures are caused by bugs in the pull request, but don't just blame every failure on the crappy tests.
 
-* Review comments are made on the 'diff' of a pull request, not on its commits.
-
-  Comments on commits disappear completely when those commits are rewritten.  Comments on outdated diffs remain accessible, and are by default hidden.
-
 * Whenever a pull request changes the API or makes other significant changes, the documentation needs to be updated. Documentation locations that require manual updating include:
   * https://github.com/cockpit-project/cockpit/blob/master/README.md
   * https://github.com/cockpit-project/cockpit/blob/master/HACKING.md
