@@ -71,7 +71,9 @@ These are the rules we try to follow when working on Cockpit.
 
 # Merge Workflow
 
-We usually merge requests from the GitHub Web UI with the "Rebase and Merge" button, but sometimes you might want to make cosmetic changes during merge.  Most of the time it is better to let the original make these changes and have him push a new version of the pull request, but sometimes...
+We usually merge requests from the GitHub Web UI with the "Rebase and Merge" button, but sometimes you might need to do it manually.  **Don't follow the instructions for manual merging given by GitHub.**  They are for the regular merge, and will produce a merge commit.
+
+This is Git, so there are many ways to arrive at the wanted result, and all are equally obscure.  Use whatever method is most familiar to you.  Here is one way:
 
 ```
 $ git fetch origin master
