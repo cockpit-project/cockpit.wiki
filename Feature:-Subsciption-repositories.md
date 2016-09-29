@@ -1,7 +1,7 @@
 ## Scope
 
 ## Notes
-[How can I subscribe to the new Extras channel/repo?](https://access.redhat.com/solutions/912213)
+ * [How can I subscribe to the new Extras channel/repo?](https://access.redhat.com/solutions/912213)
 
 ## User Stories
 
