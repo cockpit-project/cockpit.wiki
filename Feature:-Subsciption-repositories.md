@@ -24,5 +24,6 @@ He then does a system update, reboots the system and moves on with the installat
 ## Wireframes
 
 ## Prior art
+ * [Subscription Manager GUI](https://rhdevelopers.files.wordpress.com/2016/06/screen-shot-2016-06-21-at-4-05-07-pm.png)
 
 ## Feedback
