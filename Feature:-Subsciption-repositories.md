@@ -4,6 +4,7 @@
  * [Using Docker on Red Hat Enterprise Linux 7](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/7.0_Release_Notes/sect-Red_Hat_Enterprise_Linux-7.0_Release_Notes-Linux_Containers_with_Docker_Format-Using_Docker.html)
  * [How can I subscribe to the new Extras channel/repo?](https://access.redhat.com/solutions/912213)
  * [OpenStack Platform 7 installation](https://access.redhat.com/documentation/en/red-hat-enterprise-linux-openstack-platform/7/paged/installation-reference/chapter-1-introduction)
+ * How do we handle gpgcheck keys?
 
 ## User Stories
 
