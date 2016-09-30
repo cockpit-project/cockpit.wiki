@@ -5,6 +5,7 @@
  * [How can I subscribe to the new Extras channel/repo?](https://access.redhat.com/solutions/912213)
  * [OpenStack Platform 7 installation](https://access.redhat.com/documentation/en/red-hat-enterprise-linux-openstack-platform/7/paged/installation-reference/chapter-1-introduction)
  * How do we handle gpgcheck keys?
+ * What about custom repos, such as [EPEL](https://access.redhat.com/solutions/3358)? Out of scope for now?
 
 ## User Stories
 
