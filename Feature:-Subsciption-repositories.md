@@ -7,6 +7,7 @@
  * [Installing JBoss EAP 7 on RHEL using RPMs](http://developers.redhat.com/blog/2016/07/11/installing-jboss-eap-7-on-rhel-using-rpms/)
  * How do we handle gpgcheck keys?
  * What about custom repos, such as [EPEL](https://access.redhat.com/solutions/3358)? Out of scope for now?
+ * [Software installation Feature page](https://github.com/cockpit-project/cockpit/wiki/Feature:-OS-Package-Installation-and-Updates)
 
 ## User Stories
 
