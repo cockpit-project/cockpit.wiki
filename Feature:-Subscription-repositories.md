@@ -15,12 +15,17 @@
 
 **Phillip J Fry** is a fairly junior sysadmin who's been tasked with installing RHEL Openstack Platform on a RHEL system.
 
+**John** is a sysadmin who enjoys trying out new technologies. He tried out Docker on his server, but came to the conclusion that it's not ready for his production cases yet.
+
 ## Workflows
 **Sarah** logs in to the server with Cockpit. She figures out (TODO: how?) that Docker is only in the Extras repositories. She enables that repository and proceeds to install the Docker packages (TODO: how? via the CLI for now?). She then start the service, makes sure it works correctly by testing with a simple test container, and it works! She can now get on with the task of get the services running as containers.
 
 **Phillip** is doing this installation for the first time ever, so he follows along with the documentation with great care.
 Following the documentation he subscribes the system to the "Red Hat Enterprise Linux OpenStack Platform", then he enables 3 repositories and disable all other repositories.
 He then does a system update, reboots the system and moves on with the installation and configuration of the need packages (TODO: is he doing the installation of the packages via the CLI for now?).
+
+**John** uninstalls the docker packages. Later, when looking at the list of repositories, he notices that he actually doesn't use anything from Extras.
+He wants as few surprises as possible, so he wants to avoid the case that something gets accidentally pulled in from that repository. He therefore disables the Extras repository for now.
 
 ## Wireframes
 
