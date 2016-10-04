@@ -2,6 +2,9 @@
 
 ## Notes
 
+ * [How to troubleshoot kernel crashes, hangs, or reboots with kdump on Red Hat Enterprise Linux ](https://access.redhat.com/solutions/6038)
+ * 
+
 ## User Stories
 
 ## Workflows
@@ -11,5 +14,6 @@
 ## Prior art
 
  * [ovirt host manager tui](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFD_hpnyCnAPE0HRfhy2Ji35QliSuMAnF-myzUgf2DrJ7PGdYP)
+ * system-config-kdump [screenshot 1](http://4.bp.blogspot.com/-YEfkBWxo6TE/VNel_Qfy9JI/AAAAAAAAD6g/CJufuy-H_Ww/s1600/08-02-2015%2B19-42-12.png) [screenshot 2](http://3.bp.blogspot.com/-DjE2bDait1s/VNemJjjuBaI/AAAAAAAAD6o/fiUm_xyc8c8/s1600/08-02-2015%2B19-42-51.png) [screenshot 3](http://2.bp.blogspot.com/-Ot4akcM_7fE/VNemQLASnII/AAAAAAAAD6w/qmKim03FFGQ/s1600/08-02-2015%2B19-43-46.png) [screenshot 4](http://2.bp.blogspot.com/-MbcliPsS-Xs/VNemYyPwe5I/AAAAAAAAD64/RFz_Hc24pqw/s1600/08-02-2015%2B19-44-12.png)
 
 ## Feedback
