@@ -15,6 +15,10 @@
 
 ## User Stories
 
+ * Robert is a developer who works at a small software company and got tossed the "sysadmin-hat". They have a couple of internal build servers. One of the servers keeps crashing at what seems to be very random times. This is very frustrating for everyone, so Robert wants to figure out what's wrong with it.
+
+* Phillip is a junior sysadmin. They have a server that keeps crashing after a recent update, so he calls the support department of their OS provider. They ask him to send them "the kdump", whatever that is.
+
 ## Workflows
 
 ## Wireframes
