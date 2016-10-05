@@ -10,6 +10,7 @@
  * [Uploading kdump dump to Red Hat Support Services](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Kernel_Crash_Dump_Guide/appe-frequently-asked-questions.html)
  * [Crash configuration on CentOS 6](https://youtu.be/-32O78Z-xFE)
  * [kdump questions on Server Fault](http://serverfault.com/search?q=kdump)
+ * [how to provide files to Red Hat Support](https://access.redhat.com/solutions/2112)
 
 ## User Stories
 
