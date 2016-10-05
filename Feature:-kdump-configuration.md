@@ -6,6 +6,7 @@
  * [Introduction to kdump](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Kernel_Crash_Dump_Guide/chap-introduction-to-kdump.html)
  * [RHEL7 installation guide, kdump configuration](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/sect-kdump-x86.html)
  * [Uploading kdump dump to Red Hat Support Services](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Kernel_Crash_Dump_Guide/appe-frequently-asked-questions.html)
+ * [Crash configuration on CentOS 6](https://youtu.be/-32O78Z-xFE)
 
 ## User Stories
 
