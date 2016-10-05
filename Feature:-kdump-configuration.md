@@ -1,6 +1,7 @@
 ## Scope
  * is Crash outside the scope for now?
  * is support for "Red Hat Support Tool" to upload issues to Customer Portal part of the scope?
+ * abrt-vmcore support?
 
 ## Notes
 
