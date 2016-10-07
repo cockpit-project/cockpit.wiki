@@ -13,7 +13,7 @@
 
 **Sarah Manning** is a part-time backend developer, part-time sysadmin at her company. She wants to install RHEL Openstack Platform on a RHEL system.
 
-**Phillip J Fry** is a fairly junior sysadmin. He's been tasked with installing Docker on one of the servers at their office, as the company want to migrate some of the services on the server from traditional packages to containers.
+**Philip J Fry** is a junior sysadmin. 23 years old and fairly new on the job. He's a bit nervous that someone might figure out he's not THAT good of a sysadmin, but so far things have been going well. He's been tasked with installing Docker on one of the servers at their office, as the company want to migrate some of the services on the server from traditional packages to containers.
 
 **John** is a sysadmin who enjoys trying out new technologies. He tried out Docker on his server, but came to the conclusion that it's not ready for his production cases yet.
 
