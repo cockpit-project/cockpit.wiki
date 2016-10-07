@@ -23,7 +23,6 @@
 Following the documentation she subscribes the system to the "Red Hat Enterprise Linux OpenStack Platform", then she enables 3 repositories and disable all other repositories.
 She then does a system update, reboots the system and moves on with the installation and configuration of the needed packages via the software installation tool.
 
-## Workflows
 **Phillip** logs in to the server with Cockpit. He searches for Docker in the software installation tool, but gets a message that it's only in the Extras repositories. He enables that repository and proceeds to install the Docker packages. He then start the service, makes sure it works correctly by testing with a simple test container, and it works! He can now get on with the task of get the services running as containers.
 
 **John** uninstalls the docker packages. Later, when looking at the list of repositories, he notices that he actually doesn't use anything from Extras.
