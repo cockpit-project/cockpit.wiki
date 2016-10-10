@@ -13,7 +13,7 @@
 
 **Sarah Manning** is a part-time backend developer, part-time sysadmin at her company. She wants to install RHEL Openstack Platform on a RHEL system.
 
-**Philip J Fry** is a junior sysadmin. 23 years old and fairly new on the job. He's a bit nervous that someone might figure out he's not THAT good of a sysadmin, but so far things have been going well. He's been tasked with installing Docker on one of the servers at their office, as the company want to migrate some of the services on the server from traditional packages to containers.
+**Philip J Fry** see [software installation page](https://github.com/cockpit-project/cockpit/wiki/Feature:-OS-Package-Installation-and-Updates)
 
 **John** is a sysadmin who enjoys trying out new technologies. He tried out Docker on his server, but came to the conclusion that it's not ready for his production cases yet.
 
@@ -23,7 +23,7 @@
 Following the documentation she subscribes the system to the "Red Hat Enterprise Linux OpenStack Platform", then she enables 3 repositories and disable all other repositories.
 She then does a system update, reboots the system and moves on with the installation and configuration of the needed packages via the software installation tool.
 
-**Phillip** logs in to the server with Cockpit. He searches for Docker in the software installation tool, but gets a message that it's only in the Extras repositories. He enables that repository and proceeds to install the Docker packages. He then start the service, makes sure it works correctly by testing with a simple test container, and it works! He can now get on with the task of get the services running as containers.
+**Phillip** [software installation page](https://github.com/cockpit-project/cockpit/wiki/Feature:-OS-Package-Installation-and-Updates)
 
 **John** uninstalls the docker packages. Later, when looking at the list of repositories, he notices that he actually doesn't use anything from Extras.
 He wants as few surprises as possible, so he wants to avoid the case that something gets accidentally pulled in from that repository. He therefore disables the Extras repository for now.
