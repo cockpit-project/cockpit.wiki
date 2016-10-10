@@ -5,6 +5,7 @@ This happens in a couple of cases in Cockpit, such as for docker (won't be insta
  * Number of dependencies before installation.
  * Avoid offering from unsigned repos if possible, and just hide those.
  * We need some way of finding software you paid for, but that is in repositories that are not enabled.
+ * https://github.com/cockpit-project/cockpit/wiki/Feature:-Subscription-repositories
 
 ## Stories
 
