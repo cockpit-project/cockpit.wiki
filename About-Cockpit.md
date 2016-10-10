@@ -6,6 +6,8 @@
 
 ##User Stories 
 
+Ryan is a developer with a small it organization based out of new jersey. He has been a part of several teams inside the office and 
+
 ##Workflows 
 
 ##Wireframes 
