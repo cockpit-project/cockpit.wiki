@@ -35,13 +35,9 @@ These are the rules we try to follow when working on Cockpit.
 
   We trust that all information about the review process will be available from GitHub, thus we don't add Reviewed-By lines or similar markers to the commit messages anymore.  However, we need a strong connection between the commits and the actual pull request so that the review for every commit on master can be found.
 
-  Thus, commits should explicitly reference their pull request, with a line of the form "GH #nnnn" (where "GH" stands for GitHub).
+  Thus, commits should explicitly reference their pull request. The last line of the commit message should just be "#nnnn".
 
-  It is best if the author of a pull request adds the "GH" line to his/her own pull requests.  This requires rewriting the PR since the number isn't known yet when creating the pull request.
-
-  If a maintainer wants to merge a pull request that does not yet have a "GH" line and it's too much trouble to get the author to add it, the maintainer should be able to rewrite the commit message itself before hitting the "Rebase and Merge" button.  This is possible since GitHub allows maintainers to push to pull request branches, even if they are in a repository that the they normally wouldn't have write access to.
-
-  If all fails, the maintainer needs to rebase and push manually, like in the good old days.
+  It is best if the author of a pull request adds the "#nnnn" line to his/her own pull requests.  This requires rewriting the PR since the number isn't known yet when creating the pull request.
 
 * The subject of a commit should start with a short `<topic>: ` prefix.
 
