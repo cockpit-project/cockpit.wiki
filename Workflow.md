@@ -39,7 +39,7 @@ These are the rules we try to follow when working on Cockpit.
 
   It is best if the author of a pull request adds the "GH" line to his/her own pull requests.  This requires rewriting the PR since the number isn't known yet when creating the pull request.
 
-  If a maintainer wants to merge a pull request that does not yet have a "GH" line and it's too much trouble to get the author to add it, the maintainer should be able to rewrite the commit message itself before hitting the "Rebase and Merge" button.  This is possible since GitHub allows maintainers to push to pull request branches, even if they are in a repository that the they normally wouldn't have write access to.  [ I haven't tested this yet, however. - mvo ]
+  If a maintainer wants to merge a pull request that does not yet have a "GH" line and it's too much trouble to get the author to add it, the maintainer should be able to rewrite the commit message itself before hitting the "Rebase and Merge" button.  This is possible since GitHub allows maintainers to push to pull request branches, even if they are in a repository that the they normally wouldn't have write access to.
 
   If all fails, the maintainer needs to rebase and push manually, like in the good old days.
 
