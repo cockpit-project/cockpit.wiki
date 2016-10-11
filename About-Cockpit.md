@@ -12,7 +12,7 @@
 
 ## Workflows
 
- **Ryan Jacob** Ryan is currently working on administering a web server through cockpit which his company has just adapted. He logs into the system and checks out the about page. It shows him a list of all the modules installed and their versions. It also provides him with links to pages to file issues for these modules. It also shows him the Cockpit version number. Ryan provides this information to the developer and the developer is now able to successfully file an issue with relevant details about the module(s) he is running.
+ **Ryan Jacob** Ryan logs into the cockpit and checks out the about page. It shows him a list of all the modules installed and their versions. It also provides him with links to pages to file issues for these modules. It also shows him the Cockpit version number. Ryan provides this information to the developer and the developer is now able to successfully file an issue with relevant details about the module(s) he is running.
 
  **Anna Marie** Anna logs into Cockpit. She could have logged into the server via the terminal, but chooses to give Cockpit a shot. She notices the About Cockit page and goes to it. There it shows her the version of Atomic registry running on her server. She finds a link there to a page that is able to give more information about the issues present in her installed version. That page also indicates that the issue is fixed in the next version. The next version with these fixes has been released as well. Anna immediately chooses to update the version of Atomic registry she is running and here issue gets resolved.   
 
