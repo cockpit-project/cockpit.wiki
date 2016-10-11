@@ -27,11 +27,21 @@ These are the rules we try to follow when working on Cockpit.
 
   See https://sandofsky.com/blog/git-workflow.html for the motivation.  In brief, merge commits are confusing when rolling back history to find the commit that introduced a particular bug/feature.
 
-  Thus, we use "Rebase and Merge" when merging pull requests.
+  Thus, we normally use "Rebase and Merge" when merging pull requests, but see below for the special "GH #nnnn" line that needs to be present for this to work.
 
 * Each commit on master should have been reviewed.  (Almost each.)
 
   The commits made during a release to bump the version number etc don't need to be formally reviewed.
+
+  We trust that all information about the review process will be available from GitHub, thus we don't add Reviewed-By lines or similar markers to the commit messages anymore.  However, we need a strong connection between the commits and the actual pull request so that the review for every commit on master can be found.
+
+  Thus, commits should explicitly reference their pull request, with a line of the form "GH #nnnn" (where "GH" stands for GitHub).
+
+  It is best if the author of a pull request adds the "GH" line to his/her own pull requests.  This requires rewriting the PR since the number isn't known yet when creating the pull request.
+
+  If a maintainer wants to merge a pull request that does not yet have a "GH" line and it's too much trouble to get the author to add it, the maintainer should be able to rewrite the commit message itself before hitting the "Rebase and Merge" button.  This is possible since GitHub allows maintainers to push to pull request branches, even if they are in a repository that the they normally wouldn't have write access to.  [ I haven't tested this yet, however. - mvo ]
+
+  If all fails, the maintainer needs to rebase and push manually, like in the good old days.
 
 * The subject of a commit should start with a short `<topic>: ` prefix.
 
