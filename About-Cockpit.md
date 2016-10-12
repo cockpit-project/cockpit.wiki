@@ -21,7 +21,7 @@
 
 First iteration of the wireframe
 
-![](http://imgur.com/a/NzqgP)
+![](https://cloud.githubusercontent.com/assets/14060749/19315824/3f6fddec-906d-11e6-9b7f-9f4bbb636715.png)
  
 
 
