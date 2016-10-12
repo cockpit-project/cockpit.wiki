@@ -1,3 +1,4 @@
+## Issue : As a user, I would like the "About Cockpit" to provide the versions of all modules.(issue no.5092)
 
 ## Use cases 
 
@@ -18,6 +19,9 @@
 
 ##Wireframes
 
+First iteration of the wireframe
+
+![](https://drive.google.com/file/d/0B5YDn6l6GPZoZlZIYmJROTlRXzg/view?usp=sharing)
  
 
 
