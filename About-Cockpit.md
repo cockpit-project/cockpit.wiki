@@ -1,4 +1,4 @@
-## Issue : As a user, I would like the "About Cockpit" to provide the versions of all modules.(issue no.5092)
+## Issue : As a user, I would like the "About Cockpit" to provide the versions of all modules.
 
 ## Use cases 
 
