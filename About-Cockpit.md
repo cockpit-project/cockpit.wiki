@@ -21,7 +21,7 @@
 
 First iteration of the wireframe
 
-![](https://drive.google.com/file/d/0B5YDn6l6GPZoZlZIYmJROTlRXzg/view?usp=sharing)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/NzqgP"><a href="//imgur.com/NzqgP"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
  
 
 
