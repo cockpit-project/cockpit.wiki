@@ -24,4 +24,9 @@ First iteration of the wireframe
 ![](https://cloud.githubusercontent.com/assets/14060749/19315824/3f6fddec-906d-11e6-9b7f-9f4bbb636715.png)
  
 
+## User Stories 
 
+## Feedback
+* A session can be connected to multiple machines and run different versions of the modules: Cockpit loads the actual pages from the system the user is currently configuring. To solve this, the About dialog probably has to be contextual to show pertinent information.
+* In a first step we should make sure to display what machine this info is referring to (e.g. hostname, OS)
+* Example: While accessing the docker (containers) package on machine X, I will want to see the machine name (X), versions for docker and cockpit as installed on X
