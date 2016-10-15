@@ -25,6 +25,9 @@ First iteration of the wireframe
 
 ![](https://cloud.githubusercontent.com/assets/14060749/19315824/3f6fddec-906d-11e6-9b7f-9f4bbb636715.png)
  
+Second iteration of the wireframe
+
+![](https://cloud.githubusercontent.com/assets/14060749/19411967/5578e71e-92d9-11e6-87f7-5662818d8978.png)
 
 ## User Stories 
 
