@@ -27,6 +27,8 @@ First iteration of the wireframe
  
 Second iteration of the wireframe 
 
+![](https://cloud.githubusercontent.com/assets/14060749/19412046/f31bbe5a-92da-11e6-8184-6e42ed4b4bd5.png)
+
 ## User Stories 
 
 ## Feedback
