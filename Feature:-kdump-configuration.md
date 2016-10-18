@@ -17,9 +17,11 @@
 
  * Robert is a developer who works at a small software company and got tossed the "sysadmin-hat". They have a couple of internal build servers. One of the servers keeps crashing at what seems to be very random times. This is very frustrating for everyone, so Robert wants to figure out what's wrong with it.
 
-* Phillip is a junior sysadmin. They have a server that keeps crashing after a recent update, so he calls the support department of their OS provider. They ask him to send them "the kdump", whatever that is.
-
 ## Workflows
+
+**Robert** logs in to the system with Cockpit. He goes to the Crash section and turns on kdump crash dumping. He sets the dump location to one of their other servers. A week later, the server crashes again. He logs in to the other server and downloads the crash dump from the system to his laptop. He examines the report closer and finds that it's a driver that is the cause of the crash. He disables the driver for now and reports the issue to his OS provider.
+They ask him to attach the crash report to an issue. He does this and a couple of days later, they release a fix.
+He applies that update to the server and the issue with the crashers are now gone.
 
 ## Wireframes
 
