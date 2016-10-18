@@ -3,7 +3,7 @@
  * Output of 'systemctl status kdump' or 'service kdump status' regardless of the state of the configurations - Ben
  * rsaw's (Ryan Sawhill) xsos tool has a great view for kdump configurations from a sosreport (xsos -k <sosreport root directory>), maybe this could be useful inspiration? - Ben
  * The ability to update `kexec-tools` from this view and restart kdump services - Ben
- * enablement/disablement of sysctl triggers (maybe some sort of check box list for panic triggers?)
+ * enablement/disablement of sysctl triggers (maybe some sort of check box list for panic triggers?) - Ben
  * /etc/kdump.conf configuration changes - Ben
  * is Crash outside the scope for now? - Andreas
  * is support for "Red Hat Support Tool" to upload issues to Customer Portal part of the scope? - Andreas
