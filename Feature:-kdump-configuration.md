@@ -1,10 +1,10 @@
 ## Scope
- * Ability to reboot the box specifically from this view but only after a change the `crashkernel` is made. maybe a red box or something indicating "this won't change until a reboot occurs" or something - Ben
+ * Ability to reboot the box specifically from this view but only after a change the `crashkernel` is made. maybe a red box or something indicating "this won't change until a reboot occurs" or something - Ben/Charles
  * Output of 'systemctl status kdump' or 'service kdump status' regardless of the state of the configurations - Ben
- * rsaw's (Ryan Sawhill) xsos tool has a great view for kdump configurations from a sosreport (xsos -k <sosreport root directory>), maybe this could be useful inspiration? - Ben
- * The ability to update `kexec-tools` from this view and restart kdump services - Ben
- * enablement/disablement of sysctl triggers (maybe some sort of check box list for panic triggers?) - Ben
- * /etc/kdump.conf configuration changes - Ben
+ * rsaw's (Ryan Sawhill) xsos tool has a great view for kdump configurations from a sosreport (xsos -k <sosreport root directory>), maybe this could be useful inspiration? - Ben/Charles
+ * The ability to update `kexec-tools` from this view and restart kdump services - Ben/Charles
+ * enablement/disablement of sysctl triggers (maybe some sort of check box list for panic triggers?) - Ben/Charles
+ * /etc/kdump.conf configuration changes - Ben/Charles
  * is Crash outside the scope for now? - Andreas
  * is support for "Red Hat Support Tool" to upload issues to Customer Portal part of the scope? - Andreas
  * abrt-vmcore support? - Andreas
