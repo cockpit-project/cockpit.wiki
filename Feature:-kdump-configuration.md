@@ -38,5 +38,6 @@ He applies that update to the server and the issue with the crashers are now gon
  * YaST2 [screenshot 1](http://www.dedoimedo.com/images/computers_years/2010_1/kdump-opensuse-allocation.png) [screenshot 2](http://www.dedoimedo.com/images/computers_years/2010_1/crash-kdump-opensuse-target.png)
  * [RHEL 5 Installation](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/5/html/Deployment_Guide/images/kdump-firstboot.png)
  * [Anaconda](http://tuxfixer.com/wp-content/uploads/2016/07/kdump-enablement-configuration.png)
+ * [xsos kdump](https://access.redhat.com/sites/default/files/images/xsos-k.png)
 
 ## Feedback
