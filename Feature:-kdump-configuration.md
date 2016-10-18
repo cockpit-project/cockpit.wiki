@@ -18,6 +18,7 @@
  * [Crash configuration on CentOS 6](https://youtu.be/-32O78Z-xFE)
  * [kdump questions on Server Fault](http://serverfault.com/search?q=kdump)
  * [how to provide files to Red Hat Support](https://access.redhat.com/solutions/2112)
+ * [kdump helper](https://access.redhat.com/labs/kdumphelper/)
 
 ## User Stories
 
