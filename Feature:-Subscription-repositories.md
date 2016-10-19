@@ -1,4 +1,11 @@
 ## Scope
+**Initial scope**:
+ * Listing of repositories
+ * Enabling and disabling repositories
+ * IE: The Sarah and John personas
+
+**Later**
+ * Anything that involves software installation for a full workflow in Cockpit only.
 
 ## Notes
  * [Using Docker on Red Hat Enterprise Linux 7](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/7.0_Release_Notes/sect-Red_Hat_Enterprise_Linux-7.0_Release_Notes-Linux_Containers_with_Docker_Format-Using_Docker.html)
@@ -29,6 +36,8 @@ She then does a system update, reboots the system and moves on with the installa
 He wants as few surprises as possible, so he wants to avoid the case that something gets accidentally pulled in from that repository. He therefore disables the Extras repository for now.
 
 ## Wireframes
+ ![mockups](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/subscriptions/subscriptions-repositories.png)
+
 
 ## Prior art
  * [Subscription Manager GUI](https://rhdevelopers.files.wordpress.com/2016/06/screen-shot-2016-06-21-at-4-05-07-pm.png)
