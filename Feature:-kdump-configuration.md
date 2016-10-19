@@ -26,7 +26,7 @@
 
 ## Workflows
 
-**Robert** logs in to the system with Cockpit. He goes to the Crash section. It seems kdump crash dumping is currently turned off, so he turns it off. He sets the dump location to one of their other servers. A week later, the server crashes again. He logs in to the other server and downloads the crash dump from the system to his laptop. He examines the report closer and finds that it's a driver that is the cause of the crash. He disables the driver for now and reports the issue to his OS provider.
+**Robert** logs in to the system with Cockpit. He goes to the Crash section. It seems kdump crash dumping is currently turned off, so he turns it off. He sets the dump location to one of their other servers. Then he runs a quick test to ensure that it creates a dump correctly. A week later, the server crashes again. He logs in to the other server and downloads the crash dump from the system to his laptop. He examines the report closer and finds that it's a driver that is the cause of the crash. He disables the driver for now and reports the issue to his OS provider.
 They ask him to attach the crash report to an issue. He does this and a couple of days later, they release a fix.
 He applies that update to the server and the issue with the crashers are now gone.
 
