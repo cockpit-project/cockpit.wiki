@@ -37,6 +37,7 @@ They ask him to attach the crash report to an issue. He does this and a couple o
 He applies that update to the server and the issue with the crashers are now gone.
 
 ## Wireframes
+![mockups](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/kdump/kdump-configuration.png)
 
 ## Prior art
 
