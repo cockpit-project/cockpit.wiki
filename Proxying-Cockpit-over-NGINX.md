@@ -39,9 +39,9 @@ server {
         # change scheme of "Origin" to http
         proxy_set_header Origin http://$host;
 
-       # Pass ETag header from cockpit to clients.
-       # See: https://github.com/cockpit-project/cockpit/issues/5239
-       gzip off;
+        # Pass ETag header from cockpit to clients.
+        # See: https://github.com/cockpit-project/cockpit/issues/5239
+        gzip off;
     }
 }
 ```
