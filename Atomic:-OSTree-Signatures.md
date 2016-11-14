@@ -14,8 +14,9 @@
 ## Workflows
 
 ## Prior art
-https://tel.red/img/rep/osu-13.2-4.png
-https://www.debian.org/doc/manuals/aptitude/images/trust-snapshot.png
+* [Yast](https://tel.red/img/rep/osu-13.2-4.png)
+* [Aptitude](https://www.debian.org/doc/manuals/aptitude/images/trust-snapshot.png)
+* [Firefox](https://2.bp.blogspot.com/-l-JAqv-WEfk/V6BcwVEuKfI/AAAAAAAAYNY/K7EVvlto9aM_CW7OZApz4hIIYF9zXIstQCLcB/s1600/firefox48-addon-signing.png)
 
 ## Wireframes
 
