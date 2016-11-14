@@ -14,6 +14,8 @@
 ## Workflows
 
 ## Prior art
+https://tel.red/img/rep/osu-13.2-4.png
+https://www.debian.org/doc/manuals/aptitude/images/trust-snapshot.png
 
 ## Wireframes
 
