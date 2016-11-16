@@ -8,6 +8,7 @@
 
 ## Notes
  * [Trello page](https://trello.com/c/55YPqB6O/253-ostree-signatures-origins)
+ * [OSTree documentation](https://ostree.readthedocs.io/en/latest/manual/repo/#the-summary-file)
 
 ## Stories
 
