@@ -9,6 +9,7 @@
 ## Notes
  * [Trello page](https://trello.com/c/55YPqB6O/253-ostree-signatures-origins)
  * [OSTree documentation](https://ostree.readthedocs.io/en/latest/manual/repo/#the-summary-file)
+ * [HOWTO: GPG sign and verify RPM packages and yum repositories](http://blog.packagecloud.io/eng/2014/11/24/howto-gpg-sign-verify-rpm-packages-yum-repositories/)
 
 ## Stories
 
