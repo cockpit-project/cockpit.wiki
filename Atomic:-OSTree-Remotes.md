@@ -10,6 +10,7 @@
 ## Workflows
 
 ## Prior art
+ * [CoreOS](https://coreos.com/assets/images/screenshots/GroupList-HiDPI.png)
 
 ## Wireframes
 
