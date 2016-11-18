@@ -21,5 +21,6 @@ After some testing, he figures out that the driver works a bit better on the new
  * [CoreOS](https://coreos.com/assets/images/screenshots/GroupList-HiDPI.png)
 
 ## Wireframes
+![mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/ostree-signatures.png)
 
 ## Feedback
