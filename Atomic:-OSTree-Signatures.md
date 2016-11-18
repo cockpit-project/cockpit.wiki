@@ -28,6 +28,7 @@ The updates gets pulled down without any problems. She checks the signature, and
 * [Aptitude](https://www.debian.org/doc/manuals/aptitude/images/trust-snapshot.png)
 * [Firefox](https://2.bp.blogspot.com/-l-JAqv-WEfk/V6BcwVEuKfI/AAAAAAAAYNY/K7EVvlto9aM_CW7OZApz4hIIYF9zXIstQCLcB/s1600/firefox48-addon-signing.png)
 * [OSTree CLI tool](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/ostree-signatures.png)
+* [GitHub GPG keys](https://www.ramimassoud.com/wp-content/uploads/2016/06/add-gpg2.png?x25632)
 
 ## Wireframes
 
