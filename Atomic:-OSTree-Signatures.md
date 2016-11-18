@@ -31,5 +31,6 @@ The updates gets pulled down without any problems. She checks the signature, and
 * [GitHub GPG keys](https://www.ramimassoud.com/wp-content/uploads/2016/06/add-gpg2.png?x25632)
 
 ## Wireframes
+[!](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/ostree-signatures.png)
 
 ## Feedback
