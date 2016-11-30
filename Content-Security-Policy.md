@@ -22,8 +22,7 @@ Some javascript libraries need to be aware of CSP, and adjust their behavior to 
  * **less**: Fails when used in the browser
    * https://github.com/less/less.js/pull/2855
    * Requires: ```'nonce-...'``` when used in a brwoser
- * **react**: Works
-   * TODO: Update a browser based JSX transformer to support an nonce
+ * **react**: Works with gettext style javascript translation
  * **term.js**: Needs patches
    * https://github.com/chjj/term.js/pull/115
 
