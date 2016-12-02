@@ -1,6 +1,8 @@
 ## Notes
  * [Trello card](https://trello.com/c/00TuMHlI/414-design-nfs-server-configuration)
  * [Specification](https://docs.google.com/document/d/1jLyKsECdHdlKltmHGgf_-iOKj-hj4Qjbh5Zgm7a-eMc/edit)
+ * [Fedora Administration Guide](https://fedoraproject.org/wiki/Administration_Guide_Draft/NFS)
+ * [Network World NFS Guide](https://www.server-world.info/en/note?os=Fedora_21&p=nfs)
 
 ## Stories
 
@@ -15,4 +17,5 @@ As an inexperienced admin, I want to be able to remove shares that are no longer
 ## Workflows
 ## Wireframes
 ## Prior art
+ * [system-config-nfs](http://25or6to4.net/unix/system-config-nfs.png)
 ## Feedback
