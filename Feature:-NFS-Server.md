@@ -18,4 +18,5 @@ As an inexperienced admin, I want to be able to remove shares that are no longer
 ## Wireframes
 ## Prior art
  * [system-config-nfs](http://25or6to4.net/unix/system-config-nfs.png)
+
 ## Feedback
