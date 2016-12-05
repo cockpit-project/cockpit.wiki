@@ -21,5 +21,6 @@ As an inexperienced admin, I want to be able to remove shares that are no longer
  * [MacOS file sharing](https://support.apple.com/en-us/HT204445)
  * [MacOS Server Yosemite](https://www.youtube.com/watch?v=mhf1ZN5qguM)
  * [Nextcloud file sharing](https://doc.owncloud.org/server/9.0/user_manual/files/federated_cloud_sharing.html)
+ * [Windows Server 2016 file sharing](https://youtu.be/Tzpoqq_W5ms)
 
 ## Feedback
