@@ -20,5 +20,6 @@ As an inexperienced admin, I want to be able to remove shares that are no longer
  * [system-config-nfs](http://25or6to4.net/unix/system-config-nfs.png)
  * [MacOS file sharing](https://support.apple.com/en-us/HT204445)
  * [MacOS Server Yosemite](https://www.youtube.com/watch?v=mhf1ZN5qguM)
+ * [Nextcloud file sharing](https://doc.owncloud.org/server/9.0/user_manual/files/federated_cloud_sharing.html)
 
 ## Feedback
