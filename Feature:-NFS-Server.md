@@ -4,15 +4,16 @@
  * [Fedora Administration Guide](https://fedoraproject.org/wiki/Administration_Guide_Draft/NFS)
  * [Network World NFS Guide](https://www.server-world.info/en/note?os=Fedora_21&p=nfs)
 
+## Requirements
+ * As an inexperienced admin, I want to be able to share files over the network with my local set of computers so that multiple computers can simultaneously access the files.
+ * As an inexperienced admin, I want to be able to secure the files that are shared from unauthorized access so that Russia doesn’t get ahold of them.
+ * As an inexperienced admin, I want to be able to create new shares so that I can expand the capacity of the fileserver
+ * As an inexperienced admin, I want to be able to remove shares that are no longer required, so that disk space can be reclaimed.
+
 ## Stories
 
-As an inexperienced admin, I want to be able to share files over the network with my local set of computers so that multiple computers can simultaneously access the files.
-
-As an inexperienced admin, I want to be able to secure the files that are shared from unauthorized access so that Russia doesn’t get ahold of them.
-
-As an inexperienced admin, I want to be able to create new shares so that I can expand the capacity of the fileserver
-
-As an inexperienced admin, I want to be able to remove shares that are no longer required, so that disk space can be reclaimed.
+Phillip J Fry is a junior sysadmin. He's been tasked with setting up file shares on one of his employers server, so the people working at the office can share files between each other. They have three departments. Engineering, Sales and Support. Each of those needs a separate share.
+Every once i a while they have customers and consultants visiting the company office, and connecting to their network, so Phillip wants to make sure only the employees have access to the file shares.
 
 ## Workflows
 ## Wireframes
