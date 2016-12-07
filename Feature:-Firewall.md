@@ -10,7 +10,7 @@ https://github.com/cockpit-project/cockpit/issues/1094
 
 3)[Smoothwall](http://www.smoothwall.org/)  
 
-4)Endian ( Version[Documentation related to 2.1](http://docs.endian.com/archive/2.1/), [Documentation for version 2.2](http://docs.endian.com/archive/2.2/))  
+4)Endian ( Version[2.1](http://docs.endian.com/archive/2.1/), [Version 2.2](http://docs.endian.com/archive/2.2/))  
 
 5)[ClearOS](http://www.clearfoundation.com/Software/overview.html)  
 
