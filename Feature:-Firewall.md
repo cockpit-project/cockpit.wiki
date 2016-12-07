@@ -12,8 +12,11 @@ https://github.com/cockpit-project/cockpit/issues/1094
 
 4)Endian ( Version[Documentation related to 2.1](http://docs.endian.com/archive/2.1/), [Documentation for version 2.2](http://docs.endian.com/archive/2.2/))  
 
-5)[ClearOS](http://www.clearfoundation.com/Software/overview.html)
-6)[Zentyal](http://www.zentyal.org/)
-7)[Sophos UTM](http://www.sophos.com/)
+5)[ClearOS](http://www.clearfoundation.com/Software/overview.html)  
+
+6)[Zentyal](http://www.zentyal.org/)  
+
+7)[Sophos UTM](http://www.sophos.com/)  
+
 8)[OPN Sense](http://www.opnsense.org/)
 ## Feedback
