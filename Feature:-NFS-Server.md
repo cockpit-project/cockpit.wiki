@@ -4,6 +4,7 @@
  * [Fedora Administration Guide](https://fedoraproject.org/wiki/Administration_Guide_Draft/NFS)
  * [Network World NFS Guide](https://www.server-world.info/en/note?os=Fedora_21&p=nfs)
  * [Fedora meeting 2016-12-06](https://meetbot.fedoraproject.org/fedora-meeting-1/2016-12-06/server_working_group_weekly_meeting_(2016-12-06).2016-12-06-21.01.log.html)
+ * For implementation step 2 only: NFS home folder, Kerberos integration
 
 ## Stories
 
