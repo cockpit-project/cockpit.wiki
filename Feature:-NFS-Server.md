@@ -18,7 +18,7 @@ Some months later, as part of a big project, a cross-disipline group consisting 
 The project runs for a couple of months, but is eventually cancelled. The share is no longer needed, so Phillip wants to reclaim that disk space.
 
 ## Workflows
-Phillip logs into the server using Cockpit. He sets up groups for the different departments and the individual users in those groups (this is probably handled better by LDAP? He'll probably need to install FreeIPA soon). He creates the shares "Engineering", "Sales" and "Support". He sets the engineering group to be able to read and write the share Engineering and the two other groups to write only. He then does the same with the other two groups.
+Phillip logs into the server using Cockpit. He sets up groups for the different departments and the individual users in those groups. He creates the shares "Engineering", "Sales" and "Support". He sets the engineering group to be able to read and write the share Engineering and the two other groups to write only. He then does the same with the other two groups.
 He also creates a folder called "Everyone" and sets read and write access to all three groups.
 
 For the big project, he adds the individual members, and sets read and write for those.
