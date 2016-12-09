@@ -23,6 +23,7 @@ Phillip logs into the server using Cockpit. He sets up groups for the different 
 He also creates a folder called "Everyone" and sets read and write access to all three groups.
 
 For the big project, he adds the individual members, and sets read and write for those.
+When the project is done, he removes the individual share and deletes the folder.
 
 ## Wireframes
 ## Prior art
