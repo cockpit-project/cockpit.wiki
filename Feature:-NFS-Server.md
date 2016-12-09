@@ -19,7 +19,7 @@ The project runs for a couple of months, but is eventually cancelled. The share 
 ## Workflows
 ## Wireframes
 ## Prior art
- * [system-config-nfs](http://25or6to4.net/unix/system-config-nfs.png)
+ * [system-config-nfs](https://www.centos.org/docs/5/html/Deployment_Guide-en-US/s1-nfs-server-export.html)
  * [MacOS file sharing](https://support.apple.com/en-us/HT204445)
  * [MacOS Server Yosemite](https://www.youtube.com/watch?v=mhf1ZN5qguM)
  * [Nextcloud file sharing](https://doc.owncloud.org/server/9.0/user_manual/files/federated_cloud_sharing.html)
