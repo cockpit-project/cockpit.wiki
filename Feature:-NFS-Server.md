@@ -35,3 +35,7 @@ When the project is done, he removes the individual share and deletes the folder
  * [Synology Disk Station NFS Sharing](https://www.synology.com/en-us/knowledgebase/DSM/tutorial/File_Sharing/How_to_access_files_on_Synology_NAS_within_the_local_network_NFS)
 
 ## Feedback
+
+### Stephen Gallagher
+ * I think we might consider (in the first pass) prompting the user to join a FreeIPA or Active Directory domain using realmd before offering the sharing dialog.
+ * Down the road, Cockpit should also offer another tool to help set up and manage a FreeIPA domain (and replicas).
