@@ -1,6 +1,18 @@
 ## Notes
 https://github.com/cockpit-project/cockpit/issues/1094
 ## Stories
+
+As a system admin,I want to  be able to block and unblock ports ,so that I can allow/block certain applications on my system. 
+
+
+As an experienced system admin,I want to monitor and control incoming and outgoing traffic,so that I can optimise performance and block or delay datagram packets. 
+
+
+As a system admin,I want to be able to troubleshoot the errors encountered while using the system so that I know the cause of the errors. 
+
+
+As an inexperienced system admin,I want to be able to see the recommended firewall rules,so that I can 
+
 ## Workflows
 ## Wireframes
 ## Prior art
