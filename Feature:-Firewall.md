@@ -1,5 +1,6 @@
 ## Notes
 https://github.com/cockpit-project/cockpit/issues/1094
+
 [Trello Card](https://trello.com/c/DVQIn8AC/65-epic-firewall-support)
 ## Stories
 
