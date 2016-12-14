@@ -11,7 +11,7 @@ As an experienced system admin,I want to monitor and control incoming and outgoi
 As a system admin,I want to be able to troubleshoot the errors encountered while using the system so that I know the cause of the errors. 
 
 
-As an inexperienced system admin,I want to be able to see the recommended firewall rules,so that I can 
+As an inexperienced system admin,I want to allow only web servers and SSH so that all other applications are blocked. 
 
 ## Workflows
 ## Wireframes
