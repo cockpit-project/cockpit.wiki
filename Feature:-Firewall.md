@@ -15,7 +15,7 @@ As a system admin,I want to be able to troubleshoot the errors encountered while
 
 As an inexperienced system admin,I want to allow only web servers and SSH so that all other applications are blocked. 
 
-Rolando D. Price is a junior system administrator. After logging in to the system,he realises that the current system has no firewall . He discusses this with his senior system administrator,Mike Stephens. Mike and Rolando discuss that they should configure the settings while setting up the network. They can block and unblock ports to allow or block certain applications. 
+Rolando D. Price is a junior system administrator. After logging in to the system,he realises that the current system has no firewall . He discusses this with his senior system administrator,Mike R. Stephens. Mike and Rolando discuss that they should configure the settings while setting up the network. They can block and unblock ports to allow or block certain applications. Mike points out that he can also monitor and control incoming and outgoing traffic to the network. In case of any errors arising,Rolando and Mike should be able to troubleshoot the errors and get to the root cause of it. 
 ## Workflows
 ## Wireframes
 ## Prior art
