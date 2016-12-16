@@ -23,17 +23,17 @@ Rolando logs in to the server using Cockpit.Rolando identifies the ports require
 
 ## Wireframes
 ## Prior art
-1)[Untangle](https://www.untangle.com/)  
+1)[Untangle](https://www.untangle.com/untangle-ng-firewall/)  
 
-2)[IPFire](https://www.ipfire.org/)  
+2)[IPFire](www.ipfire.org/)  
 
-3)[Smoothwall](https://www.smoothwall.org/)  
+3)[Smoothwall](www.smoothwall.org/)  
 
 4)Endian ( Version[2.1](https://docs.endian.com/archive/2.1/), [Version 2.2](https://docs.endian.com/archive/2.2/))  
 
 5)[ClearOS](https://www.clearfoundation.com/Software/overview.html)  
 
-6)[Zentyal](https://www.zentyal.org/)  
+6)[Zentyal](www.zentyal.org/)  
 
 7)[Sophos UTM](https://www.sophos.com/)  
 
