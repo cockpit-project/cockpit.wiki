@@ -17,7 +17,7 @@ As an inexperienced system admin,I want to allow only web servers and SSH so tha
 Rolando D. Price is a junior system administrator. He has trouble logging in to Cockpit since the port required for connection cannot be accessed. He notices that the current system has no firewall. He discusses this with his senior system administrator,Mike R. Stephens. Mike and Rolando discuss that they should configure the settings while setting up the network. They can block and unblock ports to allow or block certain applications. Mike points out that he can also monitor and control incoming and outgoing traffic to the network. In case of any errors arising,Rolando and Mike should be able to troubleshoot the errors and get to the root cause of it.
 ## Workflows
 
-Rolando logs in to the server using Cockpit.Rolando identifies the ports required for accessing the web server applications and blocks remaining ports. Mike also sets up the firewall log to monitor the incoming and outgoing traffic. 
+Rolando logs in to the server using Cockpit.Rolando identifies the ports required for accessing the web server applications. He allows only these specific ports and blocks remaining ports. Mike also sets up the firewall log to monitor the incoming and outgoing traffic. 
     
    When an error arises,Rolando and Mike have the option to either dismiss or troubleshoot the error. On choosing troubleshooting,the firewall should show a possible solution and the cause of the error. 
 
