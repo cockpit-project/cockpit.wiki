@@ -21,7 +21,7 @@ The project runs for a couple of months, but is eventually cancelled. The share 
 
 ## Workflows
 
-Phillip logs in to the domain server and sets up groups for the different departments and the individual users in those groups.
+Phillip logs in to the domain server and sets up groups for the different departments and the individual users in those groups. He adds the server he wants to use for the NFS storage to Services. Same with all the affected clients.
 
 After that, he logs in to Cockpit and creates the folders "/storage/engineering", "/storage/sales" and "/storage/support". He sets the engineering group to be able to read and write the share Engineering and the two other groups to write only. He then does the same with the other two groups.
 He also creates a folder called "/storage/everyone" and sets read and write access to all three groups.
