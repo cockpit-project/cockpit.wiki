@@ -11,6 +11,7 @@
 ## Stories
 
 Phillip J Fry is a junior sysadmin. He's been tasked with setting up file shares on one of his employers server, so the people working at the office can share files between each other. They have three departments. Engineering, Sales and Support. Each of those needs a separate share to write to, but everyone in the company needs to be able to read all files from all shares. They will also need a company-wide share that everyone has read access to.
+They are running a domain server where all accounts are stored centrally.
 
 Every once i a while they have customers and consultants visiting the company office, and connecting to their network, so Phillip wants to make sure only the employees have access to the file shares.
 
@@ -19,8 +20,11 @@ Some months later, as part of a big project, a cross-disipline group consisting 
 The project runs for a couple of months, but is eventually cancelled. The share is no longer needed, so Phillip wants to reclaim that disk space.
 
 ## Workflows
-Phillip logs into the server using Cockpit. He sets up groups for the different departments and the individual users in those groups. He creates the shares "Engineering", "Sales" and "Support". He sets the engineering group to be able to read and write the share Engineering and the two other groups to write only. He then does the same with the other two groups.
-He also creates a folder called "Everyone" and sets read and write access to all three groups.
+Phillip logs into the server using Cockpit.
+
+Phillip logs in to the domain server and sets up groups for the different departments and the individual users in those groups.
+After that, he logs in to Cockpit and creates the folders "/storage/engineering", "/storage/sales" and "/storage/support". He sets the engineering group to be able to read and write the share Engineering and the two other groups to write only. He then does the same with the other two groups.
+He also creates a folder called "/storage/everyone" and sets read and write access to all three groups.
 
 For the big project, he adds the individual members, and sets read and write for those.
 When the project is done, he removes the individual share and deletes the folder.
