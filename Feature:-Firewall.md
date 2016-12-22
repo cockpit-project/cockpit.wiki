@@ -24,6 +24,18 @@ Rolando logs in to the server using Cockpit.Rolando identifies the ports require
    When an error arises,Rolando and Mike have the option to either dismiss or troubleshoot the error. On choosing troubleshooting,the firewall should show a possible solution and the cause of the error. 
 
 ## Wireframes
+ 1) Firewall landing page
+![1)Firewall landing page](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/port1.png)
+To add new ports,the user can click on '+' . 
+
+2)Adding new ports
+![2) Adding new ports](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/addport.png)
+
+3)Firewall traffic log
+![3)Firewall Traffic log](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/trafficlog1.png)
+
+
+
 ## Prior art
 1)[Untangle](https://www.untangle.com/untangle-ng-firewall/)  
 
