@@ -34,6 +34,8 @@ To add new ports,the user can click on '+' .
 3)Firewall traffic log
 ![3)Firewall Traffic log](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/trafficlog1.png)
 
+4)Control incoming and outgoing traffic
+![Control incoming and outgoing traffic](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/config-traffic.png)
 
 
 ## Prior art
