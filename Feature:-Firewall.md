@@ -29,7 +29,7 @@ Rolando logs in to the server using Cockpit.Rolando identifies the ports require
 To add new ports,the user can insert ports inline and click on '+' to save the changes. 
 
 2)Firewall traffic log
-![2)Firewall Traffic log](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/trafficlog1.png)
+![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/traffic_log.png)
 
 3)Control incoming and outgoing traffic
 ![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/configtraffic(1).png)
