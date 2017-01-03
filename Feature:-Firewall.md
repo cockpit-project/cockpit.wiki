@@ -34,6 +34,15 @@ To add new ports,the user can insert ports inline and click on '+' to save the c
 3)Control incoming and outgoing traffic
 ![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/configuretraffic.png)
 
+4) Troubleshooting errors
+a)The user can enable or disable error alerts.
+![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/troubleshooting1.png)
+
+b)If the user chooses 'troubleshoot' option ,possible solutions to solve the error can be displayed:
+![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/troubleshooting2.png)
+
+c)For multiple errors:
+![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/troubleshooting3.png)
 
 ## Prior art
 1)[Untangle](https://www.untangle.com/untangle-ng-firewall/)  
