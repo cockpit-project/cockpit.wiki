@@ -25,8 +25,8 @@ Rolando logs in to the server using Cockpit.Rolando identifies the ports require
 
 ## Wireframes
  1) Firewall landing page
-![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/Add%20port(inline).png)
-To add new ports,the user can insert ports inline and click on '+' to save the changes. 
+![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/port%201.png)
+To add new ports,the user can insert ports inline and click on '+' or '-' to save the changes. 
 
 2)Firewall traffic log
 ![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/traffic_log.png)
