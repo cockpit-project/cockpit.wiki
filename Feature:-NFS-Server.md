@@ -30,6 +30,8 @@ For the big project, he adds the individual members, and sets read and write for
 When the project is done, he removes the individual share and deletes the folder.
 
 ## Wireframes
+[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/roles/nfs-server.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/roles/nfs-server.png)
+
 ## Prior art
  * [system-config-nfs](https://www.centos.org/docs/5/html/Deployment_Guide-en-US/s1-nfs-server-export.html)
  * [MacOS file sharing](https://support.apple.com/en-us/HT204445)
