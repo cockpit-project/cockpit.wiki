@@ -24,17 +24,20 @@ Rolando logs in to the server using Cockpit.Rolando identifies the ports require
    When an error arises,Rolando and Mike have the option to either dismiss or troubleshoot the error. On choosing troubleshooting,the firewall should show a possible solution and the cause of the error. 
 
 ## Wireframes
- 1) Firewall landing page
+1)The below mockup will be problematic if the number of ports and traffic at the server is huge.
+![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/layout1.png) 
+
+2) Firewall landing page
 ![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/port%201.png)
 To add new ports,the user can insert ports inline and click on '+' or '-' to save the changes. 
 
-2)Firewall traffic log
+3)Firewall traffic log
 ![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/trafficf.png)
 
-3)Control incoming and outgoing traffic
+4)Control incoming and outgoing traffic
 ![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/configuretraffic.png)
 
-4) Troubleshooting errors
+5) Troubleshooting errors
 
 a)The user can enable or disable error alerts.
 ![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/troubleshooting1.png)
