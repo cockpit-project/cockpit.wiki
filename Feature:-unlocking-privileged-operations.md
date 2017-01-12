@@ -7,7 +7,11 @@ Allow standard sessions sign-ins to perform privileged actions.
 
 ## Stories
 
-**WIP**: [Phillip J. Fry](https://github.com/cockpit-project/cockpit/wiki/Personas#phillip-j-fry) is a junior sysadmin at his company who signs into his servers remotely with a Web browser. Usually, he checks the status on servers, but once in a while, he needs to [_SOME SPECIFIC ADMIN TASK HERE, like restarting Docker containers, rebooting a system, upgrading a system, etc._].
+[Phillip J. Fry](https://github.com/cockpit-project/cockpit/wiki/Personas#phillip-j-fry) is a junior sysadmin at his company who signs into his servers remotely with a Web browser. Usually, he only checks the status on servers, but once in a while, he needs to do perform tasks that require additional privileges.
+
+Phillip signs into Cockpit, without checking the box to "Reuse my password for privileged tasks", as he's planning on checking the system status quickly. While signed in, he notices a problem with resource usage and, rather than spending hours debugging the problem, decides to reboot the server for a quick fix.
+
+Signing out and signing back in with privileges, especially across several servers, is arduous, so Phillip is happy Cockpit lets him quickly gain rights to reboot the server.
 
 ## Workflows
 
