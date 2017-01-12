@@ -25,6 +25,7 @@ Rolando logs in to the server using Cockpit.Rolando identifies the ports require
 
 ## Wireframes
 1) Parallel layout of port access rules and traffic log (similar to Storage layout)
+Can get clustered if the data is huge and more features are to be added at later stages.
 ![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/parallel.png)
 
 
