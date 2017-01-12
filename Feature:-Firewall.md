@@ -28,7 +28,9 @@ Rolando logs in to the server using Cockpit.Rolando identifies the ports require
 a) Launching page be the port access rules:
 ![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/portbutton1.png)
 
-b) The traffic log feature can be navigated by clicking on the Traffic Log button
+b)![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/errormessage.png)
+
+c) The traffic log feature can be navigated by clicking on the Traffic Log button
 ![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/trafficbuttons.png)
 
 2)The below mockup will be problematic if the number of ports and traffic at the server is huge.
