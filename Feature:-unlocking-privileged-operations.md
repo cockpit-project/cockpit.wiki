@@ -22,6 +22,46 @@ Signing out and signing back in with privileges, especially across several serve
 5. _(Optional)_ Accomplish additional system tasks
 6. _(Optional)_ De-escalate privilege
 
+## Impact across Cockpit
+
+* Only needed when signed-in without privileged operations checked
+* Do we want to remove the sign-in checkbox from the sign-in page and always have escalation status (such as in the top-right)?
+* It may make sense to move the checkbox from the sign-in page to a saved user-pref for those who do not have NOPASSWD rights (which would prompt when enabling)
+
+### Multiple options on how escalation can be handled within Cockpit
+
+1. Hide non-admin actions 
+   a. Advantage: For those signed in to view normal-user-only, they'd never see something they cannot interact with.
+   b. Disadvantage: UI elements and locations shift depending on if someone has simple rights versus admin rights
+2. Have admin-only items displayed, but disabled
+   a. Advantage: UI consistency, even if some items cannot be manipulated
+   b. Disadvantage: One would have to unlock before performing actions
+3. Hybrid: Placeholders
+   a. Actual items could be hidden, with a simplified version displayed
+   b. Has the advantages of both #1 & #2 (but still the disadvantage of #2)
+
+#### Suggestion
+
+Depending  on the UI in Cockpit, I would suggest disabling the UI when appropriate, or at least show a placeholder with relevant information.
+
+### UI implementation across Cockpit
+
+* Global Unlock / Lock button & status
+   1. In the top-right of Cockpit, next to the dropdown
+   2. Alternatively, inside the dropdown itself (although it would be buried)
+   3. Not visible when signed in with the privileged checkbox on the sign-in screen
+* Disabled UI when not signed in should have a contextual way to trigger the escalation prompt
+   1. In some cases, the entire widget could be selectable, but text should probably be selectable 
+   2. There could be a local unlock icon (but this would be redundant)
+   3. For things that do have action buttons, the escalation prompt can display after performing the action
+      * However, this has the issue of not knowing if one would get the prompt or not when clicking on any action (making it feel like a game of chance)
+* An escalation prompt
+   1. Password
+   2. Would a non-password authentication method be used? (2FA, Kerberos, etc.)
+   3. Would the auth be saved for the session, or should there be a one-off mode?
+      * (I would suggest the auth being saved for the session, which is currently the behavior when signing in with the sign-in page auth checkbox.)
+      * Do not re-display when switching from unlocked to locked to unlocked, if saved for the session.
+
 ## Wireframes
 
 **TBD**
