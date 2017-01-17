@@ -30,15 +30,15 @@ Signing out and signing back in with privileges, especially across several serve
 
 ### Multiple options on how escalation can be handled within Cockpit
 
-1. Hide non-admin actions 
-   a. Advantage: For those signed in to view normal-user-only, they'd never see something they cannot interact with.
-   b. Disadvantage: UI elements and locations shift depending on if someone has simple rights versus admin rights
-2. Have admin-only items displayed, but disabled
-   a. Advantage: UI consistency, even if some items cannot be manipulated
-   b. Disadvantage: One would have to unlock before performing actions
-3. Hybrid: Placeholders
-   a. Actual items could be hidden, with a simplified version displayed
-   b. Has the advantages of both #1 & #2 (but still the disadvantage of #2)
+1. **Hide non-admin actions** 
+  - _Advantage_: For those signed in to view normal-user-only, they'd never see something they cannot interact with.
+  - _Disadvantage_: UI elements and locations shift depending on if someone has simple rights versus admin rights
+2. **Have admin-only items displayed, but disabled**
+  - _Advantage_: UI consistency, even if some items cannot be manipulated
+  - _Disadvantage_: One would have to unlock before performing actions
+3. **Hybrid Placeholders**
+  - Actual items could be hidden, with a simplified version displayed
+  - Has the advantages of both #1 & #2 (but still the disadvantage of #2)
 
 #### Suggestion
 
