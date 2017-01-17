@@ -30,6 +30,8 @@ Signing out and signing back in with privileges, especially across several serve
 
 ### Multiple options on how escalation can be handled within Cockpit
 
+The following are the different ways to handle privellaged information and actions within Cockpit. We should evaluate what makes sense on a case-by-case basis, but opt for a consistent default.
+
 1. **Hide non-admin actions** 
   - _Advantage_: For those signed in to view normal-user-only, they'd never see something they cannot interact with.
   - _Disadvantage_: UI elements and locations shift depending on if someone has simple rights versus admin rights
@@ -42,7 +44,7 @@ Signing out and signing back in with privileges, especially across several serve
 
 #### Suggestion
 
-Depending  on the UI in Cockpit, I would suggest disabling the UI when appropriate, or at least show a placeholder with relevant information.
+Depending on the UI in Cockpit, I would suggest displaying a less featureful version of UI when appropriate (#2), or at least show a placeholder with relevant information (#3). I would suggest not hiding information as the disadvantages are too severe (#1).
 
 ### UI implementation across Cockpit
 
