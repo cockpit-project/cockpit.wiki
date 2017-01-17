@@ -24,6 +24,11 @@ Rolando logs in to the server using Cockpit.Rolando identifies the ports require
    When an error arises,Rolando and Mike have the option to either dismiss or troubleshoot the error. On choosing troubleshooting,the firewall should show a possible solution and the cause of the error. 
 
 ## Wireframes
+
+Inkscape Mockup:
+1)
+![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/inkscape1.png)
+
 1) Parallel layout of port access rules and traffic log (similar to Storage layout)
 Can get clustered if the data is huge and more features are to be added at later stages.
 ![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/parallel.png)
