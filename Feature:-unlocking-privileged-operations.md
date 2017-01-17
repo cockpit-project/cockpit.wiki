@@ -46,6 +46,8 @@ The following are the different ways to handle privellaged information and actio
 
 Depending on the UI in Cockpit, I would suggest displaying a less featureful version of UI when appropriate (#2), or at least show a placeholder with relevant information (#3). I would suggest not hiding information as the disadvantages are too severe (#1).
 
+It may get a bit trickier with some features within Cockpit, however. Example: The tuned-based performance mode is not displayed properly when in a restricted session. What label can be used for it, if it is not possible to know what mode tuned is in without administration privilege?
+
 ### UI implementation across Cockpit
 
 * Global Unlock / Lock button & status
