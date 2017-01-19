@@ -41,33 +41,37 @@ The following are the different ways to handle privellaged information and actio
 2. **Have admin-only items displayed, but disabled**
   - _Advantage_: UI consistency, even if some items cannot be manipulated
   - _Disadvantage_: One would have to unlock before performing actions
-3. **Hybrid Placeholders**
+3. **Placeholders**
   - Actual items could be hidden, with a simplified version displayed
   - Has the advantages of both #1 & #2 (but still the disadvantage of #2, but none of #1)
 
-#### Suggestion
+#### Solutions
 
-Depending on the UI in Cockpit, I would suggest displaying a less featureful version of UI when appropriate (#2), or at least show a placeholder with relevant information (#3). I would suggest not hiding information as the disadvantages are too severe (#1).
+On a first pass, we should concentrate on handling unlocking in a global manner, with an unlock button at the top of Cockpit.
 
-It may get a bit trickier with some features within Cockpit, however. Example: The tuned-based performance mode is not displayed properly when in a restricted session. What label can be used for it, if it is not possible to know what mode tuned is in without administration privilege?
+Ideally, it would be best to handle this at a component level as well, to make it more obvious when things need to be unlocked. A prime example of this is the Docker page, which is top-level and also requires admin access to event display anything.
+
+As third-party plug-ins exist, we will always need to handle things that require admin access in a non-admin session.
+
+Later on, we should modify additional components of Cockpit to be aware of the necessity of admin-rights to perform tasks and provide alternate UIs, by either displaying information with some disabled parts or showing placeholders. For the time being, however, only prominent parts of Cockpit (such as the Docker section) should have special handling of admin rights.
 
 ### UI implementation across Cockpit
 
 * Global Unlock / Lock button & status
-   1. In the top-right of Cockpit, next to the dropdown
-   2. Alternatively, inside the dropdown itself (although it would be buried)
-   3. Not visible when signed in with the privileged checkbox on the sign-in screen
-* Disabled UI when not signed in should have a contextual way to trigger the escalation prompt
-   1. In some cases, the entire widget could be selectable, but text should probably be selectable 
-   2. There could be a local unlock icon (but this would be redundant)
-   3. For things that do have action buttons, the escalation prompt can display after performing the action
-      * However, this has the issue of not knowing if one would get the prompt or not when clicking on any action (making it feel like a game of chance)
+   - In the top-right of Cockpit, next to the dropdown
+   - Not visible when signed in with the privileged checkbox on the sign-in screen
 * An escalation prompt
    1. Password
    2. Would a non-password authentication method be used? (2FA, Kerberos, etc.)
    3. Would the auth be saved for the session, or should there be a one-off mode?
       * (I would suggest the auth being saved for the session, which is currently the behavior when signing in with the sign-in page auth checkbox.)
       * Do not re-display when switching from unlocked to locked to unlocked, if saved for the session.
+* Disabled UI when, not signed in, should ideally have a contextual way to trigger the escalation prompt
+   - There could be a local unlock action
+     - it must perform the action after unlocking
+     - it must be clear that admin rights are required before performing the action
+     - it should not simply unlock, as there's already an action for this
+   - This will require additional work, and we cannot rely on widget modifications for all of Cockpit, especially 3rd party apps
 
 ## Wireframes
 
