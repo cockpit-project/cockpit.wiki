@@ -97,6 +97,20 @@ As this affects multiple parts of Cockpit, more examples will be coming soon.
 
 ![GNOME Settings](https://www.linux.com/sites/lcom/files/joomla/images/stories/41373/fedora-user.jpg)
 
+![GNOME Auth](http://2.bp.blogspot.com/-xxSgm5NIOfU/VQlrAeI0ntI/AAAAAAAAV4M/DOOjiUKacfA/s1600/pkexec-nautilus-gnome-shell.png)
+
+TODO: Add current auth dialog UI and additionally some non-GNOME examples.
+
+### Open questions
+
+Which parts of Cockpit should require admin rights?
+
+1. Docker
+2. Tuned (even for viewing)
+3. ???
+
+Oddly, it seems things like rebooting do not require admin rights. Is this intentional?
+
 ## Feedback
 
  * Question found above: *Do we want to remove the sign-in checkbox from the sign-in page and always have escalation status (such as in the top-right)?*
