@@ -103,3 +103,6 @@ As this affects multiple parts of Cockpit, more examples will be coming soon.
  * Feedback: On Implementation Side
    * While the 'Unlock' button on the docker page example above is sound, it is not always possible to represent the fact that the action failed due to privileges in the UI. We need a general approach perhaps in addition to context specific actions.
    * I would like to suggest that the [Locked] section on the top blinks twice each time the bridge tries to perform a privileged action but we are unable to. Or it could become bold, or red, or otherwise draw attention.
+     * I was also thinking about animating it a bit too.
+     * Other solutions can include subtle indicators that a component is locked... and it's not even mutually exclusive with the animated top indicator.
+     * There also could be a little popover widget coming down from the locked area at the top of the page, which would increase the visibility and actionable region to initiate the auth prompt.
