@@ -99,6 +99,15 @@ When there are permission error messages, is that checked and reported upon acro
 
 In other words, is possible to hook into the error messages to be notified via an animation of the unlock button to unlock?
 
+## Action items
+
+1. Implement global unlock/re-lock
+  - also a nudge notification (animation), with an API to start it as well as hooking it into this-need-admin-access error messages
+2. Enhance critical admin-requiring UI (Docker page, ...?)
+3. **Future**: Review Cockpit to identify places that require admin access 
+4. **Future**: Modify UI to improve workflow of identified
+5. **Future**: Add integration info to dev docs for 3rd parties
+
 ## Feedback
 
  * Question found above: *Do we want to remove the sign-in checkbox from the sign-in page and always have escalation status (such as in the top-right)?*
