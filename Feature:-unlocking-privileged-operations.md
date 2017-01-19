@@ -96,3 +96,10 @@ As this affects multiple parts of Cockpit, more examples will be coming soon.
 ![GNOME Settings](https://www.linux.com/sites/lcom/files/joomla/images/stories/41373/fedora-user.jpg)
 
 ## Feedback
+
+ * Question found above: *Do we want to remove the sign-in checkbox from the sign-in page and always have escalation status (such as in the top-right)?*
+   * Cockpit is an admin console. Because of this focus, and that a majority of users who log into Cockpit will be performing privileged tasks, I think we shouldn't remove this from the log in page. We should make it easy for people to start with privileges if they so choose.
+
+ * Feedback: On Implementation Side
+   * While the 'Unlock' button on the docker page example above is sound, it is not always possible to represent the fact that the action failed due to privileges in the UI. We need a general approach perhaps in addition to context specific actions.
+   * I would like to suggest that the [Locked] section on the top blinks twice each time the bridge tries to perform a privileged action but we are unable to. Or it could become bold, or red, or otherwise draw attention.
