@@ -83,6 +83,8 @@ It's only a simple password prompt right now. There is no "remember" checkbox, a
 
 The password entry should be automatically focused. Enter should submit the password and hitting escape should be mapped to cancel. The **×** to close the dialog should also be mapped to cancel.
 
+_Note: The mockup is missing a message stating the reason why the authentication prompt is displayed. It's probably a good idea to state why the prompt appeared. (I will add this.)_
+
 ![Unlock dialog, for Docker](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/privileged-operations/unlock-dialog.png)
 
 ### More to come (WIP)
