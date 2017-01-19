@@ -9,6 +9,7 @@ Feature pages currently being planned or code in progress. Cockpit does design d
  * [NFS Client](https://github.com/cockpit-project/cockpit/wiki/Feature:-NFS-client)
  * [OpenConnect VPN Server](https://github.com/cockpit-project/cockpit/wiki/Feature:-Ocserv)
  * [Hardware Devices](https://github.com/cockpit-project/cockpit/wiki/Feature:-Hardware-Devices)
+ * [Privileged Actions](https://github.com/cockpit-project/cockpit/wiki/Feature:-unlocking-privileged-operations)
 
 ### Atomic
 
