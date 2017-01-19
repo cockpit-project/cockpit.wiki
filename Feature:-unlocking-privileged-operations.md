@@ -99,15 +99,15 @@ As this affects multiple parts of Cockpit, more examples will be coming soon.
 
 ![GNOME Auth](http://2.bp.blogspot.com/-xxSgm5NIOfU/VQlrAeI0ntI/AAAAAAAAV4M/DOOjiUKacfA/s1600/pkexec-nautilus-gnome-shell.png)
 
-TODO: Add current auth dialog UI and additionally some non-GNOME examples.
+**TODO**: Add current auth dialog UI and additionally some non-GNOME examples.
 
-### Open questions
+## Open questions
 
 Which parts of Cockpit should require admin rights?
 
 1. Docker
-2. Tuned (even for viewing)
-3. ???
+2. Tuned (even for just viewing the profile)
+3. ??? (Everyone: Please expand this list)
 
 Oddly, it seems things like rebooting do not require admin rights. Is this intentional?
 
