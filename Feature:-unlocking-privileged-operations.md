@@ -32,15 +32,18 @@ Signing out and signing back in with privileges, especially across several serve
 
 The following are the different ways to handle privellaged information and actions within Cockpit. We should evaluate what makes sense on a case-by-case basis, but opt for a consistent default.
 
-1. **Hide non-admin actions** 
+1. <strike>**Hide non-admin actions**</strike> 
   - _Advantage_: For those signed in to view normal-user-only, they'd never see something they cannot interact with.
-  - _Disadvantage_: UI elements and locations shift depending on if someone has simple rights versus admin rights
+  - _Disadvantage_: UI elements and locations shift depending on if someone has simple rights versus admin rights.
+  - _Disadvantage_: "I could swear I saw this option before" confusion.
+  - _Disadvantage_: It renders parts of documentation more complex or irrelevant.
+  - Too many drawbacks, so I strongly suggest not using this option, therefore it gets a strike out.
 2. **Have admin-only items displayed, but disabled**
   - _Advantage_: UI consistency, even if some items cannot be manipulated
   - _Disadvantage_: One would have to unlock before performing actions
 3. **Hybrid Placeholders**
   - Actual items could be hidden, with a simplified version displayed
-  - Has the advantages of both #1 & #2 (but still the disadvantage of #2)
+  - Has the advantages of both #1 & #2 (but still the disadvantage of #2, but none of #1)
 
 #### Suggestion
 
