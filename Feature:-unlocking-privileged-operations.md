@@ -103,13 +103,19 @@ As this affects multiple parts of Cockpit, more examples will be coming soon.
 
 ## Open questions
 
-Which parts of Cockpit should require admin rights?
+### Which parts of Cockpit should require admin rights?
 
 1. Docker
 2. Tuned (even for just viewing the profile)
 3. ??? (Everyone: Please expand this list)
 
 Oddly, it seems things like rebooting do not require admin rights. Is this intentional?
+
+### How are error messages handled?
+
+When there are permission error messages, is that checked and reported upon across Cockpit, or does the component handle the error message itself?
+
+In other words, is possible to hook into the error messages to be notified via an animation of the unlock button to unlock?
 
 ## Feedback
 
