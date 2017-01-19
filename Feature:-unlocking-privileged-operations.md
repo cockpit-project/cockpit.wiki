@@ -68,7 +68,23 @@ It may get a bit trickier with some features within Cockpit, however. Example: T
 
 ## Wireframes
 
-**TBD**
+**WIP**
+
+### Contextual unlocking (for Docker)
+
+This mockup shows a minor modification to allow unlock access for Docker by authenticating. It is possible to unlock in the top-right _before_ accessing the Docker page. Also, unlocking in the top right should automatically resolve the access rights to affected components (the Docker page being the example here).
+
+![Unlock for Docker](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/privileged-operations/unlock.png)
+
+It's only a simple password prompt right now. There is no "remember" checkbox, as it should switch to admin privileges once per session, until everything is (optionally) manually locked in the top-right of Cockpit.
+
+_Note: The password entry should be automatically focused (despite the mockup not currently showing this yet). Enter should submit the password and hitting escape should be mapped to cancel. The × to close the dialog should also be mapped to cancel._
+
+![Unlock dialog, for Docker](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/privileged-operations/unlock-dialog.png)
+
+### More to come (WIP)
+
+As this affects multiple parts of Cockpit, more examples will be coming soon.
 
 ## Prior art
 
