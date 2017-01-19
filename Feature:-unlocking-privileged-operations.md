@@ -22,30 +22,7 @@ Signing out and signing back in with privileges, especially across several serve
 5. _(Optional)_ Accomplish additional system tasks
 6. _(Optional)_ De-escalate privilege
 
-## Impact across Cockpit
-
-* Only needed when signed-in without privileged operations checked
-* Do we want to remove the sign-in checkbox from the sign-in page and always have escalation status (such as in the top-right)?
-* It may make sense to move the checkbox from the sign-in page to a saved user-pref for those who do not have NOPASSWD rights (which would prompt when enabling)
-
-### Multiple options on how escalation can be handled within Cockpit
-
-The following are the different ways to handle privellaged information and actions within Cockpit. We should evaluate what makes sense on a case-by-case basis, but opt for a consistent default.
-
-1. <strike>**Hide non-admin actions**</strike> 
-  - _Advantage_: For those signed in to view normal-user-only, they'd never see something they cannot interact with.
-  - _Disadvantage_: UI elements and locations shift depending on if someone has simple rights versus admin rights.
-  - _Disadvantage_: "I could swear I saw this option before" confusion.
-  - _Disadvantage_: It renders parts of documentation more complex or irrelevant.
-  - Too many drawbacks, so I strongly suggest not using this option, therefore it gets a strike out.
-2. **Have admin-only items displayed, but disabled**
-  - _Advantage_: UI consistency, even if some items cannot be manipulated
-  - _Disadvantage_: One would have to unlock before performing actions
-3. **Placeholders**
-  - Actual items could be hidden, with a simplified version displayed
-  - Has the advantages of both #1 & #2 (but still the disadvantage of #2, but none of #1)
-
-#### Solutions
+## Solution
 
 On a first pass, we should concentrate on handling unlocking in a global manner, with an unlock button at the top of Cockpit.
 
@@ -55,23 +32,24 @@ As third-party plug-ins exist, we will always need to handle things that require
 
 Later on, we should modify additional components of Cockpit to be aware of the necessity of admin-rights to perform tasks and provide alternate UIs, by either displaying information with some disabled parts or showing placeholders. For the time being, however, only prominent parts of Cockpit (such as the Docker section) should have special handling of admin rights.
 
-### UI implementation across Cockpit
+## UI implementation across Cockpit
 
 * Global Unlock / Lock button & status
    - In the top-right of Cockpit, next to the dropdown
    - Not visible when signed in with the privileged checkbox on the sign-in screen
 * An escalation prompt
-   1. Password
-   2. Would a non-password authentication method be used? (2FA, Kerberos, etc.)
-   3. Would the auth be saved for the session, or should there be a one-off mode?
+   - Password
+   - Would a non-password authentication method be used? (2FA, Kerberos, etc.)
+   - Would the auth be saved for the session, or should there be a one-off mode?
       * (I would suggest the auth being saved for the session, which is currently the behavior when signing in with the sign-in page auth checkbox.)
       * Do not re-display when switching from unlocked to locked to unlocked, if saved for the session.
-* Disabled UI when, not signed in, should ideally have a contextual way to trigger the escalation prompt
-   - There could be a local unlock action
-     - it must perform the action after unlocking
-     - it must be clear that admin rights are required before performing the action
+* Enhancements: When not signed in, there should be alternative UI have a contextual way to trigger the escalation prompt
+   - There can be an action combines escalates privilege and the requested action
      - it should not simply unlock, as there's already an action for this
+     - it must be clear that admin rights are required before performing the action
+     - it must perform the action after unlocking, instead of requiring another step
    - This will require additional work, and we cannot rely on widget modifications for all of Cockpit, especially 3rd party apps
+   - In most cases, it will display a similar UI as full admin mode, but in some cases it may make sense to display and alternate placeholder UI instead
 
 ## Wireframes
 
@@ -87,7 +65,7 @@ It's only a simple password prompt right now. There is no "remember" checkbox, a
 
 The password entry should be automatically focused. Enter should submit the password and hitting escape should be mapped to cancel. The **×** to close the dialog should also be mapped to cancel.
 
-_Note: The mockup is missing a message stating the reason why the authentication prompt is displayed. It's probably a good idea to state why the prompt appeared. (I will add this.)_
+_Note: The mockup is missing a message stating the reason why the authentication prompt is displayed. For triggering the authentication from the unlock button, it's more clear where the prompt came from. In the cases where it is launched from other areas (such as the Docker page), it would be a good idea to make it clear it came from that area, so there isn't a mystery why it is displayed. ("Docker requires administration rights.")_
 
 ![Unlock dialog, for Docker](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/privileged-operations/unlock-dialog.png)
 
