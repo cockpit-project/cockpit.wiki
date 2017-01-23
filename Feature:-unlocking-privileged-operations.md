@@ -51,23 +51,43 @@ Later on, we should modify additional components of Cockpit to be aware of the n
    - This will require additional work, and we cannot rely on widget modifications for all of Cockpit, especially 3rd party apps
    - In most cases, it will display a similar UI as full admin mode, but in some cases it may make sense to display and alternate placeholder UI instead
 
-## Wireframes
-
-**WIP**
+## Mockups
 
 ### Contextual unlocking (for Docker)
+
+#### Top-right unlock button
 
 This mockup shows a minor modification to allow unlock access for Docker by authenticating. It is possible to unlock in the top-right _before_ accessing the Docker page. Also, unlocking in the top right should automatically resolve the access rights to affected components (the Docker page being the example here).
 
 ![Unlock for Docker](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/privileged-operations/unlock.png)
 
+#### Password prompt (from the unlock button)
+
 It's only a simple password prompt right now. There is no "remember" checkbox, as it should switch to admin privileges once per session, until everything is (optionally) manually locked in the top-right of Cockpit.
 
 The password entry should be automatically focused. Enter should submit the password and hitting escape should be mapped to cancel. The **×** to close the dialog should also be mapped to cancel.
 
-_Note: The mockup is missing a message stating the reason why the authentication prompt is displayed. For triggering the authentication from the unlock button, it's more clear where the prompt came from. In the cases where it is launched from other areas (such as the Docker page), it would be a good idea to make it clear it came from that area, so there isn't a mystery why it is displayed. ("Docker requires administration rights.")_
+Unlocking lasts the entire session, until:
+- it is manually locked
+- the user logs out
+- the session times out
+
+This dialog answers the questions:
+
+1. What happened?
+2. How long will this last? (As a many, but not all, password prompts are one-time, we're basically stating the above list in a simple manner, with an assumption that signing)
 
 ![Unlock dialog, for Docker](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/privileged-operations/unlock-dialog.png)
+
+#### Password prompt (from locked UI)
+
+*TBD*
+
+Similar to the above, this dialog answers similar questions, with a few more:
+
+1. What happened?
+2. Where is this coming from?
+3. How long will this last? (As a many, but not all, password prompts are one-time)
 
 ### More to come (WIP)
 
