@@ -26,7 +26,11 @@ Rolando logs in to the server using Cockpit.Rolando identifies the ports require
 ## Wireframes
 
 Inkscape Mockup:
-1)
+A) Add-port Inkscape Mockup:
+[Add-port ( SVG )](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/add-port.svg)
+[Add port (PNG)](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/add_port.png)
+
+
 ![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/inkscape1.png)
 
 1) Parallel layout of port access rules and traffic log (similar to Storage layout)
