@@ -81,7 +81,27 @@ As this affects multiple parts of Cockpit, more examples will be coming soon.
 
 ![GNOME Auth](http://2.bp.blogspot.com/-xxSgm5NIOfU/VQlrAeI0ntI/AAAAAAAAV4M/DOOjiUKacfA/s1600/pkexec-nautilus-gnome-shell.png)
 
-**TODO**: Add current auth dialog UI and additionally some non-GNOME examples.
+**TODO**: Add current auth dialog UI
+
+### Windows 
+
+#### Consent prompt for administrators
+
+This prevents apps from automatically running as admin, but still allows them to perform admin tasks when acknowledged:
+
+![Windows 7 consent prompt](https://i-technet.sec.s-msft.com/dynimg/IC87390.gif)
+
+#### Credential prompt
+
+Displayed when a password or some other (pluggable) auth is required:
+
+![Windows 7 credential prompt](https://i-technet.sec.s-msft.com/dynimg/IC161773.gif)
+
+### Mac OS X
+
+![OS X users dialog](http://www.scrubly.com/blog/wp-content/uploads/2014/04/april29_3.jpg)
+
+![OS X users dialog re-lock](http://www.scrubly.com/blog/wp-content/uploads/2014/04/april29_4.jpg)
 
 ## Open questions
 
