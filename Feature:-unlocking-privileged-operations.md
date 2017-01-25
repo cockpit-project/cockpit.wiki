@@ -79,9 +79,19 @@ This dialog answers the questions:
 
 ![Unlock dialog, for Docker](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/privileged-operations/unlock-dialog.png)
 
-#### Password prompt (from locked UI)
+#### Not-yet-unlocked Animation
 
-*TBD*
+Some parts of Cockpit will be locked by default and cockpit must be unlocked before proceeding. 
+
+In these instances, it can be helpful to unlock Cockpit from the UI themselves, but it would require extra work to make sure there is a fallback UI and a means for unlocking.
+
+In the default case, there should be a trigger that highlights the unlock button in the top right. This should be done through a means to attract attention.
+
+Example mockup of animation: http://codepen.io/garrett/full/qRjvZw/
+
+This example has a blinking action. We may prefer a wiggling/bouncing effect — however, a side-to-side motion generally expresses a negative meaning, but may vary from culture to culture (like shaking one's head "no"), so a up/down bounce may be preferable (if the blinking action is not acceptable).
+
+#### Password prompt (from locked UI)
 
 Similar to the above, this dialog answers similar questions, with a few more:
 
@@ -89,9 +99,7 @@ Similar to the above, this dialog answers similar questions, with a few more:
 2. Where is this coming from?
 3. How long will this last? (As a many, but not all, password prompts are one-time)
 
-### More to come (WIP)
-
-As this affects multiple parts of Cockpit, more examples will be coming soon.
+As this is a secondary step, the **mockup is still To-Be-Done**.
 
 ## Prior art
 
