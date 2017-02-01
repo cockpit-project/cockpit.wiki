@@ -5,26 +5,26 @@ HW Devices basic management.
 
 ## User stories
 
-### View a list of recognized hardware
+### View a list of recognized hardware (by Class, by Driver)
 
 **Adam** is an IT administrator in a mid-size company.
 He is part of a small team responsible for the company IT infrastructure, including Linux setup and performing server/workstation HW upgrades which usually consist of adding or replacing devices like graphics/network cards or hotplug/unplug disks.
 Once HW device is installed or removed, he checks whether this change is recognized by OS using command-line utilities.
 His wish is to have a nice-looking graphical tool listing devices for this verification.
 
-### Map real hardware to virtual machines
+### View a list of recognized hardware (by IOMMU Groups)
 
 **Frank** is Virtualization System Administrator in a large enterprise, responsible for oVirt environment.
 Part of his job is to manage VMs with host device passthrough via IOMMU Groups.
 To properly assign IOMMU Group to a VM, he needs to understand IOMMU Group particular devices belongs to.
 
-### Use hardware with the host operating system, after previously mapped to a virtual machine
+### Chnage device driver
 
 **James** works in the same team as Frank. He's requested to reuse the host machine for other tasks then just virtualization but is not allowed to reboot it.
-He knows, devices used by a VM are associated to the VFIO driver (either manually or by oVirt, e.g.).
+He knows, devices used by a VM are bound to the VFIO driver (either manually or by oVirt, e.g.).
 So to fulfill his task he needs to unbind the device (like i915 graphics card) from the VFIO and bind it to it's corresponding driver so the device can start operate normally for other applications.
 
-### Share physical hardware with multiple virtual machines
+### Configure device-specific functions, like spawning SR-IOV virtual functions
 
 **Suzan** is the newest Frank's and James colleague.
 The company bought new servers to host virtual machines. The servers are equipped by SR-IOV (single root input/output virtualization) devices, esp. network cards.
@@ -33,9 +33,7 @@ Recently, she uses command-line utilities but she would prefer graphical interfa
 She would appreciate an easy way to see allowed maximum value as well.
 She performs similar task for vGPU.
 
-### Make the device lists in the VM look like the host (???*)
-
-(* **FIXME**: what is this, and why would one want to do whatever this is?)
+### View NUMA topology
 
 **B.J.** works as Senior Virtualization Administrator in an investment company.
 The company runs high-performance VMs usually requiring access to specialized HW.
@@ -106,6 +104,8 @@ The design will be similar to the 'Services' screen, it means:
         * Tree of CPUs and IOMMU Groups
         * on IOMMU Group click:
           * IOMMU Group detail is displayed
+  * USB:
+      * read-only tree-grid showing USB devices
   * other buses:
     * TBD: but the presentation will be bus-specific
 
@@ -122,17 +122,12 @@ TBD
   * sysfs as primary datasource
   * react/redux, probably no other libs are needed
   * new cockpit plugin will be added - accessed by 'Devices' from Cockpit's main menu
-  * refresh TBD:
-    * by effective polling
-      * every N (like 10) secs check for added/removed
-      * every X (like 60) secs reload details
-    * or via udev
-      * TBD: more research needed
-      * DBUS, udevadm, udev filters
+  * refresh:
+    * based on monitoring udev events using `udevadm`
 
 ## Implementation Roadmap
   - list of pci devices in the by-Class hierarchy
   - add IOMMU Group view for pci devices
-  - add active actions, namely detach/reattach to a driver
+  - add active actions, namely bind/unbind to a driver
   - add support for other buses (like usb or scsi)
   - add NUMA Topology view
