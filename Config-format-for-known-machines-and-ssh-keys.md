@@ -20,7 +20,7 @@ Known cockpit hosts are currently a machine-level concept (i. e. specific to one
  * Cockpit plugins, other packages, admins, VM management software, or config management systems like Ansible/puppet/cloud-init might want to pre-configure machines for cockpit. This is currently racy as each of those and cockpit itself have to open and rewrite the full file. Also, this should be treated as configuration, not state, so we want to move to reading an entire directory in `/etc`.
 
 # Implementation
- 1. Read all `/etc/cockpit/machines.d/*.json` files and merge the dictionaries together. For backwards compatibility, also read/merge /var/lib/cockpit/{machines.json,known_hosts}`. **Optionally**: When these `/var` files are present, immediately write the contents to `/etc/cockpit/machines.d/99-webui.json` and delete the original ones in `/var`.
+ 1. Read all `/etc/cockpit/machines.d/*.json` files and merge the dictionaries together. For backwards compatibility, also read/merge `/var/lib/cockpit/{machines.json,known_hosts}`. **Optionally**: When these `/var` files are present, immediately write the contents to `/etc/cockpit/machines.d/99-webui.json` and delete the original ones in `/var`.
 
  1. When connecting to a remote host, check if it is already known to the user or global ssh config (`ssh -F myhost`)
   * *yes*: all good, just connect
