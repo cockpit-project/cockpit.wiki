@@ -26,6 +26,6 @@ Known cockpit hosts are currently a machine-level concept (i. e. specific to one
   * *yes*: all good, just connect
   * *no*: check if is contained in our machines dict (from JSON)
     * *yes*: write a temporary known_hosts file and connect with `ssh -o UserKnownHostsFile=/tmp/known_hosts.XXXXX`
-    * *no*: connect with ssh the normal way and ask for host key confirmation. Depending on whether we want to extend the user's trust to a global trust, cockpit might then copy the host key into `/etc/ssh/known_hosts`; this is what effectively happens today with Cockpit, but contradicts to ssh's design.
+    * *no*: connect with ssh the normal way and ask for host key confirmation. Write it into `/etc/ssh/known_hosts`, as we want one admin to be able to set up hosts for all others, and we only allow admins to add servers.
 
  1. When a new remote is added through the web interface, it gets written to `/etc/cockpit/machines.d/99-websocket.json` (bikeshedding: `99-webui.json` or similar), so that it overrides earlier drop-ins provided by other packages/config management.
