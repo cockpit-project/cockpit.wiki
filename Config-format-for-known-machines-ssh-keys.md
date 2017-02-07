@@ -1,3 +1,5 @@
+⚠ ***DRAFT***: This is currently being discussed.
+
 # Summary
 
 A Cockpit service/ws can connect to multiple remote machines which just have the -bridge package installed and manage them remotely through ssh+bridge. We want Cockpit to remember added remote hosts as the common use case for this is to administer a few "pet" machines in your SOHO environment. This specification is about storing these config files.
