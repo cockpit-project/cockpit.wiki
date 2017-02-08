@@ -4,16 +4,21 @@ Trello: https://trello.com/c/USdh7XOu/458-design-task-switcher
 
 ## Related issues
 
-- Dashboard not an obvious button #5741
-- Add icons to the sidebar?
+- https://trello.com/c/QAE5kvud/279-atomic-rework-cluster-navigation
+- [Dashboard not an obvious button #5741](https://github.com/cockpit-project/cockpit/issues/5741)
+- Questions about adding icons to the sidebar:
+  - Should icons even be added?
+  - Which items get icons?
+  - Third-party extendability: Should these have icons?
 - Where do tools go?
-- Third-party extendability
+  - There are certain tools used for an individual machine (terminal, for example)
+  - Some tools are debug and/or developer-only; perhaps this should be split out
 - Navigation order (especially for host-related items)
-
+  - Sorted by importance & interactivity (logs go last, as they aren't often urgent and do not manipulate anything on a machine, for example)
 
 ## Current structure
 
-As a bulleted list
+Hierarchy as a tree:
 
 - Dashboard
 - Hosts
@@ -35,7 +40,11 @@ As a bulleted list
 
 ## Suggestions
 
-- Unified navigation in the sidebar
+- Unified navigation
+  - makes it more predictable to find different parts of Cockpit (see [#5741](https://github.com/cockpit-project/cockpit/issues/5741))
+  - location:
+    - all in the sidebar?
+    - menus across the top?
 - Only show top-level navigation and sub-navigation of current active area
 - Icons only belong in the top-level navigation
 
