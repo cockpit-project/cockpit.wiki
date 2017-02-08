@@ -22,7 +22,7 @@ Known cockpit hosts are currently a machine-level concept (i. e. specific to one
 # Implementation
  1. Read all `/etc/cockpit/machines.d/*.json` files and merge the dictionaries together. For backwards compatibility, also read/merge `/var/lib/cockpit/{machines.json,known_hosts}`. **Optionally**: When these `/var` files are present, immediately write the contents to `/etc/cockpit/machines.d/99-webui.json` and delete the original ones in `/var`.
 
- 1. When connecting to a remote host, check if it is already known to the user or global ssh config (`ssh -F myhost`)
+ 1. When connecting to a remote host, check if it is already known to the user or global ssh config (`ssh-keygen -F myhost` or `... -f /etc/ssh/known_hosts`)
   * *yes*: all good, just connect
   * *no*: check if is contained in our machines dict (from JSON)
     * *yes*: write a temporary known_hosts file and connect with `ssh -o UserKnownHostsFile=/tmp/known_hosts.XXXXX`
