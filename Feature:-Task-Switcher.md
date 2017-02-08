@@ -4,6 +4,7 @@ Trello: https://trello.com/c/USdh7XOu/458-design-task-switcher
 
 ## Related issues
 
+- Unify Cockpit UI across Hosts, Dashboard, Cluster, Image Registry
 - https://trello.com/c/QAE5kvud/279-atomic-rework-cluster-navigation
 - [Dashboard not an obvious button #5741](https://github.com/cockpit-project/cockpit/issues/5741)
 - Questions about adding icons to the sidebar:
@@ -32,7 +33,7 @@ Hierarchy as a tree:
   - Tools (System-specific / Administration)
 - Cluster
   - …
-- Image Registery (Overview)
+- Image Registry (Overview)
   - Images
   - Projects
 - Tools (Global / Development / Debugging)
