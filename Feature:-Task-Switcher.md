@@ -49,6 +49,14 @@ Hierarchy as a tree:
 - Only show top-level navigation and sub-navigation of current active area
 - Icons only belong in the top-level navigation
 
+## Initial sketches
+
+_Note: These were drawn by both Andreas & Garrett while discussing things in Brno, directly after DevConf.cz 2017. They were to explore various ideas and are not intended as actual wireframes or mockups._
+
+Sketches @ https://github.com/cockpit-project/cockpit-design/tree/master/task-switcher/sketches
+
+(Inline includes of images, with explanations: **TBD**.)
+
 
 ## Existing examples of navigation
 
