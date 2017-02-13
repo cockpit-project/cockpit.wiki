@@ -94,3 +94,20 @@ c)For multiple errors:
 
 8)[OPN Sense](https://www.opnsense.org/)
 ## Feedback
+### Scenarios
+1) The ports needs to have a protocol specified. Additionally, I may want to add range of ports like 20-21/tcp or 6988-6999/udp.
+
+As an inexperienced admin, I may want to enable well-known services by their name.
+
+As an experienced admin, I want to select to deny or to drop all non-permitted incomming traffic.
+
+troubleshooting: As an inexperienced admin, I may want to see a list of ports that are being publicly listened on by running daemons which are/not enabled.
+
+As an inexperienced admin, I want to allow specific IPs/networks to access the host via any port/proto. Additionally, I may want to see which communication paths I did already used for communication to the server's services.
+### Technical
+#### logging
+Logs can cause high load on the server's IO and potentially DoS attack if the server is exposed. If logging is required, it should be short-lived, rate-limited and/or limited to specific services or source addresses.
+#### system integration
+The firewall applet should take care of whole system's firewall settings; other existing firewalling solution will probably fail to concurrently operate. Firewall rules are too complex to be ad-hoc changed by various processes.
+
+[Firewalld daemon](http://www.firewalld.org/documentation/concepts.html) can provide backend solution for the frontend. It provides dbus API to change and manage firewall configuration. It allows addition of many well-known services by name, custom defined ports or port ranges. All configuration is encapsulated to zones which can be modified with user configuration or optionally bound to individual interfaces or source addresses. More on its features [here](http://www.firewalld.org/). Firewalld is by default enabled on Fedora an RHEL/CentOS 7 installations.
