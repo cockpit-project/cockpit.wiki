@@ -27,6 +27,8 @@ Rolando logs in to the server using Cockpit.Rolando identifies the ports require
 
 Inkscape Mockup:
 A) Inkscape Mockup:
+![Updated mockup](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/mockup3.png)
+[SVG of updated mockup](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/Firewall-mockup3.svg)
 ![Complete  mockup](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/mockupf.png)
 ![Mockup with ports and traffic rules](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/Firewall-mockup2.svg)
 [Add-port ( SVG )](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/add-port.svg)
