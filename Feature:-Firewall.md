@@ -106,7 +106,7 @@ troubleshooting: As an inexperienced admin, I may want to see a list of ports th
 As an inexperienced admin, I want to allow specific IPs/networks to access the host via any port/proto. Additionally, I may want to see which communication paths I did already used for communication to the server's services.
 ### Technical
 #### logging
-Logs can cause high load on the server's IO and potentially DoS attack if the server is exposed. If logging is required, it should be short-lived, rate-limited and/or limited to specific services or source addresses.
+Logs can cause high load on the server's IO and potentially open server to DoS attack if it is exposed. If logging is required, it should be short-lived, rate-limited and/or limited to specific services or source addresses.
 #### system integration
 The firewall applet should take care of whole system's firewall settings; other existing firewalling solution will probably fail to concurrently operate. Firewall rules are too complex to be ad-hoc changed by various processes.
 
