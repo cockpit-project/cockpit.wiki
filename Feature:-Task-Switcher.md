@@ -55,7 +55,28 @@ _Note: These were drawn by both Andreas & Garrett while discussing things in Brn
 
 Sketches @ https://github.com/cockpit-project/cockpit-design/tree/master/task-switcher/sketches
 
-(Inline includes of images, with explanations: **TBD**.)
+### Short-circuit for 1 machine
+
+- Don't show the dashboard by default when there's only 1 machine.
+- Show the dashboard by default when there's >= 2 machines.
+
+![Dashboard and short circuit sketch](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-switcher/sketches/dashboard-and-short-circuit.png)
+
+### Host switcher in the header
+
+![header with a host switcher sketch](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-switcher/sketches/host-switch-header.png)
+
+### Host search + Dashboard
+
+The idea is to have a filterable list of hosts, with a dashboard link in a fixed position (such as first or last) as a "meta-host". It would be one method of treating the dashboard as a special host.
+
+![host search + dashboard sketch](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-switcher/sketches/quick-host-browser-with-search.png)
+
+### Full sidebar on the right side
+
+Here's an idea where Andreas & Garrett talked about how the sidebar could be on the very right, with the topbar only overlapping the top.
+
+![full sidebar](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-switcher/sketches/sidebar-tall.png)
 
 
 ## Existing examples of navigation
