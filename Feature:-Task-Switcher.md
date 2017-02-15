@@ -80,6 +80,8 @@ Here's an idea where Andreas & Garrett talked about how the sidebar could be on 
 
 ## Mockups
 
+_**Note**: The visual design of these mockups is a WIP. Also, for the time being the server icon is just a placeholder. The individual icons would each have their own symbolic-style icons. Icons in subsections, such as "System", "Services", "Containers", and so on…) would still intentionally lack icons, however._
+
 ### Host is selected (specifically: containers)
 
 There is a dropdown on the host for quickly jumping to a new machine. The dropdown would have a search (see sketch above). In this mockup iteration, the machine color is integrated into the dropdown (and machine colors would also be visible in the dropdown).
