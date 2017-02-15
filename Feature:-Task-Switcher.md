@@ -78,6 +78,20 @@ Here's an idea where Andreas & Garrett talked about how the sidebar could be on 
 
 ![full sidebar](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-switcher/sketches/sidebar-tall.png)
 
+## Mockups
+
+### Host is selected (specifically: containers)
+
+There is a dropdown on the host for quickly jumping to a new machine. The dropdown would have a search (see sketch above). In this mockup iteration, the machine color is integrated into the dropdown (and machine colors would also be visible in the dropdown).
+
+![Unified sidebar: host](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host.png)
+
+### Image registry is selected (specifically: projects)
+
+Image registry overview is integrated into the "Image Registry" label in this iteration of the mockups.
+(An alternate approach would be to not merge the navigation, but to have it be selected by default. We would probably want to test to see which is the best approach.)
+
+![Unified sidebar: registry](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry.png)
 
 ## Existing examples of navigation
 
