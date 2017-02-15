@@ -28,4 +28,4 @@ Known cockpit hosts are currently a machine-level concept (i. e. specific to one
     * *yes*: write a temporary known_hosts file and connect with `ssh -o UserKnownHostsFile=/tmp/known_hosts.XXXXX`
     * *no*: connect with ssh the normal way and ask for host key confirmation. Write it into `/etc/ssh/known_hosts`, as we want one admin to be able to set up hosts for all others, and we only allow admins to add servers.
 
- 1. When a new remote is added through the web interface, it gets written to `/etc/cockpit/machines.d/99-websocket.json` (bikeshedding: `99-webui.json` or similar), so that it overrides earlier drop-ins provided by other packages/config management.
+ 1. When a new remote is added through the web interface, it gets written to `/etc/cockpit/machines.d/99-webui.json` (suggestions about file name appreciated), so that it overrides earlier drop-ins provided by other packages/config management.
