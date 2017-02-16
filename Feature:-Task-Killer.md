@@ -21,3 +21,16 @@ After (or while) this feature is implemented, it may be a good idea for tasks ru
 ## Mockups
 
 **TBD**
+
+## Resources
+
+It would be nice to have some sort of stats for resource usage for each iframe. A lot of metrics we'd want to use are probably only available at a browser-level, instead of within the page. However, there should be some JS APIs we can use to display performance.
+
+- Navigation Timing
+  - Very broad browser support: http://caniuse.com/#feat=nav-timing
+  - Details: https://developer.mozilla.org/en-US/docs/Web/API/Navigation_timing_API
+  - Using Navigation Timing on `iframe`s: http://stackoverflow.com/questions/9944170/using-the-new-javascript-performance-timing-api-on-iframes
+  - `window.performance.getEntries()` to get a list of various loaded resources and the stats (modify for `iframe` usage, of course)
+- querySelector
+  - `document.querySelectorAll('*').length` can be a _very crude_ indicator on elements in the DOM; this could be used per iframe
+  - it's generally not a great metric, as it doesn't count interactivity, memory usage, or other things (as it does take some elements longer to render than others)
