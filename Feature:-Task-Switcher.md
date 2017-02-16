@@ -2,6 +2,8 @@
 
 Trello: https://trello.com/c/USdh7XOu/458-design-task-switcher
 
+_Note: Task killing functionality has been split out. Please see [Feature: Task Killer](https://github.com/cockpit-project/cockpit/wiki/Feature:-Task-Killer)._
+
 ## Related issues
 
 - Unify Cockpit UI across Hosts, Dashboard, Cluster, Image Registry
