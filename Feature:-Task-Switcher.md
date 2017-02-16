@@ -8,8 +8,8 @@ _Note: Task killing functionality has been split out. Please see [Feature: Task 
 
 - Unify Cockpit UI across Hosts, Dashboard, Cluster, Image Registry
 - https://trello.com/c/QAE5kvud/279-atomic-rework-cluster-navigation
-- [Dashboard not an obvious button #5741](https://github.com/cockpit-project/cockpit/issues/5741)
-- [unified menu style? #5506](https://github.com/cockpit-project/cockpit/issues/5506)
+- [#5741: Dashboard not an obvious button](https://github.com/cockpit-project/cockpit/issues/5741)
+- [#5506: unified menu style?](https://github.com/cockpit-project/cockpit/issues/5506)
 - Questions about adding icons to the sidebar:
   - Should icons even be added?
   - Which items get icons?
