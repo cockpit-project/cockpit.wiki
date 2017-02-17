@@ -43,3 +43,8 @@ running. She notices the crashing component was 'git' and the executable was
 When she looks into provided links, she notices that this bug was already
 reported but not yet solved. She has two options, downgrade the git or comment
 out the 'git gc' command until this issue is fixed.
+
+# Feedback
+ * In Paul's workflow. Is the Crasher part of the regular systemd journal priority, or a separate thing all together?
+ * Is reporting to FAF and Bugzilla usually part of the same action, or is it two separate actions? - Andreas
+ * Does FAF need any login credetials, or is the reporting anonymous? - Andreas
