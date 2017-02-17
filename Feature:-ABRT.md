@@ -22,8 +22,7 @@ was returned. There is nothing relevant in apache error log.
 # Workflows
 
 Paul takes a look into logs and select filter "problems"(crashes?). He finds an
-entry for file-manager and hits button to report this problem. After reporting a FAF
-and Bugzilla links are returned. In the Bugzilla link he finds information about what 
+entry for file-manager and hits button to report this problem. After reporting a [FAF](https://github.com/abrt/faf/#about-faf) and Bugzilla links are returned. In the Bugzilla link he finds information about what 
 causes the crash and also a note that a patch was submitted and in the new version
 this issue should be fixed. Therefore he informs his colleagues what is the causes
 and what not to do to prevent this happening. He keeps the report so he can check
