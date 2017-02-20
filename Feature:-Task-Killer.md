@@ -19,17 +19,11 @@ Provide a quick glance at resources used and have a method for killing off a par
 
 ### Typical people who use Cockpit
 
-Non-developers should _not_ be using this in a normal situation. Killing off parts of Cockpit should not be necessary in normal usage. 
+Non-developers should _not_ be using this in a normal situation. Killing off parts of Cockpit should not be necessary in normal usage.
 
-It shouldn't hurt to display running tasks (those within iframes) to everyone in the about box, however.
+## Proposed implementation
 
-## Proposed implementation(s)
-
-It's a common pattern to provide extended information on applications in the about box. Sometimes, this may include resources used. Andreas and I (Garrett) are looking to implement a task list where tasks can be killed inside the Cockpit about dialog.
-
-An alternate approach would be to have a hidden keystroke to enable the ability to close running tasks from the navigation. This approach is not mutually exclusive with the about box method. However, Andreas and I (Garrett) think it's best to make an advanced feature like this a bit more hidden.
-
-After (or while) this feature is implemented, it may be a good idea for tasks running inside of Cockpit to provide hints on whether they should persist or could be transient (recreated at each request). Lighter weight frames may then be cleaned up a bit more aggressively in the background according to some heuristic (with something like time since last used, # of tasks since last use, # of active tasks, the persistence hint, and so on). 
+After discussion, we have rescoped this feature to mainly target those who develop Cockpit. What would be easiest to interact with is a "global" hotkey (such as `Ctrl`+`Shift`+`Esc` or something similar) which would then bring up a simple task dialog, providing some minor details (as discussed below in [resources](#resources)) and a way to kill off tasks.
 
 ## Mockups
 
