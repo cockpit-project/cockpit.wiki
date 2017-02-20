@@ -4,6 +4,13 @@ Provide a way to kill tasks in Cockpit, to test garbage collection and allow a p
 
 This feature is meant primarily as a debugging tool.
 
+## Stories
+John is a administrator. He uses his Cockpit session to manage several machines.
+When he disconnects from a machine, he still finds his browser to be sluggish.
+He wants to figure out why that is, and see if there is anything he can do about it.
+
+## Workflows
+
 ## Audience
 
 ### Developers
