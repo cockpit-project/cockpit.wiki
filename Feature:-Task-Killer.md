@@ -32,12 +32,18 @@ It would be nice to have some sort of stats for resource usage for each iframe. 
   - Quick overview: https://www.html5rocks.com/en/tutorials/webperformance/basics/
   - Using Navigation Timing on `iframe`s: http://stackoverflow.com/questions/9944170/using-the-new-javascript-performance-timing-api-on-iframes
   - `performance.getEntries()` to get a list of various loaded resources and the stats (modify for `iframe` usage, of course)
-  - Chrome has `performance.memory` (Firefox does not) — the about might need to be different between browsers, as it would be great to have actual memory values instead of approximates or (essentially) made-up resource measurements
-  - All browsers have page load / render times, which can be applied to iframes and is a pretty decent (but not perfect) resource measurement
-    - Snippet I figured out that should show the DOM render time for each `iframe` (run in dev console):
+  - <strike>Chrome has `performance.memory` (Firefox does not) — the about might need to be different between browsers, as it would be great to have actual memory values instead of approximates or (essentially) made-up resource measurements</strike>
+    - Don't use: It doesn't work in Chrome anyway (just reports heap sizes, unless one runs with an experimental command-line flag) http://docs.webplatform.org/apis/timing/properties/memory/
+  - Resource measurement I've figured out based on performance API, for render time (which should roughly indicate complexity of page) and resource usage (on load, not additional usage while manipulating the page):
+    - Snippet showing the DOM render time for each `iframe` (run in dev console):
 
       ```js
       $('iframe').each(function(i, iframe){ console.log(iframe.name,  iframe.contentWindow.performance.timing.domComplete - iframe.contentWindow.performance.timing.domLoading); })
+      ```
+    - Snippet to display the decoded (uncompressed in RAM) file sizes (which should be roughly equivalent with memory size) — note that this doesn't take into account actual RAM usage of the page in use, only the RAM used for resources (scripts, images, etc.):
+
+      ```js
+      $('iframe').each(function(i, iframe){ console.log(iframe.name, iframe.contentWindow.performance.getEntries({entryType: "resource"}).reduce(function(prev, el){ return (prev.decodedBodySize || 0) + (el.decodedBodySize || 0) })); });
       ```
 - querySelector
   - `document.querySelectorAll('*').length` can be a _very crude_ indicator on elements in the DOM; this could be used per iframe
