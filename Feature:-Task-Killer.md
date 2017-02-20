@@ -34,6 +34,11 @@ It would be nice to have some sort of stats for resource usage for each iframe. 
   - `performance.getEntries()` to get a list of various loaded resources and the stats (modify for `iframe` usage, of course)
   - Chrome has `performance.memory` (Firefox does not) — the about might need to be different between browsers, as it would be great to have actual memory values instead of approximates or (essentially) made-up resource measurements
   - All browsers have page load / render times, which can be applied to iframes and is a pretty decent (but not perfect) resource measurement
+    - Snippet I figured out that should show the DOM render time for each `iframe` (run in dev console):
+
+      ```js
+      $('iframe').each(function(i, iframe){ console.log(iframe.name,  iframe.contentWindow.performance.timing.domComplete - iframe.contentWindow.performance.timing.domLoading); })
+      ```
 - querySelector
   - `document.querySelectorAll('*').length` can be a _very crude_ indicator on elements in the DOM; this could be used per iframe
   - it's generally not a great metric, as it doesn't count interactivity, memory usage, or other things (as it does take some elements longer to render than others)
