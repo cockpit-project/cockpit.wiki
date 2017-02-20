@@ -8,7 +8,13 @@ This feature is meant primarily as a debugging tool.
 
 ### Developers
 
-**TBD**
+Provide a quick glance at resources used and have a method for killing off a part of Cockpit. This feature is mainly for manual garbage collection.
+
+### Typical people who use Cockpit
+
+Non-developers should _not_ be using this in a normal situation. Killing off parts of Cockpit should not be necessary in normal usage. 
+
+It shouldn't hurt to display running tasks (those within iframes) to everyone in the about box, however.
 
 ## Proposed implementation(s)
 
