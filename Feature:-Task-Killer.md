@@ -37,13 +37,9 @@ After discussion, we have rescoped this feature to mainly target those who devel
 
 ### Windows
 
-#### Friendly(-ish)
-
-![Windows task list (friendly-ish)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/task-list-win-1.png)
-
-#### Complex
-
-![Windows task list (complex)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/task-list-win-2.png)
+| Friendly(-ish) | Details overload |
+| --- | --- |
+| ![Windows task list (friendly-ish)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/task-list-win-1.png) | ![Windows task list (complex)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/task-list-win-2.png) |
 
 ### Mac
 
