@@ -23,11 +23,31 @@ Non-developers should _not_ be using this in a normal situation. Killing off par
 
 ## Proposed implementation
 
-After discussion, we have rescoped this feature to mainly target those who develop Cockpit. What would be easiest to interact with is a "global" hotkey (such as `Ctrl`+`Shift`+`Esc` or something similar) which would then bring up a simple task dialog, providing some minor details (as discussed below in [resources](#resources)) and a way to kill off tasks.
+After discussion, we have rescoped this feature to mainly target those who develop Cockpit. What would be easiest to interact with is a "global" hotkey (such as `Alt`+`Esc` or something similar) which would then bring up a simple task dialog, providing some minor details (as discussed below in [resources](#resources)) and a way to kill off tasks.
 
 ## Mockups
 
 **TBD**
+
+## Relevant art
+
+### GNOME
+
+![GNOME task list](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/task-list-gnome.png)
+
+### Windows
+
+#### Friendly(-ish)
+
+|![Windows task list (friendly-ish)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/task-list-win-1.png)
+
+#### Complex
+
+![Windows task list (complex)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/task-list-win-2.png)|
+
+### Mac
+
+![OS X task list](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/task-list-mac.png)
 
 ## Resources
 
