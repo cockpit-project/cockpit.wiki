@@ -2,9 +2,18 @@
 
 Provide a way to kill tasks in Cockpit, to test garbage collection and allow a person using Cockpit to manually free up resources on the client machine (the computer running the browser) as well as the server (in tasks that require heavy IO, etc.).
 
-This feature is meant primarily as a debugging tool.
+This feature is meant primarily as a debugging tool for developers of Cockpit and 3rd party add-ons. It may also be used by those who have a resource constrained computer or have managed several machines at once.
 
 ## Stories
+
+### Developer
+
+Kara is working on a 3rd-party add-on for Cockpit. Whoops! She made a typo and now there's an infinite loop of `canvas` elements being added to her `iframe`, hammering her CPU.
+
+Instead of having to quickly reload Cockpit or kill her browser, Kara hits `Alt`+`Esc` and the task manager pops up with the current `iframe` pre-selected. She clicks the `Kill Task` button and her computer can be used once again.
+
+### Admin
+
 John is a administrator. He uses his Cockpit session to manage several machines.
 When he disconnects from a machine, he still finds his browser to be sluggish.
 He wants to figure out why that is, and see if there is anything he can do about it.
