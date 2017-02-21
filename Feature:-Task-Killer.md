@@ -36,6 +36,8 @@ After discussion, we have rescoped this feature to mainly target those who devel
 
 ## Mockups
 
+**Work-in-progress**: Currently designing alternate designs (with minor changes). We'll select the best soon. :wink:
+
 ### Simple
 
 ![active task killer mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-killer/active-tasks-killer.png)
