@@ -29,7 +29,13 @@ After discussion, we have rescoped this feature to mainly target those who devel
 
 ![active task killer mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-killer/active-tasks-killer.png)
 
-This mockup only provides a means to kill one task at a time. We should discuss if forcefully killing more than one `iframe` at a time is a valid approach. If so, I see two ways to accomplish this: Either checkboxes or with redundant actions on the right of each row.
+This mockup only provides a means to kill one task at a time. We should discuss if forcefully killing more than one `iframe` at a time is a valid approach.
+
+If so, I see three ways to accomplish this:
+
+1. allow control and drag-to-select for multiple selections
+2. switch to using checkboxes (with a click on the entire to check the box)
+3. a kill / stop / × action on the right of each row (and do away with the action button on the bottom of the modal dialog)
 
 ### Example HTML
 
