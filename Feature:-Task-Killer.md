@@ -36,15 +36,25 @@ After discussion, we have rescoped this feature to mainly target those who devel
 
 ## Mockups
 
+### Simple
+
 ![active task killer mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-killer/active-tasks-killer.png)
 
-This mockup only provides a means to kill one task at a time. We should discuss if forcefully killing more than one `iframe` at a time is a valid approach.
+This mockup only provides a means to kill one task at a time. Additional items can be selected using the control key or clicking and dragging.
 
-If so, I see three ways to accomplish this:
+The currently active frame is pre-selected.
 
-1. allow control and drag-to-select for multiple selections
-2. switch to using checkboxes (with a click on the entire to check the box)
-3. a kill / stop / × action on the right of each row (and do away with the action button on the bottom of the modal dialog)
+### Checkbox
+
+![active task killer mockup, checkbox edition](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-killer/active-tasks-killer-checkbox.png)
+
+This operates just as the above, except checkboxes are seen and clicking (without a shift or control) on a row toggles it (instead of deselecting other rows).
+
+The currently active frame is pre-selected.
+
+### X marks the spot
+
+Here you can see a kill / stop / × action on the right of each row (and do away with the action button on the bottom of the modal dialog)... **TBD**
 
 ### Example HTML
 
