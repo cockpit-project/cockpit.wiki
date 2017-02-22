@@ -44,6 +44,9 @@ When she looks into provided links, she notices that this bug was already
 reported but not yet solved. She has two options, downgrade the git or comment
 out the 'git gc' command until this issue is fixed.
 
+# Relevant Art
+ * GNOME-Abrt [screenshot1](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/abrt-gnome1.png), [screenshot2](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/abrt-gnome2.png), [screenshot3](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/abrt-gnome3.png), [screenshot4](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/abrt-gnome4.png), [screenshot5](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/abrt-gnome5.png)
+
 # Feedback
  * In Paul's workflow. Is the Crasher part of the regular systemd journal priority, or a separate thing all together? - Andreas
  * Is reporting to FAF and Bugzilla usually part of the same action, or is it two separate actions? - Andreas
