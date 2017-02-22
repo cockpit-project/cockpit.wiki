@@ -51,6 +51,7 @@ out the 'git gc' command until this issue is fixed.
  * GNOME-Abrt [screenshot1](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/abrt-gnome1.png), [screenshot2](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/abrt-gnome2.png), [screenshot3](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/abrt-gnome3.png), [screenshot4](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/abrt-gnome4.png), [screenshot5](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/abrt-gnome5.png)
  * Windows [screenshot1](https://4sysops.com/wp-content/uploads/2010/06/Action_Center_Check_for_Solutions.png), [screenshot2](https://i.stack.imgur.com/lo6fC.png)
  * MacOS [screenshot1](http://cdn.osxdaily.com/wp-content/uploads/2015/04/finder-crash-mac-os-x.jpg), [screenshot2](http://cdn.osxdaily.com/wp-content/uploads/2009/12/disable-crash-reporter.png)
+ * [Firefox crash reporter](https://support.mozilla.org/legacyfs/online/sumo-media/gallery/images/2013-07-05-02-40-13-88a20a.png)
 
 # Feedback
  * In Paul's workflow. Is the Crasher part of the regular systemd journal priority, or a separate thing all together? - Andreas
