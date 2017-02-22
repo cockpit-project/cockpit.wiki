@@ -53,7 +53,11 @@ out the 'git gc' command until this issue is fixed.
  * MacOS [screenshot1](http://cdn.osxdaily.com/wp-content/uploads/2015/04/finder-crash-mac-os-x.jpg), [screenshot2](http://cdn.osxdaily.com/wp-content/uploads/2009/12/disable-crash-reporter.png)
  * [Firefox crash reporter](https://support.mozilla.org/legacyfs/online/sumo-media/gallery/images/2013-07-05-02-40-13-88a20a.png)
 
+# Wireframes
+
+## As part of Logs
+![https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/crashes/crashes-journal.png](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/crashes/crashes-journal.png)
+
+## As a separate page
+
 # Feedback
- * In Paul's workflow. Is the Crasher part of the regular systemd journal priority, or a separate thing all together? - Andreas
- * Is reporting to FAF and Bugzilla usually part of the same action, or is it two separate actions? - Andreas
- * Does FAF need any login credetials, or is the reporting anonymous? - Andreas
