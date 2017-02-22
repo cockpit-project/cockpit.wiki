@@ -56,7 +56,7 @@ out the 'git gc' command until this issue is fixed.
 # Wireframes
 
 **Alt 1: As part of Logs**
-[https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/crashes/crashes-journal.png](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/crashes/crashes-journal.png)
+![https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/crashes/crashes-journal.png](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/crashes/crashes-journal.png)
 
 **Alt 2: As a separate page**
 ![https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/crashes/crashes-single-page.png](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/crashes/crashes-single-page.png)
