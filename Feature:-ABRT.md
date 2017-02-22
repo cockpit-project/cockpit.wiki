@@ -58,6 +58,8 @@ out the 'git gc' command until this issue is fixed.
 ## As part of Logs
 ![https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/crashes/crashes-journal.png](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/crashes/crashes-journal.png)
 
+![https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/crashes/crashes-single-page.png](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/crashes/crashes-single-page.png)
+
 ## As a separate page
 
 # Feedback
