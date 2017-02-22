@@ -1,4 +1,7 @@
-Feature: Hardware Devices
+## Relevant links
+
+- [WIP pull request #5523](https://github.com/cockpit-project/cockpit/pull/5523)
+- [Trello Card](https://trello.com/c/Oq86y0cq/468-design-hardware-devices)
 
 ## Goal:
 HW Devices basic management.
