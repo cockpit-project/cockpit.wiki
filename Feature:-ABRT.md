@@ -1,3 +1,6 @@
+# Notes
+ * [Windows Server Error reporting](https://technet.microsoft.com/en-us/library/cc754364(v=ws.11).aspx#BKMK_enableWER_RMT)
+
 # Stories
 
 Paul Robertson is employee in a small firm selling products. Being known as
