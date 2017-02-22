@@ -52,6 +52,7 @@ out the 'git gc' command until this issue is fixed.
  * Windows [screenshot1](https://4sysops.com/wp-content/uploads/2010/06/Action_Center_Check_for_Solutions.png), [screenshot2](https://i.stack.imgur.com/lo6fC.png)
  * MacOS [screenshot1](http://cdn.osxdaily.com/wp-content/uploads/2015/04/finder-crash-mac-os-x.jpg), [screenshot2](http://cdn.osxdaily.com/wp-content/uploads/2009/12/disable-crash-reporter.png)
  * [Firefox crash reporter](https://support.mozilla.org/legacyfs/online/sumo-media/gallery/images/2013-07-05-02-40-13-88a20a.png)
+ * [Ubuntu Apport](https://wiki.ubuntu.com/Apport#What_does_it_look_like_for_users.3F)
 
 # Wireframes
 
