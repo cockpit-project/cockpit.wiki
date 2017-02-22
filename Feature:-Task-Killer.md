@@ -54,9 +54,11 @@ This operates just as the above, except checkboxes are seen and clicking (withou
 
 The currently active frame is pre-selected.
 
-### X marks the spot
+### Inline
 
-Here you can see a kill / stop / × action on the right of each row (and do away with the action button on the bottom of the modal dialog)... **TBD**
+![active task killer mockup, inline edition](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-killer/active-tasks-killer-inline.png)
+
+The task killing action has been integrated inline in this variant.
 
 ### Example HTML
 
