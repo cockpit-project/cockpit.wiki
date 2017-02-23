@@ -26,6 +26,8 @@ As this will be a part of Cockpit (initially as a hidden feature in the near-fut
 
 Kara is working on a 3rd-party add-on for Cockpit. Whoops! She made a typo and now there's an infinite loop of `canvas` elements being added to her `iframe`, hammering her CPU.
 
+She would love a way to kill the `iframe` her code is running on.
+
 ### Admin (secondary audience)
 
 John is a administrator. He uses his Cockpit session to manage several machines.
@@ -53,6 +55,7 @@ After discussion, we have rescoped this feature to mainly target those who devel
 - Enter selects the default action of "End Task"
 - "Cancel" dismisses the dialog with no action
 - "End Task" closes the dialog
+- Closing the visible frame should provide a curtain screen with a reload button, similar to what the Docker page looks like when Docker is not running
 
 ### Example HTML
 
