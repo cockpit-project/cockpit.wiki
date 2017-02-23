@@ -1,16 +1,32 @@
+## Relevant Links
+
+* Trello card: [Test cockpit "garbage collection"](https://trello.com/c/P13BK5nx/467-test-cockpit-garbage-collection)
+
 ## Purpose
 
 Provide a way to kill tasks in Cockpit, to test garbage collection and allow a person using Cockpit to manually free up resources on the client machine (the computer running the browser) as well as the server (in tasks that require heavy IO, etc.).
 
 This feature is meant primarily as a debugging tool for developers of Cockpit and 3rd party add-ons. It may also be used by those who have a resource constrained computer or have managed several machines at once.
 
+## Audience
+
+### Developers
+
+Provide a quick glance at resources used and have a method for killing off a part of Cockpit. This feature is mainly for manual garbage collection.
+
+### Users of Cockpit
+
+Non-developers should _not_ be using this in a normal situation. Killing off parts of Cockpit should not be necessary in normal usage. 
+
+As this will be a part of Cockpit (initially as a hidden feature in the near-future, accessed only as a shortcut key), all people who use Cockpit may still access the hidden task list to kill `iframe`s, even if this feature isn't directly intended for them at this time.
+
 ## Stories
 
-### Developer
+### Developer (primary audience)
 
 Kara is working on a 3rd-party add-on for Cockpit. Whoops! She made a typo and now there's an infinite loop of `canvas` elements being added to her `iframe`, hammering her CPU.
 
-### Admin
+### Admin (secondary audience)
 
 John is a administrator. He uses his Cockpit session to manage several machines.
 When he disconnects from a machine, he still finds his browser to be sluggish.
@@ -22,51 +38,27 @@ He wants to figure out why that is, and see if there is anything he can do about
 2. Select task
 3. Kill task
 
-## Audience
-
-### Developers
-
-Provide a quick glance at resources used and have a method for killing off a part of Cockpit. This feature is mainly for manual garbage collection.
-
-### Typical people who use Cockpit
-
-Non-developers should _not_ be using this in a normal situation. Killing off parts of Cockpit should not be necessary in normal usage.
-
 ## Proposed implementation
 
 After discussion, we have rescoped this feature to mainly target those who develop Cockpit. What would be easiest to interact with is a "global" hotkey (such as `Alt`+`Esc` or something similar) which would then bring up a simple task dialog, providing some minor details (as discussed below in [resources](#resources)) and a way to kill off tasks.
 
-## Mockups
-
-**Work-in-progress**: Currently designing alternate designs (with minor changes). We'll select the best soon. :wink:
-
-### Simple
+## Mockup
 
 ![active task killer mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-killer/active-tasks-killer.png)
 
-This mockup only provides a means to kill one task at a time. Additional items can be selected using the control key or clicking and dragging.
-
-The currently active frame is pre-selected.
-
-### Checkbox
-
-![active task killer mockup, checkbox edition](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-killer/active-tasks-killer-checkbox.png)
-
-This operates just as the above, except checkboxes are seen and clicking (without a shift or control) on a row toggles it (instead of deselecting other rows).
-
-The currently active frame is pre-selected.
-
-### Inline
-
-![active task killer mockup, inline edition](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-killer/active-tasks-killer-inline.png)
-
-The task killing action has been integrated inline in this variant.
+- The currently visible frame is pre-selected
+- Additional items can be selected using the control key or clicking and dragging
+- Clicking on another item would select only that frame
+- Double-clicking an item closes the task and dismiss the dialog
+- Enter selects the default action of "End Task"
+- "Cancel" dismisses the dialog with no action
+- "End Task" closes the dialog
 
 ### Example HTML
 
 Naturally, this needs modification. Ideally, it would be nice to have just the `tbody` scrollable, with affixed headers. Also, the inline CSS should move to classes (or current classes could be used if they apply)... and `tr` classes should be evaluated.
 
-This is the HTML used for the mockup:
+This is the HTML that was used for the mockup:
 
 ```html
 <div class="modal-content">
