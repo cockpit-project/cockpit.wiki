@@ -48,6 +48,7 @@ After discussion, we have rescoped this feature to mainly target those who devel
 
 ![active task killer mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/task-killer/active-tasks-killer.png)
 
+- Server names are left out if it is on the current server ("server2" is on another machine)
 - The currently visible frame is pre-selected
 - Additional items can be selected using the control key or clicking and dragging
 - Clicking on another item would select only that frame
