@@ -58,6 +58,17 @@ After discussion, we have rescoped this feature to mainly target those who devel
 - "End Task" closes the dialog
 - Closing the visible frame should provide a curtain screen with a reload button, similar to what the Docker page looks like when Docker is not running
 
+### Future
+
+For this first iteration, to fit within the short deadline, the design is complete.
+
+The task list should probably be extended in the future in the following ways:
+
+- Make it discoverable from within the UI (most likely in the drop down menu or from the about box)
+- Touch friendliness should be enhanced (discoverability, multi-select, etc.)
+
+As the current audience is developers of Cockpit (including 3rd party), we're adding it as a bonus feature for the time being.
+
 ### Example HTML
 
 Naturally, this needs modification. Ideally, it would be nice to have just the `tbody` scrollable, with affixed headers. Also, the inline CSS should move to classes (or current classes could be used if they apply)... and `tr` classes should be evaluated.
