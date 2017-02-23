@@ -121,6 +121,22 @@ TBD
   * Device: RTL-8100/8101L/8139 PCI Fast Ethernet Adapter
   * Device Detail: vendor, product, driver, iommu group, class, pci address, capabilities or more
 
+#### Data dump of a system
+
+I (Garrett) have made an HTML processor that converts the output from `lshw` to a structured YAML file that lists hardware on the machine.
+
+The command that needs to be run (assuming `lshw` is installed on the system) is:
+
+```
+sudo lshw -sanitize -html > hardware-`hostname`.html
+```
+
+I will release the simple script to convert the output from above to YAML next week. (It's EOB for the week for me right now.)
+
+The YAML file can then be used in an HTML mockup I'm working on. Building the design around the data means I can check it out and make quick changes based on real data and see how well it scales across many computers (without needing access to the hardware myself and/or building a custom version of Cockpit).
+
+The generated HTML will eventually be exported to SVG for use as a mockup that will be included on this page (as a PNG), and it could possible be used as reference HTML within Cockpit.
+
 ## How To
   * sysfs as primary datasource
   * react/redux, probably no other libs are needed
