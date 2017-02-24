@@ -5,14 +5,11 @@
 
 Paul Robertson is employee in a small firm selling products. Being known as
 'the IT guy' he became a part-time sysadmin. In the firm employees work with
-a lot of files. Lately they are often complaining about file-manager crashing when
+a lot of files. Lately they are often complaining about the ftpd service crashing when
 copying files. After recent lost of a rather important files when they got damaged
 when copying and the crash happened, Paul's no.1 priority is to solve this issue.
 
-Charles King, a system administrator, wants to add John's work station 
-to Active Directory Domain. Charles logs in to Cockpit on John's work
-station, clicks the 'Join Domain' button, fills in required information and hits
-return. After a while, "Message recipient disconnected from message bus without
+Charles King, a system administrator, wants to add a test server John needs for his job to their Active Directory Domain. Charles logs in to Cockpit on the build server, clicks the 'Join Domain' button, fills in required information and hits return. After a while, "Message recipient disconnected from message bus without
 replying" error message appears. Charles tries to sort out the problem so he
 looks into the system logs and discovers a message about realmd crash.
 
@@ -25,7 +22,7 @@ was returned. There is nothing relevant in apache error log.
 # Workflows
 
 Paul takes a look into logs and select filter "problems"(crashes?). He finds an
-entry for file-manager and hits button to report this problem. After reporting a [FAF](https://github.com/abrt/faf/#about-faf) and Bugzilla links are returned. In the Bugzilla link he finds information about what 
+entry for ftpd and hits button to report this problem. After reporting a [FAF](https://github.com/abrt/faf/#about-faf) and Bugzilla links are returned. In the Bugzilla link he finds information about what 
 causes the crash and also a note that a patch was submitted and in the new version
 this issue should be fixed. Therefore he informs his colleagues what is the causes
 and what not to do to prevent this happening. He keeps the report so he can check
