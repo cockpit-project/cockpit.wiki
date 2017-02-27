@@ -2,9 +2,18 @@ If config management tools had a common area to leave a bread crumb, we could sh
 
 ## Stories
 
-George is a junior sysadmin in a small company and uses Cockpit to manage a few servers.  One day, he has to jump into cold water and fix a DNS problem with one of the servers that he has never managed before.  He opens Cockpit on those servers, as he is used to doing, and proceeds to make the necessary changes to the network configuration.  He verifies that this change did indeed fix the problem.
+George is a sysadmin in a small company and uses Cockpit to manage a few servers.  One day, a change in the DNS requires corresponding changes to all servers, and George proceeds to make them on `his` servers via Cockpit.  Since
+his colleague is away and the fix is urgent and easy, he decides to also make it on the servers that he has never touched before.
 
-After lunch, the server has developed the same DNS problem as before.  George is puzzled until one of his senior colleagues explains that the server is managed by Ansible and most changes done via Cockpit or on the command line will be reverted by Ansible within 30 minutes.
+## Workflows
+
+George 
+ - adds the server to his Cockpit dashboard
+ - switches to the Networking page for that server
+ - notices that big red alert on the page saying "This machine is externally managed.  Any change done here might be undone at any time."
+ - decides to make the change anyway
+ - monitors the Cockpit page
+ - notices that after 20 minutes his change is indeed undone
 
 ## Prior Art
 
