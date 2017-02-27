@@ -10,7 +10,7 @@ his colleague is away and the fix is urgent and easy, he decides to also make it
 George 
  - adds the server to his Cockpit dashboard
  - switches to the Networking page for that server
- - notices that big red alert on the page saying "This machine is externally managed.  Any change done here might be undone at any time."
+ - notices that big red alert on the page saying "This machine is externally managed.  Any change done here might be undone at any time.  See https://it.corp.exmaple.com/ansible for more information."
  - decides to make the change anyway
  - monitors the Cockpit page
  - notices that after 20 minutes his change is indeed undone
