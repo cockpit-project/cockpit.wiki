@@ -4,6 +4,7 @@ https://github.com/cockpit-project/cockpit/issues/1094
 [Trello Card](https://trello.com/c/DVQIn8AC/65-epic-firewall-support)
 
 [Firewall feature comparisons and screenshots](https://bhaktibhikne14.wordpress.com/2016/12/13/week-2-studying-similar-firewall-applications-and-their-patterns/)
+[Usability testing notes ](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/usability-testing-notes)
 ## Stories
 
 As a system admin,I want to  be able to block and unblock ports ,so that I can allow/block certain applications on my system. 
@@ -97,6 +98,18 @@ c)For multiple errors:
 7)[Sophos UTM](https://www.sophos.com/)  
 
 8)[OPN Sense](https://www.opnsense.org/)
+
+##Usability testing Feedback
+After gathering the user feedback from usability testing conducted,we have listed them in their order of frequency ( from high to low):
+1.Need to see more filters ( especially, blocked traffic) in the traffic log.
+2.Include names of common services and ports to choose from instead of having to enter the port number.
+3.Confirmation dialogue before port rule is removed.
+4.Add access rules for particular subnets.
+
+Implementing the feedback:
+
+From the above listed issues,number 3 is a very obvious issue and something that should have been included in the earlier iterations too! While we are working on the mockup to add more filters to the traffic log and a “Suggestions DropDown” for the port number and services,adding access rules for particular subnets has been kept for further iterations of the UI.
+
 ## Feedback
 ### Scenarios
 1) The ports needs to have a protocol specified. Additionally, I may want to add range of ports like 20-21/tcp or 6988-6999/udp.
