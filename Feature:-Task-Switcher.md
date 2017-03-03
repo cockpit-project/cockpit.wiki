@@ -103,3 +103,7 @@ Image registry overview is integrated into the "Image Registry" label in this it
 - Current Cockpit-related screenshots
 - Patternfly examples
 - (Perhaps other things like Android sidebar nav)
+
+## Feedback
+
+[Alternate design](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-pages.png)
