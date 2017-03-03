@@ -15,14 +15,14 @@ Known cockpit hosts are currently a machine-level concept (i. e. specific to one
 
  * Different users who log into cockpit might want a different set of machines to administer (they might have different roles/responsibilities), so the list of known machines should (also) be a per-user concept.
  * Users usually already have a `~/.ssh/known_hosts` file which duplicates and possibly even disagrees with cockpit's global file, so users will have to re-verify a host key when logging into it for the first time via cockpit.
- * SSH also already has a global `/etc/ssh/known_hosts` file, making the duplication even worse.
+ * SSH also already has a global `/etc/ssh/ssh_known_hosts` file, making the duplication even worse.
  * `/var/lib/cockpit/{machines.json,known_hosts}` have the same scope and update characteristics, and splitting it is just done for implementation convenience. It would be structurally better to put the host key into `machines.json` as well.
  * Cockpit plugins, other packages, admins, VM management software, or config management systems like Ansible/puppet/cloud-init might want to pre-configure machines for cockpit. This is currently racy as each of those and cockpit itself have to open and rewrite the full file. Also, this should be treated as configuration, not state, so we want to move to reading an entire directory in `/etc`.
 
 # Implementation
  1. Read all `/etc/cockpit/machines.d/*.json` files and merge the dictionaries together. For backwards compatibility, also read/merge `/var/lib/cockpit/{machines.json,known_hosts}`. **Optionally**: When these `/var` files are present, immediately write the contents to `/etc/cockpit/machines.d/99-webui.json` and delete the original ones in `/var`.
 
- 1. When connecting to a remote host, check if it is already known to the user or global ssh config (`ssh-keygen -F myhost` or `... -f /etc/ssh/known_hosts`)
+ 1. When connecting to a remote host, check if it is already known to the user or global ssh config (`ssh-keygen -F myhost` or `... -f /etc/ssh/ssh_known_hosts`)
   * *yes*: all good, just connect
   * *no*: check if is contained in our machines dict (from JSON)
     * *yes*: write a temporary known_hosts file and connect with `ssh -o UserKnownHostsFile=/tmp/known_hosts.XXXXX`
