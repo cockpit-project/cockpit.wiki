@@ -13,7 +13,7 @@
  * [Vaultpress](https://vaultpress.com/features/) [image1](https://vaultpress.files.wordpress.com/2013/01/screen-shot-2013-01-10-at-4-45-10-pm.png) [image2](https://vaultpress.com/images/features/dashboard.png)
  * [Firefox plugins](http://cdn.ghacks.net/wp-content/uploads/2015/07/firefox-block-flash.jpg) [image2](http://pclosmag.com/html/Issues/201503/images/page01/Clipboard01.jpg)
  * [Aqua security](https://www.youtube.com/watch?v=FXO2gt7Ni_s)
- * [CoreOS Clair](https://github.com/coreos/clair)
+ * [CoreOS Clair](https://github.com/coreos/clair) [Video](https://www.youtube.com/watch?v=YDCa51BK2q0)
 
 ### Stories
 
