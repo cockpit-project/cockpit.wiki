@@ -111,6 +111,11 @@ Implementing the feedback:
 
 From the above listed issues,number 3 is a very obvious issue and something that should have been included in the earlier iterations too! While we are working on the mockup to add more filters to the traffic log and a “Suggestions DropDown” for the port number and services,adding access rules for particular subnets has been kept for further iterations of the UI.
 
+##Screenshots of the implemented UI:
+![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/Add-port(1).png)
+![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/Traffic-log(S).png)
+![](https://github.com/bhaktibhikne/cockpit-firewall/blob/master/Traffic-log(2).png)
+
 ## Feedback
 ### Scenarios
 1) The ports needs to have a protocol specified. Additionally, I may want to add range of ports like 20-21/tcp or 6988-6999/udp.
