@@ -91,6 +91,24 @@ There is a dropdown on the host for quickly jumping to a new machine. The dropdo
 
 ![Unified sidebar: host](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host.png)
 
+### Host switcher
+
+To the right of the computer name is a dropdown button. In these mockups, it is colored to the computer's color. When clicking on it, a host switcher popover is displayed, with a filter box focused. Under the filter box is a list of available hosts and then a link to the dashboard, where one may add additional or remove existing hosts.
+
+(These two mockups are based on the [host switcher sketch (see above)](#host-search--dashboard) Garret & Andreas did during the DevConf.cz Cockpit hackfest.)
+
+#### Host switcher: Few hosts
+
+The popover is anchored to the host switching button. Clicking on the Dashboard link at the bottom of the popover activates the dashboard.
+
+![Host switcher: few](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-few.png)
+
+#### Host switcher: Many hosts
+
+There's a vertical limit to the popover and any additional hosts scroll off the bottom due to an `overflow-y: auto` CSS attribute.
+
+![Host switcher: few](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-many.png)
+
 ### Image registry is selected (specifically: projects)
 
 Image registry overview is integrated into the "Image Registry" label in this iteration of the mockups.
