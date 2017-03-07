@@ -37,6 +37,7 @@ This serves two audiences:
 - ???: Host selector
 - ???: Header bar
 - ???: Top-left menu
+- ???: Dashboard
 - ???: Sign out
 
 (Please add more here)
