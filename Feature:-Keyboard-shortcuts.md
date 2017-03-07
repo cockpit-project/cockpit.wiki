@@ -1,6 +1,6 @@
 ## Links
 
-- [Issue]()
+- [Issue #6049](https://github.com/cockpit-project/cockpit/issues/6049)
 
 ## Purpose
 
