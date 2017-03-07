@@ -66,6 +66,30 @@ Item number 1 will have to be repeated several times for different parts of Cock
 
 [Insert GNOME keyboard shortcut dialog photos here]
 
+## Resources
+
+(Note: As far as libraries go, Mousetrap is the most mature and well supported.)
+
+### JavaScript
+
+- [Mousetrap JS library](https://craig.is/killing/mice)
+
+### React
+
+- [React-Hotkeys](https://github.com/chrisui/react-hotkeys)
+- [React-Shortcuts](https://github.com/avocode/react-shortcuts)
+
+### Reference
+
+- [Facebook shortcuts](https://www.facebook.com/help/156151771119453) (these are cross-platform keyboard shortcuts Facebook uses; we can probably recycle some of these for Cockpit)
+- Existing shortcuts
+  - [OS shortcuts (Windows, Mac, GNOME/KDE), browser shortcuts, and app shortcuts](https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts) (keep scrolling down for different classes of shortcuts)
+  - [Browser shortcuts](http://dmcritchie.mvps.org/firefox/keyboard.htm) — this looks old, but is probably still relevant (as browser shortcuts don't usually change over time)
+  - [Keyboard shortcuts shared across all common browsers](https://www.howtogeek.com/114518/47-keyboard-shortcuts-that-work-in-all-web-browsers/)
+
+- [Blog post on overriding default browser shortcuts](https://www.robin-drexler.com/2015/07/07/overriding-default-browser-shortcuts/) (with a linked demo) — Take care to not override _all_ or any that are needed for accessibility reasons. Also, not all browsers support overriding all keystrokes. (Generally navigation is not overridable, but many others are.)
+  - Demo @ http://sc.robin-drexler.com/blog/prevent_shortcuts.html
+
 ## Discussion
 
 This effort will be ongoing and require effort from many people in the team at one point or another.
