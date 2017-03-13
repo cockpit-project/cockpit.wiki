@@ -1,3 +1,5 @@
+# Unified sidebar navigation (AKA: "Task Switcher")
+
 ## Summary
 
 Trello: https://trello.com/c/USdh7XOu/458-design-task-switcher
