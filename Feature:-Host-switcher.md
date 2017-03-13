@@ -17,7 +17,9 @@ The host switcher does not:
 
 ## Persona
 
-**Xenia** in charge of 300 servers in a company. Sometimes she needs to reboot machines, install specific packages, or other administrative tasks. Often, a support ticket arrives in her inbox that indicates an issue with a specific host. She wants to be able to quickly jump to a host by its name and control it via Cockpit.
+**Gaston** manages a small website which consists of 5 machines: two production webservers, a database server, a load balancer, and a staging test environment. While there are not many machines on his network, he'd like to switch between them with ease.
+
+**Xenia** in charge of over 400 servers in a company. Sometimes she needs to reboot machines, install specific packages, or other administrative tasks. Often, a support ticket arrives in her inbox that indicates an issue with a specific host. She wants to be able to quickly jump to a host by its name and control it via Cockpit.
 
 ## Design
 
