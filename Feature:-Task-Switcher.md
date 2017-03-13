@@ -95,7 +95,7 @@ There is a dropdown on the host for quickly jumping to a new machine. The dropdo
 
 To the right of the computer name is a dropdown button. In these mockups, it is colored to the computer's color. When clicking on it, a host switcher popover is displayed, with a filter box focused. Under the filter box is a list of available hosts and then a link to the dashboard, where one may add additional or remove existing hosts.
 
-(These two mockups are based on the [host switcher sketch (see above)](#host-search--dashboard) Garret & Andreas did during the DevConf.cz Cockpit hackfest.)
+(These two mockups are based on the [host switcher sketch (see above)](#host-search--dashboard) Garrett & Andreas did during the DevConf.cz Cockpit hackfest.)
 
 #### Host switcher: Few hosts
 
