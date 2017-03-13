@@ -99,17 +99,12 @@ To the right of the computer name is a dropdown button. In these mockups, it is 
 
 (These two mockups are based on the [host switcher sketch (see above)](#host-search--dashboard) Garrett & Andreas did during the DevConf.cz Cockpit hackfest.)
 
-#### Host switcher: Few hosts
+|Few hosts|Many hosts|
+|---|---|
+|![Host switcher: few](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-few.png)|![Host switcher: few](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-many.png)|
+|The popover is anchored to the host switching button. Clicking on the Dashboard link at the bottom of the popover activates the dashboard.|There's a vertical limit to the popover and any additional hosts scroll off the bottom due to an `overflow-y: auto` CSS attribute.|
 
-The popover is anchored to the host switching button. Clicking on the Dashboard link at the bottom of the popover activates the dashboard.
-
-![Host switcher: few](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-few.png)
-
-#### Host switcher: Many hosts
-
-There's a vertical limit to the popover and any additional hosts scroll off the bottom due to an `overflow-y: auto` CSS attribute.
-
-![Host switcher: few](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-many.png)
+For more details on the host switcher, [please look at the more detailed Feature: Host Switcher page](https://github.com/cockpit-project/cockpit/wiki/Feature:-Host-switcher).
 
 ### Image registry is selected (specifically: projects)
 
