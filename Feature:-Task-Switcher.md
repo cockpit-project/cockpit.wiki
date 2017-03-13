@@ -4,7 +4,7 @@
 
 Trello: https://trello.com/c/USdh7XOu/458-design-task-switcher
 
-_Note: Task killing functionality has been split out. Please see [Feature: Task Killer](https://github.com/cockpit-project/cockpit/wiki/Feature:-Task-Killer)._
+_Note: Task killing and host switching functionality has been split out. Please see [Feature: Task Killer](https://github.com/cockpit-project/cockpit/wiki/Feature:-Task-Killer) & [Feature: Host Switcher](https://github.com/cockpit-project/cockpit/wiki/Feature:-Host-switcher)._
 
 ## Related issues
 
