@@ -58,6 +58,12 @@ After discussion, we have rescoped this feature to mainly target those who devel
 - "End Task" closes the dialog
 - Closing the visible frame should provide a curtain screen with a reload button, similar to what the Docker page looks like when Docker is not running
 
+### Screenshot
+
+Dominik and Garrett worked together on the CSS to made a few adjustments in the implementation. (The first pass doesn't have resources, so we removed the heading. We'll have to figure out a reliable way to show useful data.)
+
+![Active Pages screenshot](https://cloud.githubusercontent.com/assets/8711649/23947148/c24ada9e-097d-11e7-932b-65573a4b37b3.png)
+
 ### Future
 
 For this first iteration, to fit within the short deadline, the design is complete.
