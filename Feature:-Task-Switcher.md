@@ -117,7 +117,11 @@ Image registry overview is integrated into the "Image Registry" label in this it
 
 Simply removing the rest of the main navigation items looks like this:
 
-![Standalone](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone.png)
+![Standalone: Image registry](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone.png)
+
+Here's what it looks like when there's only host as an option:
+
+![Standalone: Host](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-standalone-host.png)
 
 #### Promoted navigation
 
@@ -126,6 +130,12 @@ As some of the things in the above screenshot are not entirely ideal, one idea i
 ![Standalone: Icons, Overview](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone-icons-overview.png)
 
 ![Standalone: Icons, Images](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone-icons-images.png)
+
+#### Alternate standalone
+
+When Cockpit only has the host view (and no dashboard main nav item), it could be possible to have an alternate styled sidebar (via a CSS class) so that the background highlight of the host item matches that of the sidebar background.
+
+![Standalone: Host, background color adjusted](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-standalone-host-bgcolor.png)
 
 ## Existing examples of navigation
 
