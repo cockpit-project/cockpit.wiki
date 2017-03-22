@@ -91,7 +91,7 @@ _**Note**: The visual design of these mockups is a WIP. Also, for the time being
 
 There is a dropdown on the host for quickly jumping to a new machine. The dropdown would have a search (see sketch above). In this mockup iteration, the machine color is integrated into the dropdown (and machine colors would also be visible in the dropdown).
 
-![Unified sidebar: host](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host.png)
+[![Unified sidebar: host](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host.png)
 
 ### Host switcher
 
@@ -101,7 +101,7 @@ To the right of the computer name is a dropdown button. In these mockups, it is 
 
 |Few hosts|Many hosts|
 |---|---|
-|![Host switcher: few](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-few.png)|![Host switcher: few](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-many.png)|
+|[![Host switcher: few](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-few.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-few.png)|[![Host switcher: few](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-many.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-many.png)|
 |The popover is anchored to the host switching button. Clicking on the Dashboard link at the bottom of the popover activates the dashboard.|There's a vertical limit to the popover and any additional hosts scroll off the bottom due to an `overflow-y: auto` CSS attribute.|
 
 For more details on the host switcher, [please look at the more detailed Feature: Host Switcher page](https://github.com/cockpit-project/cockpit/wiki/Feature:-Host-switcher).
@@ -111,31 +111,31 @@ For more details on the host switcher, [please look at the more detailed Feature
 Image registry overview is integrated into the "Image Registry" label in this iteration of the mockups.
 (An alternate approach would be to not merge the navigation, but to have it be selected by default. We would probably want to test to see which is the best approach.)
 
-![Unified sidebar: registry](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry.png)
+[![Unified sidebar: registry](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry.png)
 
 ### Standalone
 
 Simply removing the rest of the main navigation items looks like this:
 
-![Standalone: Image registry](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone.png)
+[![Standalone: Image registry](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone.png)
 
 Here's what it looks like when there's only host as an option:
 
-![Standalone: Host](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-standalone-host.png)
+[![Standalone: Host](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-standalone-host.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-standalone-host.png)
 
 #### Promoted navigation
 
 As some of the things in the above screenshot are not entirely ideal, one idea is to promote the sub-items to top-level.
 
-![Standalone: Icons, Overview](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone-icons-overview.png)
+[![Standalone: Icons, Overview](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone-icons-overview.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone-icons-overview.png)
 
-![Standalone: Icons, Images](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone-icons-images.png)
+[![Standalone: Icons, Images](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone-icons-images.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-registry-standalone-icons-images.png)
 
 #### Alternate standalone
 
 When Cockpit only has the host view (and no dashboard main nav item), it could be possible to have an alternate styled sidebar (via a CSS class) so that the background highlight of the host item matches that of the sidebar background.
 
-![Standalone: Host, background color adjusted](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-standalone-host-bgcolor.png)
+[![Standalone: Host, background color adjusted](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-standalone-host-bgcolor.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-standalone-host-bgcolor.png)
 
 ## Existing examples of navigation
 
