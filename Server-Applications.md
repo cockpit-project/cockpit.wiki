@@ -6,7 +6,7 @@ Users want to add stuff to their servers so that they can do their
 real job, such as serving web pages, running data bases, etc.  We call
 this stuff "Server Applications".
 
-User also want to add stuff to extend the functionality of the
+Users also want to add stuff to extend the functionality of the
 operating system and its UI, such as lvm2, network teams, container
 runtimes, selinux troubleshooting, etc.  We call this other stuff
 "Operating System Extenstions".
@@ -31,8 +31,10 @@ installing them will make them appear in the Cockpit navigation menus.
 Some applications have their setup configuration and basic monitoring
 in Cockpit, but the main UI is reached via a link.
 
+## Application Manager
+
 Applications are managed in a new "Applications" tool.  It lists the
-installed applications, has a way to discover and install more.
+installed applications, and has a way to discover and install more.
 
 Each application is responsible for presenting itself on the list of
 installed Applications.  It does this by contributing a chunk of
@@ -50,7 +52,7 @@ Application updates are TBD[3].
 
 Applications will come as OS packages, container images, or maybe even
 Flatpaks.  So we use the existing sources for these things to also
-retrieve Server Applications meta data and to download the actual
+retrieve Server Application meta data and to download the actual
 application.
 
 ### OS packages, Flatpak
