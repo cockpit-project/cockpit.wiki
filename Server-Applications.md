@@ -121,7 +121,9 @@ TBD
 ## References
 
 Older "Roles" page: https://github.com/cockpit-project/cockpit/wiki/Roles
+
 Older Mockups: https://github.com/cockpit-project/cockpit-design/tree/master/roles
 
 Appstream: https://www.freedesktop.org/wiki/Distributions/AppStream/
+
 System Containers: http://www.projectatomic.io/blog/2016/09/intro-to-system-containers/
