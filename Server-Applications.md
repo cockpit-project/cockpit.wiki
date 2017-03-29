@@ -61,7 +61,7 @@ We copy what GNOME Software does and maybe extend it[2].  After
 installing the application, it will naturally show up as an additional
 Cockpit package (or many) in the Cockpit manifests[1].
 
-https://www.freedesktop.org/wiki/Distributions/AppStream/
+
 
 ### Container images
 
@@ -69,9 +69,6 @@ We check what "System Containers" are doing and maybe extend it.
 Maybe push them into the appstream.  After downloading the container
 image, it will show up in the Cockpit manifests via some system
 container magic that allows putting files into the host[1].
-
-http://www.projectatomic.io/blog/2016/09/intro-to-system-containers/
-
 
 ## Concrete Applications
 
@@ -120,3 +117,11 @@ TBD
 [3] OS packages should probably be updated together with the OS, while
     Flatpaks and System Containers could be updated individually from
     the list of installed applications.
+
+## References
+
+Older "Roles" page: https://github.com/cockpit-project/cockpit/wiki/Roles
+Older Mockups: https://github.com/cockpit-project/cockpit-design/tree/master/roles
+
+Appstream: https://www.freedesktop.org/wiki/Distributions/AppStream/
+System Containers: http://www.projectatomic.io/blog/2016/09/intro-to-system-containers/
