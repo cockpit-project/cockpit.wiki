@@ -36,9 +36,11 @@ in Cockpit, but the main UI is reached via a link.
 Applications are managed in a new "Applications" tool.  It lists the
 installed applications, and has a way to discover and install more.
 
-Each application is responsible for presenting itself on the list of
+Each application can present itself on the list of
 installed Applications.  It does this by contributing a chunk of
 JavaScript via Cockpit resource globbing.
+
+Cockpit will show something reasonable even for installed applications that don't contribute their own Cockpit package.  A regular non-running container can't do this, for example, and Cockpit will let the user start it.
 
 Typically, one entry in the list of applications can show status of
 its services and its journal messages, can launch some configuration
