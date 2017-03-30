@@ -72,6 +72,9 @@ Maybe push them into the appstream.  After downloading the container
 image, it will show up in the Cockpit manifests via some system
 container magic that allows putting files into the host[1].
 
+Other kind of containers, such as from Docker or Atomic App, are
+also worth investigating.
+
 ## Concrete Applications
 
 ### FreeIPA - Domain Controller
