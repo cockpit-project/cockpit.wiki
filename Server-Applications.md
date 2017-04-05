@@ -52,25 +52,21 @@ Application updates are TBD[3].
 
 ## Application Store
 
-Applications will come as OS packages, container images, or maybe even
-Flatpaks.  So we use the existing sources for these things to also
+Applications will come as OS packages or various kinds of container images.  So we use the existing sources for these things to also
 retrieve Server Application meta data and to download the actual
 application.
 
-### OS packages, Flatpak
+### OS packages
 
 We copy what GNOME Software does and maybe extend it[2].  After
-installing the application, it will naturally show up as an additional
-Cockpit package (or many) in the Cockpit manifests[1].
-
-
+installing the application, it might naturally show up as an additional
+Cockpit package in the Cockpit manifests[1], or it might provide a number of systemd services.
 
 ### Container images
 
 We check what "System Containers" are doing and maybe extend it.
 Maybe push them into the appstream.  After downloading the container
-image, it will show up in the Cockpit manifests via some system
-container magic that allows putting files into the host[1].
+image, there will be a systemd service for it.
 
 Other kind of containers, such as from Docker or Atomic App, are
 also worth investigating.
@@ -105,8 +101,7 @@ TBD
 
 ## Next steps
 
-- Study Appstream, show it in Cockpit, add the concept of "Server
-  Applications" to it.
+- Study Appstream, show it in Cockpit, assume it has the new "server" component-type.
 
 - Make the Applications component for Cockpit and a trivial HelloWorld
   application.
