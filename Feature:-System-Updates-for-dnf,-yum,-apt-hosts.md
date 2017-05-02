@@ -101,14 +101,58 @@ Already implemented, to the degree possible (there are no individual package cha
 
 OS interfaces: Automatic application
 ------------------------------------
+Reference for dnf/yum: https://fedoraproject.org/wiki/AutoUpdates
 
 #### dnf:
 
+Enable automatic download of updates:
+
+```sh
+dnf install dnf-automatic
+systemctl enable --now dnf-automatic.timer
+```
+
+Enable automatic application of updates by setting `apply_updates = yes` in `/etc/dnf/automatic.conf`. Parse the value to get the current mode.
+
 #### yum:
+
+Enable automatic download of updates:
+
+```sh
+yum install -y yum-cron
+systemctl enable yum-cron && systemctl start yum-cron
+```
+(The service unit only creates the flag file that gates the cron job.)
+
+Enable automatic application of updates by setting `apply_updates = yes` in `etc/yum/yum-cron.conf`. Parse the value to get the current mode.
+
 
 #### apt:
 
+Enable automatic download of updates:
+
+```sh
+apt-get install -y unattended-upgrades
+```
+
+Enable automatic application of updates:
+
+```sh
+echo 'APT::Periodic::Unattended-Upgrade 7;' > /etc/apt/apt.conf.d/51-enable-unattended-upgrades
+```
+
+Check current status with:
+
+```sh
+apt-config shell UnattendedUpgradeInterval APT::Periodic::Unattended-Upgrade
+```
+
+Empty or `UnattendedUpgradeInterval='0'`: not enabled; when running the above command it will say `UnattendedUpgradeInterval='7'`
+
+
 #### ostree:
+
+There is no documented official way in the documentation ([projectatomic](http://www.projectatomic.io/docs/os-updates/) or [wiki](https://fedoraproject.org/wiki/Atomic_Host_upgrade)). Also, Atomic is meant to be rebooted after installing a new image. *To be discussed*: It may be too intrusive to reboot unannounced in the background. If an admin wants this functionality, Cockpit could install a cron job that does `atomic host upgrade` and `shutdown -r +5m` if a newer image got downloaded.
 
 UI Design
 ---------
