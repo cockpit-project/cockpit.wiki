@@ -24,13 +24,80 @@ OS interfaces: View changes and manual application
 
 #### dnf:
 
+Human-readable and structured description of available updates can be seen with
+
+```
+# dnf updateinfo info
+===============================================================================
+kernel-4.10.13-200.fc25
+===============================================================================
+Update ID : FEDORA-2017-17d1c05236
+Type : security
+Updated : 2017-05-01 14:13:41
+Bugs : 1445207 - CVE-2017-7477 kernel: net: Heap overflow in skb_to_sgvec in macsec.c
+: 1446566 - CVE-2016-9604 kernel: security: The built-in keyrings for security tokens can be joined as a session and then modified by the root user [fedora-all]
+: 1445208 - CVE-2017-7477 kernel: net: Heap overflow in skb_to_sgvec in macsec.c [fedora-all]
+: 1389433 - CVE-2016-9604 kernel: security: The built-in keyrings for security tokens can be joined as a session and then modified by the root user
+Description : The 4.10.13 stable update contains a number of important fixes across the tree.
+```
+
+This should at least be broken into individual packages (list with expanders for details) and get line wrapped. This can be refined to recognize bug and CVE references and turn them into proper links.
+
+Updates are applied with `dnf -y update`.
+
 #### yum:
+yum-plugin-changelog only displays the raw RPM spec changelogs, and only as part of `yum update`. So this needs to be run with `--assumeno` to not actually apply the update, and the changelog sections need to be parsed out of the other output:
+```
+# yum install -y yum-plugin-changelog
+# yum --changelog update
+Loaded plugins: auto-update-debuginfo, changelog, fastestmirror, product-id,
+              : search-disabled-repos, subscription-manager
+[...]
+Resolving Dependencies
+--> Running transaction check
+---> Package NetworkManager.x86_64 1:1.4.0-17.el7_3 will be updated
+[...]
+--> Finished Dependency Resolution
+
+Changes in packages about to be updated:
+
+ChangeLog for: 1:NetworkManager-1.4.0-19.el7_3.x86_64,
+             : 1:NetworkManager-libnm-1.4.0-19.el7_3.x86_64,
+             : 1:NetworkManager-team-1.4.0-19.el7_3.x86_64,
+             : 1:NetworkManager-tui-1.4.0-19.el7_3.x86_64
+* Wed Mar 29 08:00:00 2017 Beniamino Galvani <bgalvani@redhat.com> - 1:1.4.0-19
+- core: alyways force a sync of the default route (rh#1431268)
+
+* Mon Mar 27 08:00:00 2017 Beniamino Galvani <bgalvani@redhat.com> - 1:1.4.0-18
+- manager: ensure proper disposal of unrealized devices (rh#1433303)
+[...]
+Dependencies Resolved
+
+================================================================================
+ Package                  Arch   Version                   Repository      Size
+================================================================================
+Installing:
+ kernel                   x86_64 3.10.0-514.16.1.el7       updates         37 M
+[...]
+```
+
+Updates are applied with `yum -y update`.
 
 #### apt:
 
+The standard mechanism is `apt-listchanges`, but this is currently tightly integrated with `apt-get dist-upgrade`, i. e. it displays the changes after downloading the updates and before applying them. There is currently no good way to *only* display changes without actually installing them ("dry run"). For that reason, [Ubuntu's update-manager](https://launchpad.net/update-manager) has its own logic for downloading the changelogs from http://changelogs.ubuntu.com/ and displaying the relevant part. But this package is not available in Debian.
+
+**TODO:** research some better solution here
+
+As a first step, `apt-get -qq update; apt list --upgradable` will at least provide the number, names, and versions of packages for which updates are available.
+
+Updates are applied with `apt-get -y dist-upgrade`.
+
 #### ostree:
 
-Already implemented
+Already implemented, to the degree possible (there are no individual package changelogs):
+
+![Screenshot of Software Updates on Atomic](https://cloud.githubusercontent.com/assets/200109/25617931/f497a120-2f44-11e7-946c-176833de88b7.png)
 
 OS interfaces: Automatic application
 ------------------------------------
