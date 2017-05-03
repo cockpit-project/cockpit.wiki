@@ -170,6 +170,5 @@ There is no documented official way in the documentation ([projectatomic](http:/
  * Windows Server [1](https://msdnshared.blob.core.windows.net/media/TNBlogsFS/prod.evol.blogs.technet.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/00/46/91/metablogapi/4035.image_7D82365C.png)
 [2](http://winsupersite.com/site-files/winsupersite.com/files/uploads/2013/06/ur2-ws2012e.jpg)
  * Synology Diskstation 5.0 [Article](http://blog.steelooper.com/2014/08/synology-make-sure-it-is-up-to-date.html) [Video](https://www.youtube.com/watch?v=M8q-Wt_2PqY)
-* MacOS Server [guide](http://krypted.com/mac-os-x/use-software-update-service-macos-server-5-2/) [screenshot](https://i1.wp.com/krypted.com/wp-content/uploads/2016/09/Screen-Shot-2016-09-26-at-9.24.18-PM.png)
 
 ### UI Design
