@@ -4,9 +4,19 @@ Cockpit provides a "Software Updates" page for Atomic/OSTree. Extend it for "cla
 
 Stories
 -------
-* Roy administrates his company's mail server. He normally applies updates once a week, but today he reads on IT news about an urgent Postfix security issue. In Cockpit's "Software Updates" he sees that there is a Postfix update available referring to that CVE, so he sends out an announcement about a short planned downtime, clicks the "Apply updates now" button, reboots the server, and verifies that the mail server comes back online.
 
-* Moss administers his team's internal file server. On Cockpit's "Software Updates" page he enables automatic installation of updates, so that he does not need to do daily routine maintenance any more. Every few months some update causes connection errors as a reboot is required, then Moss does that manually.
+**User stories:**
+
+**Roy** administrates his company's mail server. He normally applies updates once a week, but today he reads on IT news about an urgent Postfix security issue.
+
+**Moss** administers his team's internal file server. He wants to cut down on the amount of time he spends on manually doing software updates on the server.
+
+**Workflows:**
+
+**Roy** logs in to Cockpit and sees that there is a Postfix update available referring to that CVE, so he sends out an announcement about a short planned downtime, the applies the update and reboots the server.
+He verifies that the mail server comes back online.
+
+**Moss** logs in to the server via Cockpit. He enables automatic installation of updates. Every few months some update causes connection errors as a reboot is required, then Moss does that manually.
 
 Scope
 -----
