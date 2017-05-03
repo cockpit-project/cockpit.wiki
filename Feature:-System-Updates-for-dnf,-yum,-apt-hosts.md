@@ -1,9 +1,8 @@
-Summary
--------
+## Summary
+
 Cockpit provides a "Software Updates" page for Atomic/OSTree. Extend it for "classic" yum/dnf/apt based operating systems: Show available changes, provide button for applying outstanding updates, and allow the user to enable automatic updates.
 
-Stories
--------
+## Stories
 
 ### **User stories:**
 
@@ -11,15 +10,15 @@ Stories
 
 **Moss** administers his team's internal file server. He wants to cut down on the amount of time he spends on manually doing software updates on the server.
 
-**Workflows:**
+### **Workflows:**
 
 **Roy** logs in to Cockpit and sees that there is a Postfix update available referring to that CVE, so he sends out an announcement about a short planned downtime, the applies the update and reboots the server.
 He verifies that the mail server comes back online.
 
 **Moss** logs in to the server via Cockpit. He enables automatic installation of updates. Every few months some update causes connection errors as a reboot is required, then Moss does that manually.
 
-Scope
------
+## Scope
+
 Operating systems supported by Cockpit have some standard mechanism to manually or automatically apply updates and describe the changes in available updates. They usuall allow some configurability, such as whether to only download or to actually apply updates automatically, whether to apply them during runtime or shutdown, and the interval at which this happens. Cockpit should just provide a simple interface to this existing mechanism and not try and invent any logic of its own. It should only support the most common use cases and its UI and complexity should be comparable to the existing "Software Updates" page for OSTree.
 
 Phase 1 provides showing the availability of updates, describing them to the extent possible, and provide a button to apply them, together with a live logtail of the update output. This can be quite complex and packages often show custom error messages, so Cockpit should not try and interpret them, but just show the output verbatim.
@@ -164,5 +163,4 @@ Empty or `UnattendedUpgradeInterval='0'`: not enabled; when running the above co
 
 There is no documented official way in the documentation ([projectatomic](http://www.projectatomic.io/docs/os-updates/) or [wiki](https://fedoraproject.org/wiki/Atomic_Host_upgrade)). Also, Atomic is meant to be rebooted after installing a new image. *To be discussed*: It may be too intrusive to reboot unannounced in the background. If an admin wants this functionality, Cockpit could install a cron job that does `atomic host upgrade` and `shutdown -r +5m` if a newer image got downloaded.
 
-UI Design
----------
+### UI Design
