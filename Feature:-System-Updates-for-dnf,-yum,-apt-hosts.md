@@ -170,5 +170,6 @@ There is no documented official way in the documentation ([projectatomic](http:/
  * Windows Server [1](https://msdnshared.blob.core.windows.net/media/TNBlogsFS/prod.evol.blogs.technet.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/00/46/91/metablogapi/4035.image_7D82365C.png)
 [2](http://winsupersite.com/site-files/winsupersite.com/files/uploads/2013/06/ur2-ws2012e.jpg)
  * Synology Diskstation 5.0 [Article](http://blog.steelooper.com/2014/08/synology-make-sure-it-is-up-to-date.html) [Video](https://www.youtube.com/watch?v=M8q-Wt_2PqY)
+* [MacOS App store](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/osx/updates_app_store.png)
 
 ### UI Design
