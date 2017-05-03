@@ -5,7 +5,7 @@ Cockpit provides a "Software Updates" page for Atomic/OSTree. Extend it for "cla
 Stories
 -------
 
-**User stories:**
+### **User stories:**
 
 **Roy** administrates his company's mail server. He normally applies updates once a week, but today he reads on IT news about an urgent Postfix security issue.
 
