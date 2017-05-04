@@ -10,16 +10,15 @@ Cockpit provides a "Software Updates" page for Atomic/OSTree. Extend it for "cla
 
 **Moss** administers his team's internal file server. He wants to cut down on the amount of time he spends on manually doing software updates on the server.
 
-**Jen** uses a company-administered laptop for work. She got taught that she needs to restart the computer every now and then as some security updates require that.
-
 ### **Workflows:**
 
 **Roy** logs in to Cockpit and sees that there is a Postfix update available referring to that CVE, so he sends out an announcement about a short planned downtime, the applies the update and reboots the server.
 He verifies that the mail server comes back online.
 
+Some days later on, **Roy** does the weekly routine update on the server. After applying the update is complete, the page shows a notification that the machine needs to be restarted for the changes to take effect (as they included a kernel update). He does that, grabs a coffee, and when he returns, verifies that the machine came back up alright.
+
 **Moss** logs in to the server via Cockpit. He enables automatic installation of updates. Every few months some update causes connection errors as a reboot is required, then Moss does that manually.
 
-**Jen** sees a notification on the Cockpit front page that she needs to restart her machine because of recently installed package updates. She saves the document that she was working on, tells the computer to reboot and grabs a coffee.
 
 ## Scope
 
@@ -212,8 +211,8 @@ There is no documented official way in the documentation ([projectatomic](http:/
 
 Requirements:
  * Checking for updates and reading the changes takes some 10s up to ~ 2 minutes; so this probably requires a "Check for updates..." button and some spinner.
+ * If a "reboot required" notification is available, show that on the Software Updates page after application of th updates is complete.
  * If we do a daily vs. weekly selection, hide it if that feature is not available (i. e. on RHEL/Centos with yum).
- * If a "reboot required" notification is available (Ubuntu and Atomic), show that as banner on the dashboard, similar to motd.
 
 ### Appendix
 
