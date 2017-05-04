@@ -34,7 +34,7 @@ The subsequent sections contain the details how to use/configure these features.
 | Feature | yum  | dnf  | apt  | ostree |
 |---------|------|------|------|--------|
 | Detailled changelogs | ✔ | ✔ | ? | ✗ |
-| Reboot required notifications | ✗ | ✗ | Ubuntu only | always |
+| Reboot required notifications | ✗ | (✔) | Ubuntu only | always |
 | Automatic updates    | ✔ | ✔ | ✔ | (✔) |
 | ... also weekly      | ✗ | ✔ | ✔ | (✔) |
 | ... security only    | ✔ | ✔ | ✔ | ✗ |
@@ -65,7 +65,7 @@ This should at least be broken into individual packages (list with expanders for
 
 Updates are applied with `dnf -y update`.
 
-At this time there is no mechanism for packages to flag that a reboot is required for the changes to take effect.
+There is no mechanism for packages to flag that a reboot is required for the changes to take effect. However, if [Tracer](http://tracer-package.com/) is installed (`python3-dnf-plugins-extras-tracer` package in Fedora), this can be called after the update to see if services, the session, or the whole system need to be restarted.
 
 #### yum:
 yum-plugin-changelog only displays the raw RPM spec changelogs, and only as part of `yum update`. So this needs to be run with `--assumeno` to not actually apply the update, and the changelog sections need to be parsed out of the other output:
