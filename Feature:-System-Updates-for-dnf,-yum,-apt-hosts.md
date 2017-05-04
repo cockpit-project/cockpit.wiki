@@ -205,3 +205,12 @@ There is no documented official way in the documentation ([projectatomic](http:/
 * MacOS App store [screenshot1](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/osx/updates_app_store.png), [screenshot2](https://cdn1.tekrevue.com/wp-content/uploads/2013/10/20131023_disableautoappupdates.jpg)
 
 ### UI Design
+
+Requirements:
+ * Checking for updates and reading the changes takes some 10s up to ~ 2 minutes; so this probably requires a "Check for updates..." button and some spinner.
+ * If we do a daily vs. weekly selection, hide it if that feature is not available (i. e. on RHEL/Centos with yum).
+ * If a "reboot required" notification is available (Ubuntu and Atomic), show that as banner on the dashboard, similar to motd.
+
+### Appendix
+
+ * It might be useful to show the package manager logs, in order to help with investigating regressions and behaviour changess. This is orthogonal to this specification though.
