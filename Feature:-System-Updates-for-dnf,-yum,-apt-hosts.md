@@ -123,6 +123,10 @@ systemctl enable --now dnf-automatic.timer
 
 Enable automatic application of updates by setting `apply_updates = yes` in `/etc/dnf/automatic.conf`. Parse the value to get the current mode.
 
+Defaults to daily; weekly is supported by creating a `dnf-automatic.timer.d` drop-in that overrides `OnUnitInactiveSec=7d`.
+
+Defaults to applying all updates; can be restricted to security updates only with `upgrade_type = security` in `/etc/dnf/automatic.conf`.
+
 #### yum:
 
 Enable automatic download of updates:
@@ -134,6 +138,10 @@ systemctl enable yum-cron && systemctl start yum-cron
 (The service unit only creates the flag file that gates the cron job.)
 
 Enable automatic application of updates by setting `apply_updates = yes` in `etc/yum/yum-cron.conf`. Parse the value to get the current mode.
+
+Only mode of operation is daily, as this uses `/etc/cron.daily/`. No unintrusive way to change.
+
+Defaults to applying all updates; can be restricted to security updates only with `update_cmd = security` in `etc/yum/yum-cron.conf`.
 
 
 #### apt:
@@ -157,6 +165,10 @@ apt-config shell UnattendedUpgradeInterval APT::Periodic::Unattended-Upgrade
 ```
 
 Empty or `UnattendedUpgradeInterval='0'`: not enabled; when running the above command it will say `UnattendedUpgradeInterval='7'`
+
+Defaults to daily; weekly is supported by changing `UnattendedUpgradeInterval` as above.
+
+Defaults to applying all updates; can be restricted to security updates only by setting the apt option `Unattended-Upgrade::Origins-Pattern { "label=Debian-Security" };` for Debian, or `Unattended-Upgrade::Allowed-Origins { "${distro_id} ${distro_codename}-security"; }` for Ubuntu. (*TODO:* The latter might work on Debian too, to be investigated).
 
 
 #### ostree:
