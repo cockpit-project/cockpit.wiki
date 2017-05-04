@@ -27,6 +27,17 @@ Phase 2 provides a simple check box to enable daily automatic updates, *(to be d
 
 Cockpit's currently supported operating systems use one out of four package managers for which this needs to be implemented: dnf (Fedora), yum (Centos/RHEL 7), apt (Debian/Ubuntu), and ostree (Atomic).
 
+OS interfaces: Feature summary
+------------------------------
+The subsequent sections contain the details how to use/configure these features.
+
+| Feature | yum  | dnf  | apt  | ostree |
+|---------|------|------|------|--------|
+| Detailled changelogs | ✔ | ✔ | ? | ✗ |
+| Reboot required notifications | ✗ | ✗ | Ubuntu only | always |
+| Automatic updates    | ✔ | ✔ | ✔ | (✔) |
+| ... also weekly      | ✗ | ✔ | ✔ | (✔) |
+| ... security only    | ✔ | ✔ | ✔ | ✗ |
 
 OS interfaces: View changes and manual application
 --------------------------------------------------
@@ -53,6 +64,8 @@ Description : The 4.10.13 stable update contains a number of important fixes acr
 This should at least be broken into individual packages (list with expanders for details) and get line wrapped. This can be refined to recognize bug and CVE references and turn them into proper links.
 
 Updates are applied with `dnf -y update`.
+
+At this time there is no mechanism for packages to flag that a reboot is required for the changes to take effect.
 
 #### yum:
 yum-plugin-changelog only displays the raw RPM spec changelogs, and only as part of `yum update`. So this needs to be run with `--assumeno` to not actually apply the update, and the changelog sections need to be parsed out of the other output:
@@ -92,6 +105,8 @@ Installing:
 
 Updates are applied with `yum -y update`.
 
+There is no mechanism for packages to flag that a reboot is required for the changes to take effect.
+
 #### apt:
 
 The standard mechanism is `apt-listchanges`, but this is currently tightly integrated with `apt-get dist-upgrade`, i. e. it displays the changes after downloading the updates and before applying them. There is currently no good way to *only* display changes without actually installing them ("dry run"). For that reason, [Ubuntu's update-manager](https://launchpad.net/update-manager) has its own logic for downloading the changelogs from http://changelogs.ubuntu.com/ and displaying the relevant part. But this package is not available in Debian.
@@ -102,11 +117,15 @@ As a first step, `apt-get -qq update; apt list --upgradable` will at least provi
 
 Updates are applied with `apt-get -y dist-upgrade`.
 
+Ubuntu packages create a `/run/reboot-required` flag on upgrade if a reboot is necessary for the changes to take effect. Some Debian packages inherit that, but the most critical ones (particularly the kernel) don't.
+
 #### ostree:
 
 Already implemented, to the degree possible (there are no individual package changelogs):
 
 ![Screenshot of Software Updates on Atomic](https://cloud.githubusercontent.com/assets/200109/25617931/f497a120-2f44-11e7-946c-176833de88b7.png)
+
+Atomic is designed that the actual application of a new image is through a reboot, so a reboot notification should be shown whenever the running image is older than the current one.
 
 OS interfaces: Automatic application
 ------------------------------------
