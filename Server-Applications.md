@@ -31,24 +31,18 @@ installing them will make them appear in the Cockpit navigation menus.
 Some applications have their setup configuration and basic monitoring
 in Cockpit, but the main UI is reached via a link.
 
+Others are one or more systemd units without any dedicated Cockpit UI, and Cockpit will create
+a suitable UI for them.
+
 ## Application Manager
 
 Applications are managed in a new "Applications" tool.  It lists the
 installed applications, and has a way to discover and install more.
 
-Each application can present itself on the list of
-installed Applications.  It does this by contributing a chunk of
-JavaScript via Cockpit resource globbing.
+The details for one application can be shown on a full page.  This includes icon, description, and screenshots.
+The user can install and remove the application on that page.
 
-Cockpit will show something reasonable even for installed applications that don't contribute their own Cockpit package.  A regular non-running container can't do this, for example, and Cockpit will let the user start it.
-
-Typically, one entry in the list of applications can show status of
-its services and its journal messages, can launch some configuration
-dialog, and links to the main UI.
-
-Applications have control over their own removal.
-
-Application updates are TBD[3].
+For a installed application, the description and screenshots is replaced with a minimal UI tailored to that application.  It might be a link to the real UI inside Cockpit, or a list of services with Start/Stop buttons and their journal entries.  Or a terminal for console applications.
 
 ## Application Store
 
@@ -58,9 +52,7 @@ application.
 
 ### OS packages
 
-We copy what GNOME Software does and maybe extend it[2].  After
-installing the application, it might naturally show up as an additional
-Cockpit package in the Cockpit manifests[1], or it might provide a number of systemd services.
+We copy what GNOME Software does and maybe extend it.
 
 ### Container images
 
@@ -75,14 +67,7 @@ also worth investigating.
 
 ### FreeIPA - Domain Controller
 
-Its entry in the list of installed applications shows whether FreeIPA
-is setup or not, and allow simple setup via the ipa-server-install
-utility.
-
-After setup, it will monitor the systemd services of FreeIPA and show
-their journal entries.
-
-It will prominently show a link to the FreeIPA administration UI.
+There is a dedicated FreeIPA UI in Cockpit that handles setup and monitoring, and shows a link to the real FreeIPA web UI.
 
 At least initially, this application will use OS packages and be
 developed in the Cockpit source tree.
@@ -98,25 +83,6 @@ TBD
 ### Apache - Web Server
 
 TBD
-
-## Next steps
-
-- Study Appstream, show it in Cockpit, assume it has the new "server" component-type.
-
-- Make the Applications component for Cockpit and a trivial HelloWorld
-  application.
-
-## Footnotes
-
-[1] Changes to the manifests currently require a logout/login.  We can
-    remove that limitations, and initially prompt the user to logout
-    after installation.
-
-[2] Maybe with, maybe without PackageKit.
-
-[3] OS packages should probably be updated together with the OS, while
-    Flatpaks and System Containers could be updated individually from
-    the list of installed applications.
 
 ## References
 
