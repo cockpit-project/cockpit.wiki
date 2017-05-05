@@ -1,5 +1,7 @@
 _This is a whiteboard of sorts, where I scribble things while I talk to myself._
 
+Teaser: https://www.youtube.com/watch?v=5fBj_p8J6Nc
+
 # Server Apps aka Server Roles
 
 Users want to add stuff to their servers so that they can do their
