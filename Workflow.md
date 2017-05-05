@@ -63,9 +63,9 @@ These are the rules we try to follow when working on Cockpit.
 
   You can make those pull requests to more visibly share some of your work with the rest of the team.
 
-* A pull request that has been reviewed and needs action from the submitter has the `needswork` label.
+* Github's 'Request changes' feature will be used to mark pull requests that have been reviewed and need action from the submitter.
 
-  This includes changes to the code, or just replies to comments.  Once you have done all that work, remove the `needswork` label again.
+  This includes changes to the code, or just replies to comments.  Once you have done all that work, you should dismiss the review and comment to indicate that it is ready for review again.
 
 * A pull request is updated with copious rewrites and rebases until it has a small number of 'perfect' commits.
 
