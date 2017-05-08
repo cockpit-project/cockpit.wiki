@@ -29,8 +29,8 @@ Normally, hosts will be able to be selected, but in the case of a host that cann
 
 ### Just a few
 
-![Host switcher UI](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-few-isolated.png)
+![Host switcher UI](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/host-switcher/unified-sidebar-host-switcher-few-isolated.png)
 
 ### Scaling to many
 
-![Host switcher UI when there are many hosts](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/unified-sidebar-host-switcher-many-isolated.png)
+![Host switcher UI when there are many hosts](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/host-switcher/unified-sidebar-host-switcher-many-isolated.png)
