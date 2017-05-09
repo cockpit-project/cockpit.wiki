@@ -24,6 +24,14 @@ _Note 2: For comparison purposes, you can also [view the previous navigation des
 - Figure out how navigation should be handled in standalone mode
 - Allow modules to draw their own sidebar, yet still have a unified look/feel w/ shell
 
+## Wireframe
+
+The basic concept behind this design is the split of navigation between the shell and the module. Everything outside of the red box (indicating the iframe) is the shell and everything within, including the sub-navigation, is handled by the module.
+
+![Wireframe](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/sidebar/double/sidebar-double-wireframe.png)
+
+(As this wireframe serves as an illustration of the split between the shell and the module, the colors, fonts, spacing, and style are not to be taken literally.)
+
 ## Mockups
 
 ### Extra-wide
