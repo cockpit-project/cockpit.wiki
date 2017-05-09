@@ -98,6 +98,10 @@ When a host is selected, the hostname and switcher now belong to the secondary n
 
 Unlike the other modules, the label does not disappear when the navigation is expanded (either due to manual expansion via the navigation icon in the top-left or if the browser is wide enough to automatically expand).
 
+The switcher popup itself would look like the one in [the host switcher design document](https://github.com/cockpit-project/cockpit/wiki/Feature:-Host-switcher).
+
+_**TBD**: Integrated mockup featuring host switcher._
+
 ### Standalone
 
 In standalone mode, no side navigation is shown. Instead, the sub-navigation is shown by itself and is changed by CSS. Currently, in this mockup, imagine a CSS class at the top of the sub-document that cascades down and allows the sidebar label, icon, and padding for each item (to allow them to align with the label) to show up.
