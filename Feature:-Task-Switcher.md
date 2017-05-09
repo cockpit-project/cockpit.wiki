@@ -6,6 +6,8 @@ Trello: https://trello.com/c/USdh7XOu/458-design-task-switcher
 
 _Note: Task killing and host switching functionality have been split out. Please see [Feature: Task Killer](https://github.com/cockpit-project/cockpit/wiki/Feature:-Task-Killer) & [Feature: Host Switcher](https://github.com/cockpit-project/cockpit/wiki/Feature:-Host-switcher)._
 
+_Note 2: For comparison purposes, you can also [view the previous navigation design proposal](https://github.com/cockpit-project/cockpit/wiki/Feature:-Task-Switcher/c3e8222ada85d5b0f2f0d555a8f34e66221d9305)._
+
 ## Related issues
 
 - https://trello.com/c/QAE5kvud/279-atomic-rework-cluster-navigation
