@@ -122,6 +122,14 @@ Host in standalone mode:
 
 Mobile should not show the navigation by default. Tapping the menu icon in the top-left would make both halves of the navigation temporarily show — and this includes labels for top-level navigation.
 
+### Legacy support
+
+These mockups compare what the Cluster module's overview tab would look like inside of Cockpit, regardless if either are new or old.
+
+| New shell, new module | New shell, old module | Old shell, new module |
+|---|---|---|
+| ![New shell, new module](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/sidebar/double/sidebar-double-cluster.png) | ![New shell, old module](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/sidebar/double/sidebar-double-cluster-legacy.png) | ![Old shell, new module](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/sidebar/double/sidebar-double-cluster-legacy-shell.png) |
+
 ## Live demo
 
 I've made a prototype of the widget using HTML+CSS+JS. (The JavaScript is simple and very limited — mainly to toggle classes.) This HTML+CSS+JS is not intended to be used as reference for the final widgets.
