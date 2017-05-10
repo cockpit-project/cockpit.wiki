@@ -24,7 +24,7 @@ Some days later on, **Roy** does the weekly routine update on the server. After 
 
 ## Scope
 
-Operating systems supported by Cockpit have some standard mechanism to manually or automatically apply updates and describe the changes in available updates. They usuall allow some configurability, such as whether to only download or to actually apply updates automatically, whether to apply them during runtime or shutdown, and the interval at which this happens. Cockpit should just provide a simple interface to this existing mechanism and not try and invent any logic of its own. It should only support the most common use cases and its UI and complexity should be comparable to the existing "Software Updates" page for OSTree.
+Operating systems supported by Cockpit have some standard mechanism to manually or automatically apply updates and describe the changes in available updates. They usually allow some configuration, such as whether to only download or to actually apply updates automatically, whether to apply them during runtime or shutdown, and the interval at which this happens. Cockpit should just provide a simple interface to this existing mechanism and not try and invent any logic of its own. It should only support the most common use cases and its UI and complexity should be comparable to the existing "Software Updates" page for OSTree.
 
 Phase 1 provides showing the availability of updates, describing them to the extent possible, and provide a button to apply them, together with a live logtail of the update output. This can be quite complex and packages often show custom error messages, so Cockpit should not try and interpret them, but just show the output verbatim.
 
@@ -36,13 +36,13 @@ OS interfaces: Feature summary
 ------------------------------
 The subsequent sections contain the details how to use/configure these features.
 
-| Feature | yum  | dnf  | apt  | ostree |
-|---------|------|------|------|--------|
-| Detailled changelogs | ✔ | ✔ | ? | ✗ |
-| Reboot required notifications | ✗ | (✔) | Ubuntu only | always |
-| Automatic updates    | ✔ | ✔ | ✔ | (✔) |
-| ... also weekly      | ✗ | ✔ | ✔ | (✔) |
-| ... security only    | ✔ | ✔ | ✔ | ✗ |
+| Feature | yum  | dnf  | apt  | PackageKit | ostree |
+|---------|------|------|------|------------|--------|
+| Detailled changelogs | ✔ | ✔ | ? | (✔) | ✗ |
+| Reboot required notifications | ✗ | (✔) | Ubuntu only | ✗ | always |
+| Automatic updates    | ✔ | ✔ | ✔ | ✗ | (✔) |
+| ... also weekly      | ✗ | ✔ | ✔ | ✗ | (✔) |
+| ... security only    | ✔ | ✔ | ✔ | ✗ | ✗ |
 
 OS interfaces: View changes and manual application
 --------------------------------------------------
@@ -124,6 +124,41 @@ Updates are applied with `apt-get -y dist-upgrade`.
 
 Ubuntu packages create a `/run/reboot-required` flag on upgrade if a reboot is necessary for the changes to take effect. Some Debian packages inherit that, but the most critical ones (particularly the kernel) don't.
 
+#### PackageKit:
+
+PackageKit's [API](https://www.freedesktop.org/software/PackageKit/gtk-doc/index.html) has an API for [determining available updates](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction.GetUpdates) and [getting details/changelogs](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction.GetUpdateDetail) for them. E. g. on CentOS 7 or Fedora 25:
+
+```
+# pkcon get-updates
+Available   	tzdata-2017b-1.fc25.noarch (updates)                        	Timezone data
+
+# # pkcon get-update-detail tzdata
+Resolving                     [=========================]         More than one package matches:
+1. tzdata-2017b-1.fc25.noarch [updates]
+2. tzdata-2016h-1.fc25.noarch [fedora]
+Please choose the correct package: 1
+                              [=========================]         
+Getting update details        [=========================]         
+Starting                      [=========================]         
+Finished                      [=========================]         
+Details about the update:
+ Package: tzdata-2017b-1.fc25.noarch
+ Bugzilla: https://bugzilla.redhat.com/show_bug.cgi?id=1434206
+ Update text:     Resolves: #1434206
+    - Rebase to tzdata-2017b
+    - Haiti began observing DST on March 12, 2017.
+ Changes: 
+ State: stable
+ Issued: 
+ Updated: 
+```
+
+The required interaction is just an artifact/[bug](https://bugzilla.redhat.com/show_bug.cgi?id=1323366) of `pkcon`, when using the D-Bus API this should not be an issue.
+
+This does not currently work on Ubuntu 16.04 LTS, there the PackageKit daemon [crashes with a segfault in libpk_backend_aptcc.so](https://launchpad.net/bugs/1689820). It does work on Ubuntu 17.04 and Debian testing (TODO: check Debian stable).
+
+The main issue is that PackageKit is often not installed in server environments and is not currently a dependency of Cockpit.
+
 #### ostree:
 
 Already implemented, to the degree possible (there are no individual package changelogs):
@@ -194,6 +229,9 @@ Defaults to daily; weekly is supported by changing `UnattendedUpgradeInterval` a
 
 Defaults to applying all updates; can be restricted to security updates only by setting the apt option `Unattended-Upgrade::Origins-Pattern { "label=Debian-Security" };` for Debian, or `Unattended-Upgrade::Allowed-Origins { "${distro_id} ${distro_codename}-security"; }` for Ubuntu. (*TODO:* The latter might work on Debian too, to be investigated).
 
+#### PackageKit:
+
+PackageKit has no API for controlling automatic upgrades.
 
 #### ostree:
 
