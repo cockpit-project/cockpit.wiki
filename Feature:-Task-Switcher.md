@@ -100,7 +100,12 @@ Unlike the other modules, the label does not disappear when the navigation is ex
 
 The switcher popup itself would look like the one in [the host switcher design document](https://github.com/cockpit-project/cockpit/wiki/Feature:-Host-switcher).
 
-_**TBD**: Integrated mockup featuring host switcher._
+In this design mockup, the host switcher is tied to the sub-navigation.
+
+![Host switcher](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/sidebar/double/sidebar-double-host-switcher.png)
+
+![Host switcher, many hosts](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/sidebar/double/sidebar-double-host-switcher-many.png)
+
 
 ### Standalone
 
