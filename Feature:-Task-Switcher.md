@@ -135,6 +135,27 @@ These mockups compare what the Cluster module's overview tab would look like ins
 |---|---|---|
 | ![New shell, new module](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/sidebar/double/sidebar-double-cluster.png) | ![New shell, old module](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/sidebar/double/sidebar-double-cluster-legacy.png) | ![Old shell, new module](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/sidebar/double/sidebar-double-cluster-legacy-shell.png) |
 
+### Application support
+
+The upcoming [Server Applications](https://github.com/cockpit-project/cockpit/wiki/Server-Applications#concrete-applications) support will include some applications with Cockpit-specific UI that should appear in Cockpit's menu.
+
+Not all Applications will have Cockpit support. Those without an interface will not show up in the navigation. (This specifically refers to headless services and text-base console apps.)
+
+[PR #5980](https://github.com/cockpit-project/cockpit/pull/5980) sets good guidelines on the order of the menu:
+
+> - System info
+> - Logs for troubleshooting
+> - Configuring major subsystems: Storage, Networking
+> - Stuff running on the system: Containers and Virtual Machines
+> - Implementation details: Admin accounts, Services/Units
+>   - These tools are sorted alphabetically
+
+Based on these guidelines, I placed the applications into the "Stuff running on the system" category and set them apart as a separate group. As the applications install/uninstall interface is associated with the applications, I list that first in the group.
+
+![Applications menu mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/navigation/sidebar/double/sidebar-double-host-applications.png)
+
+For more details on this feature, please [read the Server Applications design page](https://github.com/cockpit-project/cockpit/wiki/Server-Applications).
+
 ## Live demo
 
 I've made a prototype of the widget using HTML+CSS+JS. (The JavaScript is simple and very limited — mainly to toggle classes.) This HTML+CSS+JS is not intended to be used as reference for the final widgets.
