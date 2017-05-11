@@ -257,5 +257,5 @@ Requirements:
  * If we do a daily vs. weekly selection, hide it if that feature is not available (i. e. on RHEL/Centos with yum).
 
 ### Appendix
-
+ * Prototype implementation is [on a separate GitHub project](https://github.com/martinpitt/cockpit-os-updates) as it's much faster to iterate that way.
  * It might be useful to show the package manager logs, in order to help with investigating regressions and behaviour changess. This is orthogonal to this specification though.
