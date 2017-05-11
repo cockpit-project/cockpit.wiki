@@ -153,9 +153,11 @@ Details about the update:
  Updated: 
 ```
 
-The required interaction is just an artifact/[bug](https://bugzilla.redhat.com/show_bug.cgi?id=1323366) of `pkcon`, when using the D-Bus API this should not be an issue.
+The required interaction is just an artifact/[bug](https://bugzilla.redhat.com/show_bug.cgi?id=1323366) of `pkcon`, when using the D-Bus API this is not an issue.
 
 This does not currently work on Ubuntu 16.04 LTS, there the PackageKit daemon [crashes with a segfault in libpk_backend_aptcc.so](https://launchpad.net/bugs/1689820). It does work on Ubuntu 17.04 and Debian testing (TODO: check Debian stable).
+
+PackageKit's [UpdateDetail](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction::UpdateDetail) has a `restart` field, but at least on Fedora 25 it is always '1' (both for a CLI application and the kernel), so it cannot be reliably used for restart required notifications.
 
 The main issue is that PackageKit is often not installed in server environments and is not currently a dependency of Cockpit.
 
