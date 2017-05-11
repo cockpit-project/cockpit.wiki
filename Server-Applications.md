@@ -98,6 +98,8 @@ also worth investigating.
 
 ## Concrete Applications
 
+These applications have a Cockpit-specific interface and show up in the navigation. See [unified sidebar navigation / application support](https://github.com/cockpit-project/cockpit/wiki/Feature:-Task-Switcher#application-support) for more details.
+
 ### FreeIPA - Domain Controller
 
 There is a dedicated FreeIPA UI in Cockpit that handles setup and monitoring, and shows a link to the real FreeIPA web UI.
