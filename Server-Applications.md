@@ -61,6 +61,17 @@ He then searches for "Samba" and finds that in the list of installed application
 **Sarah** logs in to Cockpit. She goes to the Applications page.
 She sees that there is critical updates avaliable for Apache. She installs them right away and restarts the service.
 
+## Previous Art
+ * [Windows 2012 Server Roles](https://www.youtube.com/watch?v=ZTFFu9PUVc4)
+ * [GNOME Software - Updates](https://fedoraproject.org/w/uploads/a/af/Gnome_software_updates_1.png)
+ * [GNOME Software - Disabled repositories](https://blogs.gnome.org/hughsie/2015/01/09/finding-hidden-applications-with-gnome-software/)
+ * [GNOME Software - Installed packages](https://blogs.gnome.org/hughsie/files/2014/03/gnome-software-312-installing.png)
+ * Wordpress - Updates [Guide](http://www.sitepoint.com/a-guide-to-updating-wordpress/) [Screenshot](https://wpengine.com/wp-content/uploads/2012/05/Wordpress-Updates-3.png)
+ * Windows Server [1](https://msdnshared.blob.core.windows.net/media/TNBlogsFS/prod.evol.blogs.technet.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/00/46/91/metablogapi/4035.image_7D82365C.png)
+[2](http://winsupersite.com/site-files/winsupersite.com/files/uploads/2013/06/ur2-ws2012e.jpg)
+ * Synology Diskstation 5.0 [Article](http://blog.steelooper.com/2014/08/synology-make-sure-it-is-up-to-date.html) [Video](https://www.youtube.com/watch?v=M8q-Wt_2PqY)
+ * [GNOME Packages](http://www.howtogeek.com/wp-content/uploads/2012/11/centos02.png)
+
 ## Application Manager
 
 Applications are managed in a new "Applications" tool.  It lists the
