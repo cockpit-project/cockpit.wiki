@@ -36,6 +36,31 @@ in Cockpit, but the main UI is reached via a link.
 Others are one or more systemd units without any dedicated Cockpit UI, and Cockpit will create
 a suitable UI for them.
 
+## User stories
+
+Robert Paulson is a developer at his job, but ends up doing a lot of the sysadmin tasks, because nobody else does.
+They have a couple of different servers, filling various tasks, such as build servers, shared file-server, internal issue tracker etc.
+They've come to the point when setting up accounts on each and every server for a new employee is getting painful, in addition to that, passwords easily gets out of sync etc, so he wishes to centralize the account handling with a domain server.
+
+Phillip J Fry is a junior admin at his workplace. He's been asked to decomission their Samba server, and install Nextcloud instead, since they are to that as their file sharing solution instead.
+He's not too good at all the CLI-tools, so if there is a graphical way to install/uninstall the software, that would make things a lot easier for him.
+
+Sarah Manning is a part-time backend-developer, part-time sysadmin. She's very worried about security vulnabilities hitting their external services.
+She's mainly worried about their web server. She wants to know if there are any security vulnearbilities, and if that's the case, update is as soon as possible.
+
+## Workflows
+
+**Robert** installs the OS on the new server and once that's done, he logs in to it via Cockpit.
+He searches for "Domain controller", finds it and installs it.
+He then does the initial setup tasks needed and starts FreeIPA.
+He then logs in to the FreeIPA admin UI to set up all the users and permissions.
+
+**Phillip** logs in to the server with Cockpit. He searches for "Nextcloud" and installs that. He starts it and goes through the inital setup, hooking it up to their LDAP-server etc.
+He then searches for "Samba" and finds that in the list of installed applications. He stops the service and uninstalls it.
+
+**Sarah** logs in to Cockpit. She goes to the Applications page.
+She sees that there is critical updates avaliable for Apache. She installs them right away and restarts the service.
+
 ## Application Manager
 
 Applications are managed in a new "Applications" tool.  It lists the
