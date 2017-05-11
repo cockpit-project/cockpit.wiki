@@ -51,7 +51,7 @@ She's mainly worried about their web server. She wants to know if there are any 
 ## Workflows
 
 **Robert** installs the OS on the new server and once that's done, he logs in to it via Cockpit.
-He searches for "Domain controller", finds it and installs it.
+He tries to search for "Domain", finds FreeIPA Domain Controller, and installs it.
 He then does the initial setup tasks needed and starts FreeIPA.
 He then logs in to the FreeIPA admin UI to set up all the users and permissions.
 
