@@ -72,7 +72,8 @@ She sees that there is critical updates avaliable for Apache. She installs them 
  * [GNOME Packages](http://www.howtogeek.com/wp-content/uploads/2012/11/centos02.png)
 
 ## Wireframes
-![mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/server-apps/server-apps.png)
+[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/server-apps/server-apps.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/server-apps/server-apps.png)
+
 
 ## Application Manager
 
