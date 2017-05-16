@@ -71,6 +71,9 @@ She sees that there is critical updates avaliable for Apache. She installs them 
  * [Synology Diskstation](http://2.bp.blogspot.com/-OmEu79E0LxU/U-HfXSwsbFI/AAAAAAAAAnk/GuLuCOqyalo/s1600/Screen+Shot+2014-08-06+at+09.54.33.png)
  * [GNOME Packages](http://www.howtogeek.com/wp-content/uploads/2012/11/centos02.png)
 
+## Wireframes
+![mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/server-apps/server-apps.png)
+
 ## Application Manager
 
 Applications are managed in a new "Applications" tool.  It lists the
