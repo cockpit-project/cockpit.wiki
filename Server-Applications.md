@@ -1,6 +1,10 @@
 _This is a whiteboard of sorts, where I scribble things while I talk to myself._
 
-Teaser: https://www.youtube.com/watch?v=5fBj_p8J6Nc
+Demo:
+* [Cockpit - Applications 0.0.0.0.2](https://www.youtube.com/watch?v=Pmi6AJanRtk)
+
+Previous versions:
+* [Cockpit - Applications 0.0.0.0.1](https://www.youtube.com/watch?v=5fBj_p8J6Nc)
 
 # Server Apps aka Server Roles
 
