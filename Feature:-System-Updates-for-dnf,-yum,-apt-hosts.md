@@ -162,9 +162,9 @@ Details about the update:
 
 The required interaction is just an artifact/[bug](https://bugzilla.redhat.com/show_bug.cgi?id=1323366) of `pkcon`, when using the D-Bus API this is not an issue.
 
-This does not currently work on Ubuntu 16.04 LTS, there the PackageKit daemon [crashes with a segfault in libpk_backend_aptcc.so](https://launchpad.net/bugs/1689820). It does work on Ubuntu 17.04 and Debian testing (TODO: check Debian stable).
+This does not currently work on Ubuntu 16.04 LTS, there the PackageKit daemon [crashes with a segfault in libpk_backend_aptcc.so](https://launchpad.net/bugs/1689820). It does work on Ubuntu 17.04 and Debian testing. On Debian 8 it does not crash, but does not deliver any information.
 
-PackageKit's [GetUpdates](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction.GetUpdates) mentions classifying updates for security vs. bug fix, but this [is broken for dnf](https://bugs.freedesktop.org/show_bug.cgi?id=101070) and not useful on CentOS either as that does not seem to classsify package updates accordingly (see yum paragraph above).
+PackageKit's [GetUpdates](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction.GetUpdates) mentions classifying updates for security vs. bug fix, but this [is broken for dnf](https://bugs.freedesktop.org/show_bug.cgi?id=101070) and not useful on CentOS/Debian stable either as that does not seem to classify package updates accordingly (see yum paragraph above).
 
 PackageKit's [UpdateDetail](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction::UpdateDetail) has a `restart` field, but at least on Fedora 25 it is always '1' (both for a CLI application and the kernel), so it cannot be reliably used for restart required notifications.
 
