@@ -39,7 +39,7 @@ The subsequent sections contain the details how to use/configure these features.
 | Feature | yum  | dnf  | apt  | PackageKit | ostree |
 |---------|------|------|------|------------|--------|
 | Detailled changelogs | ✔ | ✔ | ? | (✔) | ✗ |
-| Install only security updates | ✔ | ✔ | (✔) | ? | ✗ |
+| Install only security updates | ✔ | ✔ | (✔) | ✗ (broken) | ✗ |
 | Reboot required notifications | ✗ | (✔) | Ubuntu only | ✗ | always |
 | Automatic updates    | ✔ | ✔ | ✔ | ✗ | (✔) |
 | ... also weekly      | ✗ | ✔ | ✔ | ✗ | (✔) |
@@ -113,7 +113,7 @@ Installing:
 
 Updates are applied with `yum -y update`.
 
-`yum updateinfo list security all` lists only security updates, and `yum -y update --security' limits installation to only security updates (see [documentation](https://access.redhat.com/solutions/10021)).
+`yum updateinfo list security all` is supposed to list only security updates, and `yum -y update --security' limits installation to only security updates (see [documentation](https://access.redhat.com/solutions/10021)). However, this does not seem to work on CentOS 7, all updates are of type "normal" there. This might just be due to missing annotations in CentOS?
 
 There is no mechanism for packages to flag that a reboot is required for the changes to take effect.
 
@@ -164,7 +164,7 @@ The required interaction is just an artifact/[bug](https://bugzilla.redhat.com/s
 
 This does not currently work on Ubuntu 16.04 LTS, there the PackageKit daemon [crashes with a segfault in libpk_backend_aptcc.so](https://launchpad.net/bugs/1689820). It does work on Ubuntu 17.04 and Debian testing (TODO: check Debian stable).
 
-PackageKit's [GetUpdates](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction.GetUpdates) mentions classifying updates for security vs. bug fix, but this does not seem to be exposed publicly at least on Fedora-25. **TODO**
+PackageKit's [GetUpdates](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction.GetUpdates) mentions classifying updates for security vs. bug fix, but this [is broken for dnf](https://bugs.freedesktop.org/show_bug.cgi?id=101070) and not useful on CentOS either as that does not seem to classsify package updates accordingly (see yum paragraph above).
 
 PackageKit's [UpdateDetail](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction::UpdateDetail) has a `restart` field, but at least on Fedora 25 it is always '1' (both for a CLI application and the kernel), so it cannot be reliably used for restart required notifications.
 
