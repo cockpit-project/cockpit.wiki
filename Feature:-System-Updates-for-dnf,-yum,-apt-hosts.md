@@ -39,6 +39,7 @@ The subsequent sections contain the details how to use/configure these features.
 | Feature | yum  | dnf  | apt  | PackageKit | ostree |
 |---------|------|------|------|------------|--------|
 | Detailled changelogs | ✔ | ✔ | ? | (✔) | ✗ |
+| Install only security updates | ✔ | ✔ | (✔) | ? | ✗ |
 | Reboot required notifications | ✗ | (✔) | Ubuntu only | ✗ | always |
 | Automatic updates    | ✔ | ✔ | ✔ | ✗ | (✔) |
 | ... also weekly      | ✗ | ✔ | ✔ | ✗ | (✔) |
@@ -69,6 +70,8 @@ Description : The 4.10.13 stable update contains a number of important fixes acr
 This should at least be broken into individual packages (list with expanders for details) and get line wrapped. This can be refined to recognize bug and CVE references and turn them into proper links.
 
 Updates are applied with `dnf -y update`.
+
+Showing only security updates: `dnf updateinfo info security`. There is [no direct command to only install security updates](http://forums.fedoraforum.org/showthread.php?t=305905), but the package list can be built from the former command and then installed by name.
 
 There is no mechanism for packages to flag that a reboot is required for the changes to take effect. However, if [Tracer](http://tracer-package.com/) is installed (`python3-dnf-plugins-extras-tracer` package in Fedora), this can be called after the update to see if services, the session, or the whole system need to be restarted.
 
@@ -110,17 +113,21 @@ Installing:
 
 Updates are applied with `yum -y update`.
 
+`yum updateinfo list security all` lists only security updates, and `yum -y update --security' limits installation to only security updates (see [documentation](https://access.redhat.com/solutions/10021)).
+
 There is no mechanism for packages to flag that a reboot is required for the changes to take effect.
 
 #### apt:
 
-The standard mechanism is `apt-listchanges`, but this is currently tightly integrated with `apt-get dist-upgrade`, i. e. it displays the changes after downloading the updates and before applying them. There is currently no good way to *only* display changes without actually installing them ("dry run"). For that reason, [Ubuntu's update-manager](https://launchpad.net/update-manager) has its own logic for downloading the changelogs from http://changelogs.ubuntu.com/ and displaying the relevant part. But this package is not available in Debian.
+The standard mechanism is `apt-listchanges`, but this is currently tightly integrated with `apt-get dist-upgrade`, i. e. it displays the changes after downloading the updates and before applying them. There is currently no good way to *only* display changes without actually installing them ("dry run"). For that reason, [Ubuntu's update-manager](https://launchpad.net/update-manager) has its own logic for downloading the changelogs from http://changelogs.ubuntu.com/ and displaying the relevant part. But this package is not available in Debian. PackageKit's changelog retrieval seems to work, though.
 
-**TODO:** research some better solution here
+**TODO:** research some better solution here, if we need this at all.
 
 As a first step, `apt-get -qq update; apt list --upgradable` will at least provide the number, names, and versions of packages for which updates are available.
 
 Updates are applied with `apt-get -y dist-upgrade`.
+
+There is no convenient way to only install security updates, as that's usually chosen by the admin via enabling or disabling the apt sources for `-updates` (i. e. non-security bug fixes). It can be  done [through some hacks](https://serverfault.com/questions/270260/how-do-you-use-apt-get-to-only-install-critical-security-updates-on-ubuntu) though, if necessary.
 
 Ubuntu packages create a `/run/reboot-required` flag on upgrade if a reboot is necessary for the changes to take effect. Some Debian packages inherit that, but the most critical ones (particularly the kernel) don't.
 
@@ -156,6 +163,8 @@ Details about the update:
 The required interaction is just an artifact/[bug](https://bugzilla.redhat.com/show_bug.cgi?id=1323366) of `pkcon`, when using the D-Bus API this is not an issue.
 
 This does not currently work on Ubuntu 16.04 LTS, there the PackageKit daemon [crashes with a segfault in libpk_backend_aptcc.so](https://launchpad.net/bugs/1689820). It does work on Ubuntu 17.04 and Debian testing (TODO: check Debian stable).
+
+PackageKit's [GetUpdates](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction.GetUpdates) mentions classifying updates for security vs. bug fix, but this does not seem to be exposed publicly at least on Fedora-25. **TODO**
 
 PackageKit's [UpdateDetail](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction::UpdateDetail) has a `restart` field, but at least on Fedora 25 it is always '1' (both for a CLI application and the kernel), so it cannot be reliably used for restart required notifications.
 
@@ -253,6 +262,7 @@ There is no documented official way in the documentation ([projectatomic](http:/
 
 Requirements:
  * Checking for updates and reading the changes takes some 10s up to ~ 2 minutes; so this probably requires a "Check for updates..." button and some spinner.
+ * Make it possible to only install security updates when manually applying.
  * If a "reboot required" notification is available, show that on the Software Updates page after application of th updates is complete.
  * If we do a daily vs. weekly selection, hide it if that feature is not available (i. e. on RHEL/Centos with yum).
 
