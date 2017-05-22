@@ -266,6 +266,9 @@ Requirements:
  * If a "reboot required" notification is available, show that on the Software Updates page after application of th updates is complete.
  * If we do a daily vs. weekly selection, hide it if that feature is not available (i. e. on RHEL/Centos with yum).
 
+Show available updates:
+![Updates overview](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-packages.png)
+
 ### Appendix
  * Prototype implementation is [on a separate GitHub project](https://github.com/martinpitt/cockpit-os-updates) as it's much faster to iterate that way.
  * It might be useful to show the package manager logs, in order to help with investigating regressions and behaviour changess. This is orthogonal to this specification though.
