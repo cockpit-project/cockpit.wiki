@@ -266,8 +266,26 @@ Requirements:
  * If a "reboot required" notification is available, show that on the Software Updates page after application of th updates is complete.
  * If we do a daily vs. weekly selection, hide it if that feature is not available (i. e. on RHEL/Centos with yum).
 
-Show available updates:
-![Updates overview](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-packages.png)
+#### Mockup
+
+![Updates overview](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-packages-merged.png)
+
+##### Mockup Notes
+
+###### List 
+
+- Security list and package list have been merged.
+- Security issues are at the top of the list and highlighted (here, with a red background — subject to change)
+- Packages are sorted alphabetically in the list within groups (security and non-security updates)
+- Bug #s are optional, but should be shown and linked to the appropriate bug page when available.
+
+###### Security Updates
+
+- When a package update is marked as a security fix, an icon (currently `fa-bug` in the mockup) and a "Security Update" label (in red & semi-bold weight) is the top line of the details section.
+- If CVEs are included in the package changelog, they are appended after "Security Update" (which gets a colon `:`) and link to their appropriate CVE info page
+- If a CVE includes a description, it shall be included in a tooltip when hovering over the CVE #
+- If there is no description for a CVE, hovering the link should show "(No description currently available.)"
+- The package changelog should be shown below the security update line
 
 ### Appendix
  * Prototype implementation is [on a separate GitHub project](https://github.com/martinpitt/cockpit-os-updates) as it's much faster to iterate that way.
