@@ -25,7 +25,6 @@ The host switcher does not:
 
 Clicking on the dropdown button next to the host will show the host switcher popover. When it appears, the search box is focused, making it easy to filter the list. Using arrow keys navigates hosts. (That is: pressing the down arrow will select the top host, and up will select either the host or search entry above the actively selected host.)
 
-Normally, hosts will be able to be selected, but in the case of a host that cannot be contacted, the list would indicate a connection error (as it would not be possible to edit settings on the host).
 
 ### Just a few
 
