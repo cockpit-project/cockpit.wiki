@@ -291,4 +291,5 @@ Requirements:
 
 ### Appendix
  * Prototype implementation is [on a separate GitHub project](https://github.com/martinpitt/cockpit-os-updates) as it's much faster to iterate that way.
+ * Implementation for proper Cockpit inclusion in [PR #6724](https://github.com/cockpit-project/cockpit/pull/6724)
  * It might be useful to show the package manager logs, in order to help with investigating regressions and behaviour changess. This is orthogonal to this specification though.
