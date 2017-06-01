@@ -270,6 +270,8 @@ Requirements:
 
 ![Updates overview](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-packages-merged.png)
 
+![Installation progresss](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-packages-progress.png)
+
 ##### Mockup Notes
 
 ###### List 
