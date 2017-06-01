@@ -1,7 +1,5 @@
 ## Summary
 
-:heavy_exclamation_mark: This is work in progress :heavy_exclamation_mark:
-
 Cockpit provides [a "Software Updates" page for Atomic/OSTree](https://github.com/cockpit-project/cockpit/wiki/Atomic:-OSTree-Update). Extend it for "classic" yum/dnf/apt based operating systems: Show available changes, provide button for applying outstanding updates, and allow the user to enable automatic updates.
 
 ## Stories
