@@ -37,8 +37,8 @@ The subsequent sections contain the details how to use/configure these features.
 | Feature | yum  | dnf  | apt  | PackageKit | ostree |
 |---------|------|------|------|------------|--------|
 | Detailled changelogs | ✔ | ✔ | ? | (✔) | ✗ |
-| Install only security updates | ✔ | ✔ | (✔) | ✗ (broken) | ✗ |
-| Reboot required notifications | ✗ | (✔) | Ubuntu only | ✗ | always |
+| Install only security updates | ✔ | ✔ | (✔) | ✔ | ✗ |
+| Reboot required notifications | ✗ | (✔) | Ubuntu only | ✗ (broken) | always |
 | Automatic updates    | ✔ | ✔ | ✔ | ✗ | (✔) |
 | ... also weekly      | ✗ | ✔ | ✔ | ✗ | (✔) |
 | ... security only    | ✔ | ✔ | ✔ | ✗ | ✗ |
