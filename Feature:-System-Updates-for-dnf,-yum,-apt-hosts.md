@@ -164,7 +164,7 @@ This does not currently work on Ubuntu 16.04 LTS, there the PackageKit daemon [c
 
 PackageKit's [GetUpdates](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction.GetUpdates) mentions classifying updates for security vs. bug fix, but this [is broken for dnf](https://bugs.freedesktop.org/show_bug.cgi?id=101070) and not useful on CentOS/Debian stable either as that does not seem to classify package updates accordingly (see yum paragraph above).
 
-PackageKit's [UpdateDetail](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction::UpdateDetail) has a `restart` field, but at least on Fedora 25 and CentOS-7 it is always 0 both for a CLI application and the kernel, so it cannot be reliably used for restart required notifications. There is also a [RequireRestart](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction::RequireRestart) signal which is implemented by at least the apt backend, so we can at least make use of that.
+PackageKit's [UpdateDetail](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction::UpdateDetail) has a `restart` field, but at least on Fedora 25 and CentOS-7 it is always `PK_RESTART_ENUM_NONE` (1) both for a CLI application and the kernel, so it cannot be reliably used for restart required notifications. There is also a [RequireRestart](https://www.freedesktop.org/software/PackageKit/gtk-doc/Transaction.html#Transaction::RequireRestart) signal which is implemented by at least the apt backend, so we can at least make use of that.
 
 The main issue is that PackageKit is often not installed in server environments and is not currently a dependency of Cockpit.
 
