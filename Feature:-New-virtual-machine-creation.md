@@ -1,6 +1,4 @@
-**Phillip J Fry** is a junior sysadmin. He's pretty new at the job, and kind of exaggerated his sysadmin skills at the job interview. He has a lot to learn about the job still and usually gets assigned various tasks from his manager.
-
-Today he has been asked by his boss to set up a new virtual machine on their server for running a Jenkins instance on.
+**Phillip J Fry** is a junior sysadmin. He's pretty new at the job, and kind of exaggerated his sysadmin skills at the job interview. He has a lot to learn about the job still and usually gets assigned various tasks from his manager. Today he has been asked by his boss to set up a new virtual machine on their server for running a Jenkins instance on.
 The OS needs to be Fedora Server 25.
 
 **Robert** is a software developer. He's been at his current employer for about 10 years. They are running a couple of servers for development purposes, and somehow it because Roberts job to take care of those.
