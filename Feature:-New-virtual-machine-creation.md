@@ -4,7 +4,8 @@ The OS needs to be Fedora Server 25.
 **Robert** is a software developer. He's been at his current employer for about 10 years. They are running a couple of servers for development purposes, and somehow it because Roberts job to take care of those.
 He wants to set up a Wordpress in one VM, but set up the database in another VM, so that they are isolated from each other.
 
-**Ray Arnold** administer a bunch of machines for his company, mostly Linux boxes. He needs to install Windows Server 2016 in a VM in order to run a specific service they need (what is this service?!).
+**Ray Arnold** administer a bunch of machines for his company, mostly Linux boxes. They are running oVirt Manager on the cluster. He needs to install Windows Server 2016 in a specific VM in order to run a specific service they need (what is this service?!).
+
 
 ### Workflows
 **Phillip** logs in to Cockpit and goes to the Virtual Machine section. He Choose to create a new machine.
