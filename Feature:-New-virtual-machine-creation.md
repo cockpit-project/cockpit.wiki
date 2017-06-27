@@ -85,13 +85,23 @@ She wants to set up a Wordpress in one VM, but set up the database in another VM
 * [GNOME Boxes video](https://www.youtube.com/watch?v=5e0uS0vxQyk)
 
 # Wireframes
+
+## Overview
+ * Installation Source (ISO/disk image/PXE): This is a local path or URI, and it accepts uploads too
  * Name/Identifier
+ * OS type and version
+
  * CPU (number of cores)
  * Memory size
- * OS type and version
- * Storage (allocate all on/off)
- * ISO/disk image
- * Network selection
+
+## Network selection
+
+  * Type of networking
+    - NAT (default): Virtual networks here (default, cockpit1, etc.) — doesn't work for PXE
+    - Host devices
+    - Bridge (?)
+
+## Storage (allocate all on/off)
 
 
 # Feedback
