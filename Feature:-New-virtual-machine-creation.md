@@ -20,5 +20,13 @@ She wants to set up a Wordpress in one VM, but set up the database in another VM
  * [GNOME Boxes](https://www.youtube.com/watch?v=5e0uS0vxQyk)
 
 # Wireframes
+ * Name/Identifier
+ * CPU (number of cores)
+ * Memory size
+ * OS type and version
+ * Storage (allocate all on/off)
+ * ISO/disk image
+ * Network selection
+
 
 # Feedback
