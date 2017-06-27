@@ -8,9 +8,9 @@ The OS needs to be Fedora Server 25.
 **Leila Wish** is a software developer. She's been at his current employer for about 10 years. They are running a couple of servers for development purposes, and somehow it because Leila's job to take care of those.
 She wants to set up a Wordpress in one VM, but set up the database in another VM, so that they are isolated from each other. The OSes are available as disk images and are located on a iscsi share.
 
-**Ray Arnold** administer a bunch of machines for his company, mostly Linux boxes. They are running oVirt Manager on the cluster. He needs to install Windows Server 2016 in a VM in order to run a Exchange Server.
+**Ray Arnold** administer a bunch of machines for his company, mostly Linux boxes. They are running oVirt Manager on the cluster. He needs to install RHEL in a VM in order to run a FreeIPA Server.
 
-**Shu Masaaki** need to install RHEL as an identity server in a VM. Rather than hunt for the ISO to download again, she would like to install from the ISO she was using for testing in a VM on her laptop. In addition, the network between her laptop and the server is much faster than to the public Internet, so it's a matter of speed as well as ease of use.
+**Shu Masaaki** need to install Windows Server as an Exchange server in a VM. Rather than hunt for the ISO to download again, she would like to install from the ISO she was using for testing in a VM on her laptop. In addition, the network between her laptop and the server is much faster than to the public Internet, so it's a matter of speed as well as ease of use.
 
 **Natasha Romanova** needs to run a VM on a machine running in the data center. They use PXE located on another machine.
 
