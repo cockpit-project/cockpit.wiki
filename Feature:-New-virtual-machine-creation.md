@@ -103,5 +103,8 @@ She wants to set up a Wordpress in one VM, but set up the database in another VM
 
 ## Storage (allocate all on/off)
 
+  * Disk
+    - Size
+  * Create Disk
 
 # Feedback
