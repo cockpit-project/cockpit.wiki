@@ -15,7 +15,7 @@ She wants to set up a Wordpress in one VM, but set up the database in another VM
 # Relevant Art
  * oVirt Administration Portal
  * VirtualBox
- * VMWare Workstation
+ * [[https://www.youtube.com/watch?v=i0f9MPVZpb4|VMWare Workstation]]
  * GNOME Boxes
 
 # Wireframes
