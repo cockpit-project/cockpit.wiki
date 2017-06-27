@@ -10,7 +10,7 @@ She wants to set up a Wordpress in one VM, but set up the database in another VM
 
 **Ray Arnold** administer a bunch of machines for his company, mostly Linux boxes. They are running oVirt Manager on the cluster. He needs to install Windows Server 2016 in a VM in order to run a Exchange Server.
 
-**Shu Masaaki** need to install a VM on their server, the ISO for the OS is located on her laptop.
+**Shu Masaaki** need to install RHEL as an identity server in a VM. Rather than hunt for the ISO to download again, she would like to install from the ISO she was using for testing in a VM on her laptop. In addition, the network between her laptop and the server is much faster than out to the public Internet, so it's a matter of speed as well as ease of use.
 
 **Natasha Romanova** need to install over PXE-boot. 
 
