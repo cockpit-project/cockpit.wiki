@@ -12,7 +12,7 @@ She wants to set up a Wordpress in one VM, but set up the database in another VM
 
 **Shu Masaaki** need to install RHEL as an identity server in a VM. Rather than hunt for the ISO to download again, she would like to install from the ISO she was using for testing in a VM on her laptop. In addition, the network between her laptop and the server is much faster than to the public Internet, so it's a matter of speed as well as ease of use.
 
-**Natasha Romanova** need to install over PXE-boot. 
+**Natasha Romanova** needs to run a VM. Her company has a PXE-server where all the installation images are located.
 
 # Workflows
 
