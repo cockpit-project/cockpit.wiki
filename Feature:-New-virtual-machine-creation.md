@@ -12,12 +12,73 @@ She wants to set up a Wordpress in one VM, but set up the database in another VM
 
 # Workflows
 
-# Relevant Art
- * [VirtManager](https://www.youtube.com/watch?v=40HRgri_h0I)
- * oVirt Administration Portal
- * [VirtualBox](https://youtu.be/H_ustCy4Ks8?t=52s)
- * [VMWare Workstation](https://www.youtube.com/watch?v=i0f9MPVZpb4)
- * [GNOME Boxes](https://www.youtube.com/watch?v=5e0uS0vxQyk)
+#  Relevant Art
+
+## Virt-Manager
+ * [Virt-Manager video](https://www.youtube.com/watch?v=40HRgri_h0I)
+
+### Step 0: Create new VM
+
+![create new VM](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/virt-manager/vm-main_window-file_new.png)
+
+### Step 1: Choose wisely
+
+![step 1](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/virt-manager/vm-step1.png)
+
+### Step 2: Add the ISO... somehow
+
+#### Add by local ISO
+
+![step 2](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/virt-manager/vm-step2-iso.png)
+
+
+#### Add by location (URI)
+
+![step 2](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/virt-manager/vm-step2-uri.png)
+
+#### Network boot (PXE)
+
+![step 2](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/virt-manager/vm-step2-pxe.png)
+
+#### Import (not really create; and "it is buggy")
+
+![step 2](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/virt-manager/vm-step2-import.png)
+
+
+### Step 3: RAM & CPU
+
+![step 3](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/virt-manager/vm-step3.png)
+
+### Step 4: Create (or select) a disk
+
+![step 4](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/virt-manager/vm-step4.png)
+
+### Step 5: Name, summary, and possibly choose a network
+
+![step 5](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/virt-manager/vm-step5.png)
+
+#### Expanded network
+
+![step 5](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/virt-manager/vm-step5-network.png)
+
+#### Network choices
+
+![step 5](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/virt-manager/vm-step5-network-choices.png)
+
+
+## oVirt Administration Portal
+
+## VirtualBox
+* [VirtualBox video](https://youtu.be/H_ustCy4Ks8?t=52s)
+
+## VMWare Workstation
+
+* [VMWare Workstation video](https://www.youtube.com/watch?v=i0f9MPVZpb4)
+
+
+## GNOME Boxes
+
+* [GNOME Boxes video](https://www.youtube.com/watch?v=5e0uS0vxQyk)
 
 # Wireframes
  * Name/Identifier
