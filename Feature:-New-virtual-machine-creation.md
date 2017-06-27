@@ -10,6 +10,10 @@ She wants to set up a Wordpress in one VM, but set up the database in another VM
 
 **Ray Arnold** administer a bunch of machines for his company, mostly Linux boxes. They are running oVirt Manager on the cluster. He needs to install Windows Server 2016 in a specific VM in order to run a Exchange Server.
 
+**Shu Masaaki** need to install from a local ISO located on the host.
+
+**Natasha Romanova** need to install over PXE-boot. 
+
 # Workflows
 
 #  Relevant Art
