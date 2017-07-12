@@ -2,6 +2,8 @@
  * [Trello card](https://trello.com/c/PZPciouD)
 
 ## Stories
+ * As a sysadmin, I want to store my VM images on a NFS-share.
+ * As a sysadmin, I want to store files on a NFS-share.
 ## Workflows
 ## Wireframes
 ## Prior art
