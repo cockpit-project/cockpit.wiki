@@ -1,5 +1,6 @@
 ## Notes
  * [Trello card](https://trello.com/c/PZPciouD)
+ * [Bugzilla bug](https://bugzilla.redhat.com/show_bug.cgi?id=1228349)
 
 ## Stories
  * As a sysadmin, I want to store my VM images on a NFS-share.
