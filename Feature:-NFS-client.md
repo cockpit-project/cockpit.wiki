@@ -4,7 +4,8 @@
 
 ## Stories
  * As a sysadmin, I want to reach my VMs that are on a storage server in a datacenter. They are shared over NFS.
- * As a sysadmin, I want to store shared files on a NFS-share.
+ * ...
+
 ## Workflows
 ## Wireframes
 ## Prior art
