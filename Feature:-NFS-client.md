@@ -3,8 +3,8 @@
  * [Bugzilla bug](https://bugzilla.redhat.com/show_bug.cgi?id=1228349)
 
 ## Stories
- * As a sysadmin, I want to store my VM images on a NFS-share.
- * As a sysadmin, I want to store files on a NFS-share.
+ * As a sysadmin, I want to reach my VMs that are on a storage server in a datacenter. They are shared over NFS.
+ * As a sysadmin, I want to store shared files on a NFS-share.
 ## Workflows
 ## Wireframes
 ## Prior art
