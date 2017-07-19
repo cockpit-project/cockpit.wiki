@@ -10,6 +10,7 @@
 * [Python](#pythonstyle) (only for testing, not a runtime or build dependency of Cockpit)
 
 <a name="cstyle"/>
+
 ## C style
 
 * [Gtk+ coding standards](https://github.com/GNOME/gtk/blob/master/docs/CODING-STYLE)
@@ -46,6 +47,7 @@ if (len > 2)
 ```
 
 <a name="jsstyle"/>
+
 ## JavaScript style
 
 * Private scopes are only necessary in code that is not bundled with webpack.
@@ -163,6 +165,7 @@ var panel = (
 
 
 <a name="cssstyle"/>
+
 ## CSS/HTML style
 * Use dashes instead of underscores in ids
 * Use namespaces for ids if writing code that is consumed as part of a larger whole.
@@ -181,6 +184,7 @@ var panel = (
 ```
 
 <a name="pythonstyle"/>
+
 ## Python style
 * [PEP 8](https://www.python.org/dev/peps/pep-0008/)
 
@@ -205,6 +209,7 @@ def run(self, proc, output=""):
 ```
 
 <a name="emacs"/>
+
 ## Emacs setup
 ```emacs
 (setq indent-tabs-mode nil)
