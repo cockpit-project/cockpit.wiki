@@ -4,7 +4,8 @@
 
 ## Stories
  * As a sysadmin, I want to reach my VMs that are on a storage server in a datacenter. They are shared over NFS.
- * ...
+ * As a sysadmin, I'm running a oVirt cluster, and I need to set the domain for oVirt manager to do it's thing.
+
 
 ## Workflows
 ## Wireframes
