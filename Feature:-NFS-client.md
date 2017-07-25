@@ -10,4 +10,6 @@
 ## Wireframes
 ## Prior art
  * https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Virtualization/3.5/html/Administration_Guide/sect-Preparing_and_Adding_NFS_Storage.html
+ * [Windows Server 2008](https://blogs.msdn.microsoft.com/sfu/2008/12/15/set-up-services-for-network-file-system-in-windows-server-2008/)
+ * [Synology](https://www.synology.com/_images/tutorials/Access_Shared_Folders_within_LAN_NFS_50/image12.png)
 ## Feedback
