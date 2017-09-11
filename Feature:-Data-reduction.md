@@ -22,6 +22,7 @@ Sarah logs in to Cockpit, there she selects the existing storage volume and turn
 ## Wireframes
 
 [![Mockup][data-reduction]][data-reduction]
+
 [data-reduction]: https://raw.githubusercontent.com/cockpit-project/cockpit-design/db118764157bc13c7e4d0f15987f58d0410bba80/storage/data-reduction.png
 
 
