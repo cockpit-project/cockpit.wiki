@@ -6,6 +6,7 @@ This section gives some background for who and why this feature exists.
  * Who is going to use this feature?
  * What is the higher level problem they are trying to solve?
  * What does their work enviorment and hardware setup look like?
+If you want to, you can make use of our [existing personas](https://github.com/cockpit-project/cockpit/wiki/Personas) for this.
 
 ## Workflows
 Based on the information in the stories, what is the Entire workflow the administrator needs to go through?
