@@ -27,3 +27,5 @@ Sarah logs in to Cockpit, there she selects the existing storage volume and turn
 
 
 ## Feedback
+
+- Do we need to specify logical _and_ physical size during creation? 
