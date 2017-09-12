@@ -58,7 +58,7 @@ Virtual Machines view
 ![Virtual Machines view](http://i.imgur.com/hKB3hKD.png)
 
 ## Feedback
-This area is reserved for comments on the design.
+I'm not sure the cockpit-machines link works. cockpit-machines only works with VMs running on that host. The VM may be running somewhere else. Also the UI may be running in a container in which case it won't have access to the nodes at all. It might be better just to stick to a generic link to cockpit on that node.
 
 [1]: http://kubevirt.io
 [2]: https://www.ovirt.org
