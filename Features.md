@@ -21,3 +21,4 @@ Feature pages currently being planned or code in progress. Cockpit does design d
 
  * [Add Cluster Node](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Add-cluster-node)
  * [Auth and Access Control](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-Accounts-access)
+ * [KubeVirt support enhancements](https://github.com/cockpit-project/cockpit/wiki/Feature:-Kubernetes:-KubeVirt-support-enhancements)
