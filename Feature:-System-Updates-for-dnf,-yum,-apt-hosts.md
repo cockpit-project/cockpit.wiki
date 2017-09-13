@@ -220,11 +220,12 @@ Enable automatic download of updates:
 apt-get install -y unattended-upgrades
 ```
 
-Enable automatic application of updates:
+Enable automatic application of updates and rebooting when necessary:
 
 ```sh
-echo 'APT::Periodic::Unattended-Upgrade 7;' > /etc/apt/apt.conf.d/51-enable-unattended-upgrades
+printf 'APT::Periodic::Unattended-Upgrade 7;\nUnattended-Upgrade::Automatic-Reboot-WithUsers "true";\n' > /etc/apt/apt.conf.d/51-enable-unattended-upgrades
 ```
+(See defaults in `/etc/apt/apt.conf.d/50unattended-upgrades`.)
 
 Check current status with:
 
