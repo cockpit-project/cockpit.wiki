@@ -59,6 +59,7 @@ Virtual Machines view
 
 ## Feedback
 I'm not sure the cockpit-machines link works. cockpit-machines only works with VMs running on that host. The VM may be running somewhere else. Also the UI may be running in a container in which case it won't have access to the nodes at all. It might be better just to stick to a generic link to cockpit on that node.
+* Yes, I agree - the link will probably not work. In general we should assume that cockpit is running in the "pod" mode where it is floating on a cluster, we should not work with the assumption that any host related cockpit pages are available locally or remote.
 
 [1]: http://kubevirt.io
 [2]: https://www.ovirt.org
