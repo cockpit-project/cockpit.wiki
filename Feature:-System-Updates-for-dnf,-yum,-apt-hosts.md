@@ -211,6 +211,8 @@ Only mode of operation is daily, as this uses `/etc/cron.daily/`. No unintrusive
 
 Defaults to applying all updates; can be restricted to security updates only with `update_cmd = security` in `etc/yum/yum-cron.conf`.
 
+There is no support or hook for doing automatic reboots after applying updates.
+
 
 #### apt:
 
