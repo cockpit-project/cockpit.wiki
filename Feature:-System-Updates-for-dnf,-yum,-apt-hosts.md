@@ -235,7 +235,7 @@ apt-config shell UnattendedUpgradeInterval APT::Periodic::Unattended-Upgrade
 
 Empty or `UnattendedUpgradeInterval='0'`: not enabled; when running the above command it will say `UnattendedUpgradeInterval='7'`
 
-Defaults to daily; weekly is supported by changing `UnattendedUpgradeInterval` as above.
+Defaults to daily; weekly is supported by changing `UnattendedUpgradeInterval` as above. More specific times can be set via drop-ins of `apt-daily-upgrade.timer`.
 
 Defaults to applying all updates; can be restricted to security updates only by setting the apt option `Unattended-Upgrade::Origins-Pattern { "label=Debian-Security" };` for Debian, or `Unattended-Upgrade::Allowed-Origins { "${distro_id} ${distro_codename}-security"; }` for Ubuntu. (*TODO:* The latter might work on Debian too, to be investigated).
 
