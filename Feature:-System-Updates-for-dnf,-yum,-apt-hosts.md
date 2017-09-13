@@ -186,14 +186,14 @@ Enable automatic download of updates:
 
 ```sh
 dnf install dnf-automatic
-systemctl enable --now dnf-automatic.timer
+systemctl enable --now dnf-automatic-install.timer
 ```
 
-Enable automatic application of updates by setting `apply_updates = yes` in `/etc/dnf/automatic.conf`. Parse the value to get the current mode.
-
-Defaults to daily; weekly is supported by creating a `dnf-automatic.timer.d` drop-in that overrides `OnUnitInactiveSec=7d`.
+Defaults to daily; weekly is supported by creating a `dnf-automatic.timer.d` drop-in that overrides `OnUnitInactiveSec=7d`. This can also be used to run the update at a more specific time.
 
 Defaults to applying all updates; can be restricted to security updates only with `upgrade_type = security` in `/etc/dnf/automatic.conf`.
+
+Has [no builtin support for automatic reboot](https://bugzilla.redhat.com/show_bug.cgi?id=1491190). This can be done with a systemd service unit drop-in that runs the reboot in an `ExecStartPost=` command.
 
 #### yum:
 
