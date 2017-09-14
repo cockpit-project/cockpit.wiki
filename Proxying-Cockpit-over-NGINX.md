@@ -59,3 +59,11 @@ ssl_certificate_key /path/to/key;
 [Here is How to generate our self signed SSL](https://help.github.com/enterprise/11.10.340/admin/articles/using-self-signed-ssl-certificates/)
 
 This would enable us to redirect to Cockpit via this proxy host.
+
+If you need to serve cockpit under a different URL (e.g. /my-custom-url), you need to define it in the /etc/cockpit/[cockpit.conf](http://cockpit-project.org/guide/latest/cockpit.conf.5.html) file
+
+```
+[WebService]
+AllowUnencrypted=true
+UrlRoot=/my-custom-url/
+```
