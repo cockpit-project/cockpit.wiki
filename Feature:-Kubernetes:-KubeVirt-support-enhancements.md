@@ -54,8 +54,18 @@ Professor
 
 
 ## Wireframes
-Virtual Machines view
+
+### Virtual Machines view
+
 ![Virtual Machines view](http://i.imgur.com/hKB3hKD.png)
+
+### Distinguishing KubeVirt related containers
+
+KubeVirt related containers marked (each container has at most one marker):
+![](https://i.imgur.com/mEgWaUg.png)
+
+Filtering of containers according to markers (filters are applied immediately):
+![](https://i.imgur.com/R26aGml.png)
 
 ## Feedback
 I'm not sure the cockpit-machines link works. cockpit-machines only works with VMs running on that host. The VM may be running somewhere else. Also the UI may be running in a container in which case it won't have access to the nodes at all. It might be better just to stick to a generic link to cockpit on that node.
