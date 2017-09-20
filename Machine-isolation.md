@@ -11,5 +11,3 @@ So my proposal is that in cockpit-ws we remove "ws: wss:" from the CSP policy fo
 3) We won't allow embedding of applications from secondary machines without going through the shell. Note that this currently seems to work but actually doesn't. For example loading http://localhost:9090/cockpit/@machine1/system/index.html#/ directly will load the html from machine1. But cockpit.js will still have default host as localhost and open channels for localhost instead of machine1. Exactly what we want to avoid.
 
 That leaves external channels. Best idea I came up with is to have a csrf token per host. The csrf token would need to match the 'host' value from the open message before allowing it to proceed. These tokens would need to be tracked in cockpitwebservice and we'd let the shell know about them with socket hints.
-
-The sandboxing here is still needed of course. But that combined with what I described above I think gives us the isolation we are after.
