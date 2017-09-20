@@ -1,6 +1,6 @@
 We have this pending pull request (https://github.com/cockpit-project/cockpit/pull/6260) that adds sandboxing to our iframes. This stops child iframes from being able to change stuff in the parent. However it doesn't actually stop html and js loaded from one server from being able to access stuff in another server. This probably becomes more important once we start allowing cockpit to load packages from containers, we wouldn't want those packages to be able to break out and access the host.
 
-The main issue I is see is that just sandboxing doesn't prevent one machine from establishing it's own websocket connection and running whatever it wanted on any other host.
+When channel requests are routed through the shell we can of course enforce that the "host" param matches the host that the html is loaded from. However that doesn't prevent one machine from establishing it's own websocket connection and running whatever it wanted on any other host.
 
 So my proposal is that in cockpit-ws we remove "ws: wss:" from the CSP policy for any html page served from a machine other than localhost. This forbids any html page served from a different host from making a websocket connection. This has a few implications.
 
@@ -12,4 +12,4 @@ So my proposal is that in cockpit-ws we remove "ws: wss:" from the CSP policy fo
 
 That leaves external channels. Best idea I came up with is to have a csrf token per host. The csrf token would need to match the 'host' value from the open message before allowing it to proceed. These tokens would need to be tracked in cockpitwebservice and we'd let the shell know about them with socket hints.
 
-The sandboxing here is still needed of course, we'll also need to add a little code to the shell to refuse any channel open with a non matching host. But that combined with what I described above I think gives us the isolation we are after.
+The sandboxing here is still needed of course. But that combined with what I described above I think gives us the isolation we are after.
