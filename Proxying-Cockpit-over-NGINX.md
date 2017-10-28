@@ -27,7 +27,7 @@ server {
         ssl_certificate_key /path/to/key;
 
     location / {
-        proxy_pass http://127.0.0.1:9090;
+        proxy_pass http://websocket;
         proxy_http_version 1.1;
         proxy_buffering off;
         proxy_set_header X-Real-IP  $remote_addr;
