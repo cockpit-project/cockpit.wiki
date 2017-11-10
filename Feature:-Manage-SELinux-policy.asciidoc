@@ -1,29 +1,27 @@
-== Notes
-
 == Stories
 
-*Phillip J Fry* is a junior sysadmin. He's pretty new at the job, and kind of exaggerated his sysadmin skills at the job interview. He has a lot to learn about the job still and usually gets assigned various tasks from his manager. His task is to change sshd to listed on port 2222 instead of 22 on a system with SELinux in enforcing mode.
+*Phillip J Fry* is a junior sysadmin.
+He's pretty new at the job and kind of exaggerated his sysadmin skills at the job interview.
+He has a lot to learn about the job still and usually gets assigned various tasks from his manager.
+His task is to configure apache server with these requirements:
 
-== Workflows
+* apache will provide a static website with files located in `/companywebsite`
+* apache will allow users to use `~/public_html` directories for their presentations
 
-*Phillip* logs in to the server with cockpit
+He found in the Fedora SELinux Uses and Administrators Guide that he needs to label `/companywebsite` directory with `httpd_sys_content_t` type and set `httpd_enable_homedirs` boolean to `on`.
 
-== Prior art
+*George Cucumber* is an experienced system administrator.
+He was assigned to a task to make available a Fedora system on a new powerful hardware for users to allow them some operations.
+But since users are not trusted, he needs to confine them so that they can't access the internet from the host.
+He read in Fedora SELinux Uses and Administrators Guide that users can be confined by SELinux using `guest_u` SELinux user.
 
-Command line utility `semanage` and `sepolicy gui`.
-
-== Wireframes
-
-== Feedback
-
-== Stories
-
-*Phillip J Fry* is a junior sysadmin. He's pretty new at the job, and kind of exaggerated his sysadmin skills at the job interview. He has a lot to learn about the job still and usually gets assigned various tasks from his manager. His task is to change  > sshd to listed on port 2222 instead of 22 on a system with SELinux in enforcing mode.
 
 
 == Workflows
 
-*Phillip* logs in to the server with cockpit, opens SELinux tab where he can add a port mapping.
+*Phillip* logs in to the server with cockpit.
+
+*George* logs in to the server with Cockpit.
 
 == Prior art
 
@@ -33,23 +31,37 @@ https://docs-old.fedoraproject.org/en-US/Fedora/25/html/SELinux_Users_and_Admini
 
 https://docs-old.fedoraproject.org/en-US/Fedora/25/html/SELinux_Users_and_Administrators_Guide/sect-Security-Enhanced_Linux-Confining_Users-Confining_Existing_Linux_Users_semanage_login.html[Confining Existing Linux Users: semanage login]
 
-All usecases have similar workflow like the one for setting port mapping bellow:
-
 === Command line utility `semanage`
 
-    ^_^ semanage port -l | grep ssh
-    ssh_port_t                     tcp      22
-    
-    ^_^ semanage port -a -t ssh_port_t -p tcp 2222
-    
-    ^_^ semanage port -l | grep ssh
-    ssh_port_t                     tcp      2222, 22
+*Phillip* would do these steps:
+
+    # semanage fcontext -a -t httpd_sys_content_t "/companywebsite(/.*)?"
+    # restorecon -R -v /companywebsite
+    restorecon reset /companywebsite context unconfined_u:object_r:default_t:s0->system_u:object_r:httpd_sys_content_t:s0
+    restorecon reset /companywebsite/index.html context unconfined_u:object_r:default_t:s0->system_u:object_r:httpd_sys_content_t:s0
+
+    # semanage boolean -l | grep httpd_enable_homedirs
+    httpd_enable_homedirs          (off  ,  off)  Allow httpd to read home directories
+    # semanage boolean -m --on httpd_enable_homedirs
+    # semanage boolean -l | grep httpd_enable_homedirs
+httpd_enable_homedirs          (on   ,   on)  Allow httpd to read home directories
+
+*George* would do these steps:
+
+    # semanage login -l
+    Login Name           SELinux User         MLS/MCS Range        Service
+    __default__          unconfined_u         s0-s0:c0.c1023       *
+    root                 unconfined_u         s0-s0:c0.c1023       *
+    # semanage login -m -s guest_u __default__
+    # semanage login -l
+    Login Name           SELinux User         MLS/MCS Range        Service
+    __default__          guest_u              s0                   *
+    root                 unconfined_u         s0-s0:c0.c1023       *
+
 
 === GUI utility `system-config-selinux`.
 
-Image: https://plautrba.fedorapeople.org/cockpit/Feature-Manage-SELinux-policy/system-config-selinux-port.png
-
-Image: https://plautrba.fedorapeople.org/cockpit/Feature-Manage-SELinux-policy/system-config-selinux-login.png
+image::system-config-selinux-port.png[system-config-selinux]
 
 == Wireframes
 
