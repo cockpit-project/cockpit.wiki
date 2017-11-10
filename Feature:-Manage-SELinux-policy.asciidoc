@@ -44,7 +44,7 @@ https://docs-old.fedoraproject.org/en-US/Fedora/25/html/SELinux_Users_and_Admini
     httpd_enable_homedirs          (off  ,  off)  Allow httpd to read home directories
     # semanage boolean -m --on httpd_enable_homedirs
     # semanage boolean -l | grep httpd_enable_homedirs
-httpd_enable_homedirs          (on   ,   on)  Allow httpd to read home directories
+    httpd_enable_homedirs          (on   ,   on)  Allow httpd to read home directories
 
 *George* would do these steps:
 
