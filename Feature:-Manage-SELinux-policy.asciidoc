@@ -20,6 +20,7 @@ He was assigned to a task to make available a Fedora system on a new powerful ha
 But since users are not trusted, he needs to confine them so that they can't access the internet from the host.
 He read in Fedora SELinux Uses and Administrators Guide that users can be confined by SELinux using `guest_u` SELinux user.
 
+*Paul* is an experienced system administrator in a bank and he wants to add SELinux support for a new functionality of a service which provides monitoring of bank transactions. The service is already confined by SELinux with the `bank_trans_t` process label and he needs to collect all AVC messages related to this new functionality. He can not switch the entire production system to SELinux permissive mode and he found in the Fedora SELinux Uses and Administrators Guide that he needs to run the `semanage permissive -a` command for the SELinux process label of the service.
 
 
 == Workflows
@@ -27,6 +28,8 @@ He read in Fedora SELinux Uses and Administrators Guide that users can be confin
 *Phillip* logs in to the server with cockpit.
 
 *George* logs in to the server with Cockpit.
+
+*Paul* logs in to the server with Cockpit.
 
 == Prior art
 
@@ -63,6 +66,10 @@ https://docs-old.fedoraproject.org/en-US/Fedora/25/html/SELinux_Users_and_Admini
     __default__          guest_u              s0                   *
     root                 unconfined_u         s0-s0:c0.c1023       *
 
+
+*Paul* would do these steps:
+
+    # semanage permissive -a bank_trans_t 
 
 === GUI utility `system-config-selinux`.
 
