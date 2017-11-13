@@ -61,7 +61,9 @@ https://docs-old.fedoraproject.org/en-US/Fedora/25/html/SELinux_Users_and_Admini
 
 === GUI utility `system-config-selinux`.
 
-image::system-config-selinux-port.png[system-config-selinux]
+https://plautrba.fedorapeople.org/cockpit/Feature-Manage-SELinux-policy/system-config-selinux-login.png[system-config-selinux User Mapping]
+
+https://plautrba.fedorapeople.org/cockpit/Feature-Manage-SELinux-policy/system-config-selinux-fcontext.png[system-config-selinux File Labeling]
 
 == Wireframes
 
