@@ -25,9 +25,11 @@ He read in Fedora SELinux Uses and Administrators Guide that users can be confin
 
 == Workflows
 
-*Phillip* logs in to the server with cockpit.
+*Phillip* logs in to the system with Cockpit. He navigates to the section where he can set the SELinux permissions. He sets /companywebsite to be accessible by httpd.
+He then edits /etc/httpd/conf/httpd.conf and sets the configuration parameters necessary. He then creates the public_html folder for each users and set the right permissions. 
+Once that is done he changes the SELinux boolean which allows web server to serve content out of home directories.
 
-*George* logs in to the server with Cockpit.
+*George* logs in to the system with Cockpit. He navigates to the section where he can set the SELinux permissions. There he changes all user accounts from unconfined_u to guest_u. Once it's done, he creates a test user and tries to ping google.com. It won't work, so he's successful. He logs out again.
 
 *Paul* logs in to the server with Cockpit.
 
