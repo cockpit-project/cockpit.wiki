@@ -148,6 +148,36 @@ There is [a formatted listing of firewalld services with ports cross-referenced 
 
 ## Mockups
 
+### Requirements
+
+Main screen:
+
+- Toggle firewall off/on
+- Current rules
+  - Incoming
+  - Outgoing (in stage 2?)
+  - Per-zone (in stage 2)
+  - Expandable items
+- Suggestions (with 1-click actions)
+  - Zones setup when more than 1 interface is detected (in stage 2)
+  - Ports used by apps, but blocked
+- Logs
+  - Highlight
+
+Services & ports dialog:
+
+- Services
+  - Add service(s)
+    - Filter
+    - List of services
+  - Custom
+    - Quick entry
+
+Zones dialog (in stage 2):
+
+- Show existing zones
+- Bind interface to active zones
+
 _**FIXME**: **TBD**_
 
 ## Future
