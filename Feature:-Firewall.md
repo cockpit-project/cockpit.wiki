@@ -144,6 +144,8 @@ The following packages (in Fedora 27) also include additional firewalld services
 
 > cockpit-ws, glusterfs-server, icecream, kdeconnectd, kimchi, munin-node, openvswitch-ovn-central, openvswitch-ovn-host, owfs-server, systemd-journal-remote, taskd, tcpcrypt
 
+There is [a formatted listing of firewalld services with ports cross-referenced from /etc/services available on the wiki](https://github.com/cockpit-project/cockpit/wiki/firewalld-services-info).
+
 ## Mockups
 
 _**FIXME**: **TBD**_
