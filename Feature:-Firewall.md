@@ -5,7 +5,7 @@ _Primary goal: **Make firewalls simple to set up and maintain**_
 Secondary goals:
 
 1.  Block incoming requests by default
-  - Cockpit requires port 22 (SSH) and also listens on port 9090, so we'll already have to start with rule exceptions. (I suppose they should not be able to be disabled?)
+    - Cockpit requires port 22 (SSH) and also listens on port 9090, so we'll already have to start with rule exceptions. (I suppose they should not be able to be disabled?)
 2.  Open ports with ease (as they're blocked by default)
 3.  Show an easy-to-understand overview of active firewall rules
 4.  Have different permissions on different network interfaces (simplified zones)
