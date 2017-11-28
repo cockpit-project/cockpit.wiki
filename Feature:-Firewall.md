@@ -146,11 +146,22 @@ The following packages (in Fedora 27) also include additional firewalld services
 
 There is [a formatted listing of firewalld services with ports cross-referenced from /etc/services available on the wiki](https://github.com/cockpit-project/cockpit/wiki/firewalld-services-info).
 
-## Mockups
+## Design requirements & mockups
 
-### Requirements
+### Networking page
 
-Main screen:
+- Firewall blurb should reside in the networking page
+- Toggle firewalld directly on the networking page
+  - easier to test if a networking issue is firewall related
+  - shortcut to disable firewalld if another firewall tool is to be used (ufw, iptables directly, etc.) 
+- 1-line firewall summary 
+  - should be clickable so full firewall rules can be edited
+  - at the top as a firewall can effectively disable all other networking settings
+  - just one line, to keep it vertically short (as it's at the top)
+
+[![](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall-networking-summary.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall-networking-summary.png)
+
+### Main firewall page
 
 - Toggle firewall off/on
 - Current rules
@@ -164,7 +175,7 @@ Main screen:
 - Logs
   - Highlight
 
-Services & ports dialog:
+### Services & ports dialog
 
 - Services
   - Add service(s)
@@ -173,12 +184,10 @@ Services & ports dialog:
   - Custom
     - Quick entry
 
-Zones dialog (in stage 2):
+### Zones dialog (in stage 2)
 
 - Show existing zones
 - Bind interface to active zones
-
-_**FIXME**: **TBD**_
 
 ## Future
 
