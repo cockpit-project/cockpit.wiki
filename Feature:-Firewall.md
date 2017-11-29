@@ -63,7 +63,7 @@ Kareem logs in to Cockpit to see if the services are running. Yep; there's the m
 
 His next step in debugging is to check out SELinux. Did Billie change that? There's nothing in the logs that would indicate an issue.
 
-Kareem then switches to the firewall page, sees a bunch of default firewall rules and even a few rules across zones (all previously set by Billie on the command line). He decides to test the firewall, to see if a port happens to be blocked. He toggles it off and everything works as expected (at least locally). He flips the switch back on, and he cannot contact the mail server. It is an issue with the firewall; Billie made a typo earlier in the day.
+Kareem then switches to the firewall page, sees a bunch of default firewall rules previously set by Billie on the command line. He decides to test the firewall, to see if a port happens to be blocked. He toggles it off and everything works as expected (at least locally). He flips the switch back on, and he cannot contact the mail server. It is an issue with the firewall; Billie made a typo earlier in the day.
 
 Kareem happens to notice, under all the firwall rules, that Cockpit is suggesting he unblock the SMTP port of the mail server. He allows it, and that fixes the problem.
 
@@ -99,23 +99,6 @@ When Fry signs into Cockpit, he sees there are no special rules — everything i
 
 Fry clicks a button to open the port and a new rule pops up. Stunned that it could be that easy, he checks his browser again, and a quick reload shows the server is actually working and can be reached.
 
-### Public server
-
-> **Summary**: Multiple zones, plus a way to easily add rules to each.
-
-Tina runs a simple website in the cloud. She runs multiple virtual machines that talk to one another; Apache and MariaDB need to talk to one another, and the reverse proxy server needs access to the outside world as well as the rest of the VMs.
-
-Tina visits Cockpit for each server. For the internal-only VMs, she sees that, by default, everything incoming is blocked. Since Cockpit saw the interfaces on the VMs had internal network IPs, it set up an internal network zone and bound it to the interfaces on each machine. Tina adds ports for each service from the suggestions, and they're now ready to use.
-
-The reverse proxy is a bit trickier. Since it has an internal-only interface as well as an interface that is assigned a public IP address, Cockpit made two zonesi (public and private) under the global rules. When adding the rules to allow ports, she specifies the zone instead of the default global rule. (This most likely looks like a combo button with additional options to add to the active zones.)
-
-### Lockdown
-
-> **Summary**: Restrict outgoing packets to services and/or IP ranges
-
-Jake wants to make sure the internal servers cannot access anything from the outside world except for a handful of APIs from remote servers (Web-based, tied to ports).
-
-_**FIXME**: **TBD**_
 
 ## Implementation: Firewalld
 
@@ -166,11 +149,8 @@ There is [a formatted listing of firewalld services with ports cross-referenced 
 - Toggle firewall off/on
 - Current rules
   - Incoming
-  - Outgoing (in stage 2?)
-  - Per-zone (in stage 2)
   - Expandable items
 - Suggestions (with 1-click actions)
-  - Zones setup when more than 1 interface is detected (in stage 2)
   - Ports used by apps, but blocked
 - Logs
   - Highlight
@@ -184,30 +164,10 @@ There is [a formatted listing of firewalld services with ports cross-referenced 
   - Custom
     - Quick entry
 
-### Zones dialog (in stage 2)
-
-- Show existing zones
-- Bind interface to active zones
-
 ## Future
 
-### Zones
+_[Some future ideas, including zones, are contained in a previous version](https://github.com/cockpit-project/cockpit/wiki/Feature:-Firewall/b516f76873bdcb38fea362fee5fbaa135803c1ea#design-requirements--mockups), as this document has been scaled back to better address the first version._
 
-Zones are more highly represented in the documentation pages, but lower in actual customer support tickets. This is probably due to it being a complex topic (more pages to explain) and a lot of people not using the feature on servers.
-
-(Zones mainly make sense when you have 2 physical network cards, with one going to the outside world and one accessing the internal network. It often does not make sense for machines exclusively behind the firewall or for those using public IPs, such as most cloud-based servers.)
-
-Considering zones-related issues are 4% of customer contact and it's a tricky concept to understand and design a UI for, we will keep zones in mind for future updates, but leave them out of the first pass implementation.
-
-### NAT (Network Address Translation)
-
-During the first pass, we'll concentrate on displaying the primary configuration and blocking ports.
-
-### Bot Blocking
-
-Many people use an ssh port blocker to allow themselves remote access to servers, but for security reasons, want to automatically block bots attempting access. `[fail2ban](https://www.fail2ban.org/wiki/index.php/Main_Page)` is a popular solution and [integrates with firewalld](https://fedoraproject.org/wiki/Fail2ban_with_FirewallD) (at least on Fedora, RHEL, and CentOS).
-
-If implemented, this would most likely be a far-future nice-to-have. It would be low priority compared to native firewalld features.
 
 ## Distribition details
 
@@ -240,7 +200,7 @@ Many different options exist; thankfully `firewalld` is among them.
 
 ## Prior art
 
-Most firewall tools are overly complex and have lots of widgets and tabs that simply expose each feature out of context. We can do better, especially since `firewalld` has the concept of services, which can be coupled with zones, so we don't have to expose everything at a low-level with ports.
+Most firewall tools are overly complex and have lots of widgets and tabs that simply expose each feature out of context. We can do better, especially since `firewalld` has the concept of services, so we don't have to expose everything at a low-level with ports.
 
 A selection of other firewall products:
 
