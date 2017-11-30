@@ -155,6 +155,8 @@ There is [a formatted listing of firewalld services with ports cross-referenced 
 - Logs
   - Highlight
 
+[![firewall page](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall.png)
+
 ### Services & ports dialog
 
 - Services
