@@ -164,6 +164,8 @@ There is [a formatted listing of firewalld services with ports cross-referenced 
   - Custom
     - Quick entry
 
+[![services dialog](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall-dialog-add-service.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall-dialog-add-service.png)
+
 ## Future
 
 _[Some future ideas, including zones, are contained in a previous version](https://github.com/cockpit-project/cockpit/wiki/Feature:-Firewall/b516f76873bdcb38fea362fee5fbaa135803c1ea#design-requirements--mockups), as this document has been scaled back to better address the first version._
