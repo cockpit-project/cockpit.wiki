@@ -1,6 +1,7 @@
 ## Notes
 
 - [Firewall integration issue on GitHub](https://github.com/cockpit-project/cockpit/issues/1094)
+- [Firewall pull request](https://github.com/cockpit-project/cockpit/pull/8032)
 
 ## Goals
 
