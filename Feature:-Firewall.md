@@ -1,3 +1,7 @@
+## Notes
+
+- [Firewall integration issue on GitHub](https://github.com/cockpit-project/cockpit/issues/1094)
+
 ## Goals
 
 _Primary goal: **Make firewalls simple to set up and maintain**_
