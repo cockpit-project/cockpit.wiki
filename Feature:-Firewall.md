@@ -134,6 +134,8 @@ The following packages (in Fedora 27) also include additional firewalld services
 
 There is [a formatted listing of firewalld services with ports cross-referenced from /etc/services available on the wiki](https://github.com/cockpit-project/cockpit/wiki/firewalld-services-info).
 
+It is also possible to [create custom services on the fly with firewalld](http://www.firewalld.org/documentation/howto/add-a-service.html#with-firewall-cmd), and [service creation is supported in the DBus API](http://www.firewalld.org/documentation/man-pages/firewalld.dbus.html#FirewallD1.config.service).
+
 ## Design requirements & mockups
 
 ### Networking page
@@ -162,16 +164,18 @@ There is [a formatted listing of firewalld services with ports cross-referenced 
 
 [![firewall page](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall.png)
 
-### Add services & ports dialog
+### Add services
 
 - Services
   - Add service(s)
     - Filter
     - List of services
   - Custom
-    - Quick entry
+    - Quick entry for ports
 
 [![services dialog](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall-dialog-add-service.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall-dialog-add-service.png)
+
+Adding ports creates a custom firewalld service in the background.
 
 ### Services (systemd) integration
 
