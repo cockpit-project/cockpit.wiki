@@ -162,7 +162,7 @@ There is [a formatted listing of firewalld services with ports cross-referenced 
 
 [![firewall page](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall.png)
 
-### Services & ports dialog
+### Add services & ports dialog
 
 - Services
   - Add service(s)
@@ -172,6 +172,12 @@ There is [a formatted listing of firewalld services with ports cross-referenced 
     - Quick entry
 
 [![services dialog](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall-dialog-add-service.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall-dialog-add-service.png)
+
+### Services (systemd) integration
+
+The services page lists the state of running services from systemd's point of view. It would be ideal to also show which are enabled but blocked, and provide a means to unblock it.
+
+Mockup **TBD**.
 
 ## Future
 
