@@ -138,6 +138,17 @@ It is also possible to [create custom services on the fly with firewalld](http:/
 
 ## Design requirements & mockups
 
+Cockpit's firewall page is designed to:
+
+- integrate into the network page
+- depend upon firewalld
+- make use of firewalld services
+  - custom ports will also be handled as a custom firewalld service (created in the background transparently by Cockpit)
+- (eventually) use zones
+  - subset for servers
+  - tied to interfaces
+  - for IP range restrictions as well
+
 ### Networking page
 
 - Firewall blurb should reside in the networking page
@@ -158,9 +169,11 @@ It is also possible to [create custom services on the fly with firewalld](http:/
   - Incoming
   - Expandable items
 - Suggestions (with 1-click actions)
-  - Ports used by apps, but blocked
+  - Based on ports used by apps, but blocked
+    - Try to match firewalld services first, otherwise fall back to single ports based on systemd or `/etc/services` information
+  - (eventually) other suggestions, like zones (based on network interfaces)
 - Logs
-  - Highlight
+  - Highlight firewall-specific network logs (as verbose firewall logs should not display by default on the network page)
 
 [![firewall page](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/firewall/firewall.png)
 
