@@ -2,6 +2,15 @@
 
 Display a consistent and immediately understandable visualization of memory usage, custom-tailored to how Linux manages memory.
 
+### Sub-goals
+
+1. Display (accurate) total amount of memory
+2. Show actively used memory in a clear manner
+3. Consider buffers/caches as part of available / free-to-use memory
+4. Implement warning/error states, when system is actually out of usable RAM
+5. Swap?
+   - _Should swap be part of the main memory graph or handled separately? An open question._
+
 ## Related issues
 
 ### Overview
