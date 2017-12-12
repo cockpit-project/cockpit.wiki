@@ -22,13 +22,13 @@ As it's really important to understand what's going on with system RAM before re
 - [How much RAM do I have?](https://github.com/cockpit-project/cockpit/issues/1838)
 - [machines: amount of RAM and how it's used is separate](https://github.com/cockpit-project/cockpit/issues/8052)
 
-### Containers
+### Containers (shelved for later)
 - [Container memory usage](https://github.com/cockpit-project/cockpit/issues/5065)
 - [No CPU, Memory Graphs on Kubernetes](https://github.com/cockpit-project/cockpit/issues/3270)
 - [Explicitly deal with containers without resource monitoring.](https://github.com/cockpit-project/cockpit/issues/391)
 - [Combined memory graph should turn red when the limit is approached.](https://github.com/cockpit-project/cockpit/issues/381)
 
-### Services
+### Services (future?)
 - [Resource graphs for all service tabs](https://github.com/cockpit-project/cockpit/issues/846)
 
 ### Semi-related
