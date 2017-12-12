@@ -11,6 +11,10 @@ Display a consistent and immediately understandable visualization of memory usag
 5. Swap?
    - _Should swap be part of the main memory graph or handled separately? An open question._
 
+## Reference
+
+As it's really important to understand what's going on with system RAM before reading the rest of the document, _please read "[Linux Ate My RAM](https://www.linuxatemyram.com/)"_ (which is a good not-too-techy explanation of how RAM on Linux works).
+
 ## Related issues
 
 ### Overview
@@ -87,6 +91,22 @@ While there are more data points here, and someone could mostly get an idea abou
 
 [**TBD**]
 
-## Reference
+## Relevant art
 
-- "[Linux Ate My RAM](https://www.linuxatemyram.com/)" 
+### htop
+
+![htop screenshot](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/htop.png)
+
+- htop shows memory in a simple bar graph
+- memory appears to be `used` + `buffers/cache`, which is somewhat close to (`total` - `available` vs `total`) but slightly misleading
+- swap, when enabled, is another percentage graph
+
+### GNOME System Monitor
+
+![GNOME System Monitor screenshot](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/gnome-system-monitor.png)
+
+- memory is a single line expressed in percentages; it appears to also use `used` + `buffers/cache`
+- memory also has a pie chart with detailed numbers to express the current used memory
+- swap is a secondary color in the line graph, also focused on percentage utilization
+- swap is another pie chart with details for current swap size
+
