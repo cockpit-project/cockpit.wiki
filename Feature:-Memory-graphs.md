@@ -38,7 +38,41 @@ Right now, Cockpit has multiple graphs of memory usage and:
 - None of the memory graphs are consistent
 - Memory graphs are wildly inaccurate, with regard to telling the story of how memory is being used
 
-[**TBD**: Insert screenshots]
+### Overview page
+
+The host overview page has a memory graph, but it bundles everything together, making it look like the machine is out of memory:
+ 
+![memory graph on the overview page](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/memory-graph-overview.png)
+
+It should either have multiple colors here or only show (`total` - `available`) versus `total` (which is approximately `used`, but not exactly). Available is the actual value people care about; it would be the negative space in the graph. 
+
+According to this graph, all my RAM is full and I can't do anything on this computer anymore. The computer has 20 gigs of RAM (but only 16+ show up).
+
+Example on the same computer, with values:
+
+|          |    total        | used     |   free    |  shared | buff/cache |  available|
+|---|---|---|---|---|---|---|
+|Mem:  |     19963184   |  6406912   | 2497116   |  1191004  |  11059156 |   12098144|
+|Mem (with -h): | 19G | 6.1G | 2.4G | 1.2G | 10G| 11G|
+
+> **Notes**: This is my work laptop with an integrated Intel video chip, which looks like it's stealing 1G RAM for itself. Also noteworthy: So much memory is being used for caching in browsers that do their own forms of caching on top of the system's own memory caching, thus inflating the used RAM and deflating the available a bit more than it otherwise would be. Browsers are basically their own operating systems, in a way.
+
+The graph in Cockpit currently seems to show `used` + `shared` + `buff/cache` versus `total`. This results having the appearance of having only *1.7G* free. However, if you look at available, there's clearly *11G* that can easily be used. That's a huge difference!
+
+Also, as total is 19G instead of 20, the graph only shows `16` and then some unspecified amount, which is... odd.
+
+### Detailed memory usage
+
+After clicking on the memory graph from the overview page, we see the following graph:
+
+![detail of the memory graph](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/memory-graph-detailed.png)
+
+While there are more data points here, and someone could mostly get an idea about what's happening, there are a few problems here as well:
+
+- It's not clear which part of the stacked graph is doing what, leading to false interpretations
+- The data points are even out of order on how they're used — `cached` is highlighted and first, and it doesn't _really_ matter
+- Out of all of these, `used` and `swap used` are the only values that really matter (and for different reasons)
+- The graph goes to `32.6 GiB` (oddly specific) out of `19G` of system RAM (remember that 1G is used for the integrated video chip on this computer)
 
 ## Design
 
