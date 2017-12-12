@@ -76,6 +76,15 @@ While there are more data points here, and someone could mostly get an idea abou
 
 ## Design
 
+### Suggestions
+
+- Place an emphasis on unavailable (`total` - `available`) memory versus `available`
+- Split out swap on its own (at least on the detailed page)
+- Possibly also split out the standard Linux values of `used`, `free`, `shared`, `buff/cache` — _but as these don't add up to 100% of the total, graphing them all together is problematic_
+- Show more information on the detailed page than just 1 chart
+
+### Mockups
+
 [**TBD**]
 
 ## Reference
