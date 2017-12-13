@@ -12,6 +12,6 @@
  * [Microsoft Server honolulu](http://www.pvsm.ru/images/2017/10/05/upravlyaem-Windows-Server-Core-s-pomoshyu-veb-interfeisa-Project-Honolulu-ot-Microsoft-21.jpg)
 
 ## Wireframes
-![mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/2dcca8634b4b0ec5f9ff7254b29cc6578fda0fcd/devices/devices.png)
+![mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/75393b12c2c1eb3c93e7e2cd896f235b39cd29fc/devices/devices.png)
 
 ## Feedback
