@@ -1,6 +1,6 @@
 Cockpit works on a **web socket combined with http/https** interface, Web Socket is used to deliver active content back and forth between client and server. But when a proxy sits in between, it needs to be configured likely.
 
-Will need to create a virtual host, give the virtual host a domain name, install TLS/SSL certificate and set up a reverse proxy. (adapted from [here](https://www.linuxbabe.com/cloud-storage/integrate-collabora-online-server-nextcloud-ubuntu-16-04)
+We will need to create a virtual host, give the virtual host a domain name, install TLS/SSL certificate and set up a reverse proxy. (instructions adapted from [here](https://www.linuxbabe.com/cloud-storage/integrate-collabora-online-server-nextcloud-ubuntu-16-04) and [here](https://stackoverflow.com/questions/27526281/websockets-and-apache-proxy-how-to-configure-mod-proxy-wstunnel))
 
 ## Set up Apache Virtual Host
 
@@ -8,7 +8,7 @@ Install Apache web server with the following command:
 
 `sudo apt install apache2`
 
-Run the following command to create an Apache virtual host file. Replace the domain name with your actual domain name for Collabora online server. Don’t forget to create an A record for this domain name.
+Run the following command to create an Apache virtual host file. Replace the domain name with your actual domain name for Cockpit. Don’t forget to create an A record for this domain name.
 
 `sudo nano /etc/apache2/sites-available/cockpit.your-domain.com.conf`
 
@@ -34,9 +34,9 @@ HTTPS helps us prevent man-in-the-middle attack and password sniffing. We can ob
 
 `sudo apt install letsencrypt python-letsencrypt-apache`
 
-Now issue the following command to obtain a free TLS/SSL certificate. Replace the red-colored text with your actual data.
+Now issue the following command to obtain a free TLS/SSL certificate. Replace the text with your actual data.
 
-`sudo letsencrypt --apache --agree-tos --email your-email-address -d cockpit.your-domain.com`
+`sudo letsencrypt --apache --agree-tos --email YOUR-EMAIL-ADDRESS -d COCKPIT.YOUR-DOMAIN.COM`
 
 You will be asked to choose easy or secure. It’s recommended to choose secure so that all http requests will be redirected to https.
 
@@ -48,7 +48,7 @@ Now copy the certificates information into the cockpit certificate folder using 
 
 `cat /etc/letsencrypt/live/cockpit.your-domain.com/privkey.pem >> /etc/cockpit/ws-certs.d/1-my-cert.cert`
 
-You will need to do this everytime the certifacte gets renewed (every 3 months).
+You will need to do this every time the certificate gets renewed (every 3 months).
 
 ## Set up Apache Reverse Proxy
 
@@ -73,7 +73,7 @@ Change this file so it looks like the following.
   ProxyPreserveHost On
   ProxyRequests Off
 
-  # allowing for upgrading to websockets
+  # allow for upgrading to websockets
   RewriteEngine On******
   RewriteCond %{HTTP:Upgrade} =websocket [NC]
   RewriteRule /(.*)           ws://127.0.0.1:9090/ [P,L]
