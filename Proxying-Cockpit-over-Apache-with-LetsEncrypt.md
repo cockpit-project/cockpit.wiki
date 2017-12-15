@@ -74,7 +74,7 @@ Change this file so it looks like the following.
   ProxyRequests Off
 
   # allow for upgrading to websockets
-  RewriteEngine On******
+  RewriteEngine On
   RewriteCond %{HTTP:Upgrade} =websocket [NC]
   RewriteRule /(.*)           ws://127.0.0.1:9090/ [P,L]
   RewriteCond %{HTTP:Upgrade} !=websocket [NC]
@@ -100,5 +100,9 @@ Origins = https://cockpit.your-domain.com http://127.0.0.1:9090
 ProtocolHeader = X-Forwarded-Proto
 AllowUnencrypted = true
 ```
+
+Restart cockpit
+
+`sudo systemctl restart cockpit.service`
 
 You can now log in to cockpit using your browser.
