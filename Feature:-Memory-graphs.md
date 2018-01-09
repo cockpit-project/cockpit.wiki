@@ -89,6 +89,10 @@ While there are more data points here, and someone could mostly get an idea abou
 
 ### Mockups
 
+#### Overview
+
+> _Coming soon._
+
 #### Details
 
 Sketch that shows 2 synchronized area graphs:
