@@ -89,7 +89,20 @@ While there are more data points here, and someone could mostly get an idea abou
 
 ### Mockups
 
-[**TBD**]
+#### Details
+
+Sketch that shows 2 synchronized area graphs:
+
+1. Swap (if applicable)
+2. Memory (stacked area graph)
+   1. total available is empty
+   2. "active" (calculated with: total -  available - buffcache)
+   3. buffers/cache
+   4. shared
+
+[![detailed memory sketch](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/memory/memory-and-swap-sketch.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/memory/memory-and-swap-sketch.png)
+
+> Please excuse the skew. I was experimenting with multiple concepts, and this was the one that worked best to explain memory in a way people expect. _The actual chart should not be skewed. Or sketchy._
 
 ## Relevant art
 
