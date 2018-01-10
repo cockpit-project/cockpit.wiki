@@ -107,6 +107,10 @@ Sketch that shows 2 synchronized area graphs in an "iceberg" layout:
 
 [![swap + ram details](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/memory/memory-details-extract.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/memory/memory-details-extract.png)
 
+> The colors in the chart have been selected from the PatternFly palette to indicate their function, to work together nicely for those who can see color, and to be clear with adequate contrast in all the forms of color blindness.
+
+_[**TBD**: List color palette here]_
+
 ## Relevant art
 
 ### htop
