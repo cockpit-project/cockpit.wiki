@@ -95,7 +95,7 @@ While there are more data points here, and someone could mostly get an idea abou
 
 #### Details
 
-Sketch that shows 2 synchronized area graphs:
+Sketch that shows 2 synchronized area graphs in an "iceberg" layout:
 
 1. Swap (if applicable)
 2. Memory (stacked area graph)
