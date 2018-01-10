@@ -8,8 +8,7 @@ Display a consistent and immediately understandable visualization of memory usag
 2. Show actively used memory in a clear manner
 3. Consider buffers/caches as part of available / free-to-use memory
 4. Implement warning/error states, when system is actually out of usable RAM
-5. Swap?
-   - _Should swap be part of the main memory graph or handled separately? An open question._
+5. Show swap and how it relates to memory
 
 ## Reference
 
@@ -99,14 +98,14 @@ Sketch that shows 2 synchronized area graphs in an "iceberg" layout:
 
 1. Swap (if applicable)
 2. Memory (stacked area graph)
-   1. total available is empty
-   2. "active" (calculated with: total -  available - buffcache)
-   3. buffers/cache
-   4. shared
+   1. available
+      1. "free" (available - cache)
+      2. cache (aka "buff/cache")
+   2. used
+      1. "active" (total - available - shared)
+      2. shared
 
-[![detailed memory sketch](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/memory/memory-and-swap-sketch.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/memory/memory-and-swap-sketch.png)
-
-> Please excuse the skew. I was experimenting with multiple concepts, and this was the one that worked best to explain memory in a way people expect. _The actual chart should not be skewed. Or sketchy._
+[![swap + ram details](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/memory/memory-details-extract.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/memory/memory-details-extract.png)
 
 ## Relevant art
 
