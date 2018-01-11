@@ -77,6 +77,10 @@ While there are more data points here, and someone could mostly get an idea abou
 - Out of all of these, `used` and `swap used` are the only values that really matter (and for different reasons)
 - The graph goes to `32.6 GiB` (oddly specific) out of `19G` of system RAM (remember that 1G is used for the integrated video chip on this computer)
 
+### Dashboard
+
+On the Dashboard page, multiple hosts may be shown. There's a line for memory ­— but what does it indicate? (It should show Available vs. Non-available (total - available).)
+
 ## Design
 
 ### Suggestions
@@ -87,10 +91,6 @@ While there are more data points here, and someone could mostly get an idea abou
 - Show more information on the detailed page than just 1 chart
 
 ### Mockups
-
-#### Overview
-
-> _Coming soon._
 
 #### Details
 
@@ -110,6 +110,12 @@ Sketch that shows 2 synchronized area graphs in an "iceberg" layout:
 > The colors in the chart have been selected from the PatternFly palette to indicate their function, to work together nicely for those who can see color, and to be clear with adequate contrast in all the forms of color blindness.
 
 _[**TBD**: List color palette here]_
+
+#### Overview
+
+The design for the memory graph on the host overview page should be constructed similarly to the memory details graph — except it should be simplified to show swap, available (calculated free and cache), and non-available (calculated used and shared).
+
+> _Mockup: Coming soon._
 
 ## Relevant art
 
