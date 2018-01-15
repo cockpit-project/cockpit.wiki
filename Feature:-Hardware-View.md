@@ -10,9 +10,9 @@ _**Note**: Assinging hardware to a VM has a completely different scope, use case
    1. What type of system is this? (Maker & Model #)
    2. What is the CPU and its clockspeed?
 2. Hardware upgrades
-   1. Add RAM
+   1. RAM
       - How much RAM is in use?
-      - What type of module is needed? (Based on currently used type.)
+      - What type of module is needed to add more RAM? (Based on currently used type.)
       - Are there free slots or will the RAM need replacing?
    2. Disks
       - What model of disk is in use?
