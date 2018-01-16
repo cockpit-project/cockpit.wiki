@@ -7,7 +7,7 @@ _**Note**: Assinging hardware to a VM has a completely different scope, use case
 ## Use cases
 
 1. System identification
-   1. What type of system is this? (Maker & Model #)
+   1. What type of system is this? (Make & Model #)
    2. What is the CPU and its clockspeed?
 2. Hardware upgrades
    1. RAM
