@@ -27,4 +27,4 @@ _**Note**: Assinging hardware to a VM has a completely different scope, use case
 
 This should be on the /system page, possibly a link behind "Hardware".
 
-_[**More TBD**]_
+[Current HTML mockups based on actual data](http://garrettlesage.com/cockpit-mockweb/hardware/).
