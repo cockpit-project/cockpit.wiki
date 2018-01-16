@@ -2,8 +2,6 @@
 
 Show a summary of the notable hardware of the currently connected system.
 
-_**Note**: Assinging hardware to a VM has a completely different scope, use case, location, and design. This is an independent piece of work._
-
 ## Use cases
 
 1. System identification
@@ -28,3 +26,17 @@ _**Note**: Assinging hardware to a VM has a completely different scope, use case
 This should be on the /system page, possibly a link behind "Hardware".
 
 [Current HTML mockups based on actual data](http://garrettlesage.com/cockpit-mockweb/hardware/).
+
+## Notes
+
+Assinging hardware to a VM has a completely different scope, use case, location, and design. This is an independent piece of work._
+
+### Source of data
+
+Grabbing the data from a system uses the `lshw` tool, called like so:
+
+```
+sudo lshw -sanitize -html > hardware-`hostname`.html
+```
+
+Then, pass the data into a script called [`devices2yaml.rb`](https://github.com/garrett/cockpit-mockweb/blob/master/devices2yaml.rb) located in the [`cockpit-mockweb` repo](https://github.com/garrett/cockpit-mockweb). It needs certain gems to run; checking out mockweb and running `bundle install` will set up dependencies. (Requires Ruby and Bundler.)
