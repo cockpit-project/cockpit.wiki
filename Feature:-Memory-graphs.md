@@ -133,6 +133,23 @@ Machine with swap available, currently swapping:
 
 - When a machine swaps, it indicates performance issues; swap is red as a warning
 
+### Overview graph
+
+Memory in the dashboard is a combination of multiple machines, so it needs to be deconstructed even more.
+
+[![mockup of memory graph in the dashboard](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/memory/memory-dashboard.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/memory/memory-dashboard.png)
+
+Each machine gets a color and they're shown together. This is pretty similar to what's already in Cockpit.
+
+Noteworthy changes (which are not really obvious in the mockup):
+
+- The maximum physical memory of the largest machine is shown as the topmost number on the y-axis.
+- The chart simply shows unavailable (total - available) in the machine color.
+- Cache is considered part of the available (empty area) space.
+- Shared is considered part of the used/unavailable space.
+
+This is pretty similar to the overview version of the graph. The main takeaway: Memory is calculated differently (graphing available vs. unavailable (total - available)).
+
 ## Relevant art
 
 ### htop
