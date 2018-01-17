@@ -111,11 +111,27 @@ Sketch that shows 2 synchronized area graphs in an "iceberg" layout:
 
 _[**TBD**: List color palette here]_
 
-#### Overview
+#### Overview page
 
 The design for the memory graph on the host overview page should be constructed similarly to the memory details graph — except it should be simplified to show swap, available (calculated free and cache), and non-available (calculated used and shared).
 
-> _Mockup: Coming soon._
+[![memory overview mockups](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/memory/memory-overview.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/memory/memory-overview.png)
+
+Machine with no swap:
+
+- The maximum physical memory is shown as the top number
+- The chart shows unavailable (total - available) in blue and available as empty space.
+- Cache is considered part of the available (empty area) space.
+- Shared is considered part of the used/unavailable space.
+
+Machine with swap available, not swapping: 
+
+- Swap area (no matter the actual size) is reduced to 1/6
+- Memory takes up the rest of 5/6
+
+Machine with swap available, currently swapping:
+
+- When a machine swaps, it indicates performance issues; swap is red as a warning
 
 ## Relevant art
 
