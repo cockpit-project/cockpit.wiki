@@ -82,3 +82,13 @@ https://plautrba.fedorapeople.org/cockpit/Feature-Manage-SELinux-policy/system-c
 == Wireframes
 
 == Feedback
+
+== Notes from Brno discussion about RHEL 8 scope ==
+
+ * Show/handle booleans: `semanage policy --list` shows available booleans; there exist 310 of them:
+  - Put mapping to service name into XML
+  - Move policy XML to package that is installed by default
+
+ * semanage export/import can transfer changes to a different machines; download/upload files or just show text dump and help reference for education and avoiding to break server by wholesale import?
+
+ * We don't do a general file browser with labelling
