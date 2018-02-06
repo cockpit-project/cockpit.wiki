@@ -17,7 +17,7 @@ The application looked familiar to all participants and they found the app to be
 * It is not clear how to unmount/edit the mounted folder. The checkbox is not intuitive. **(x4)** [Issue #8561](https://github.com/cockpit-project/cockpit/issues/8561)
 * The mount line/box is not clickable. **(x4)** [Issue #8562](https://github.com/cockpit-project/cockpit/issues/8562)
 * The 'Unable to unmount' dialog lacks some important information for users to make a decision. **(x4)** [Issue #8563](https://github.com/cockpit-project/cockpit/issues/8563)
-* No way to browse the domain address or to pick the mount path on the mount dialog (no directory or a dropdown menu) **(x3)**
+* No way to browse the domain address or to pick the mount path on the mount dialog (no directory or a dropdown menu) **(x3)** [Issue #8564](https://github.com/cockpit-project/cockpit/issues/8564)
 * The difference between unmount and trash icon was not so clear. **(x3)**
 * The content is not customizable to the user's need (lack of ability to move and hide items). **(x2)**
 * The field boxes for the folder path and the destination are not clearly labeled. The meaning of "Path on Server" and "Local mount point" are unclear. **(x2)**
