@@ -1,5 +1,5 @@
 * Software updates - summer 2017
-* NFS Client - January 2018 https://github.com/cockpit-project/cockpit/wiki/Usabilitytest-NFSclient
+* NFS Client - January 2018 https://github.com/cockpit-project/cockpit/wiki/Usability-test-NFSclient
 
 
 These are some tests that would be good to run in the future:
