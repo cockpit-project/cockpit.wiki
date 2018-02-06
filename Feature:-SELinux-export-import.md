@@ -5,26 +5,25 @@ Related to:
 - https://github.com/cockpit-project/cockpit/wiki/Feature:-Manage-SELinux-policy
 - https://github.com/cockpit-project/cockpit/wiki/Feature:-SELinux-Troubleshooting
 
-## Use cases
-
-1. Align SELinux rules across multiple machines (including full reset)
-2. Copy SELinux rules from one machine to another (while preserving existing SELinux rules)
-
 ## Stories & Workflows
 
 (These stories are continuations from [the SELinux Troubleshooting feature](https://github.com/cockpit-project/cockpit/wiki/Feature:-SELinux-Troubleshooting). It's SELinux, the sequel.)
 
-### Duplicate exact SELinux configuration
+### Duplicate exact SELinux configuration (full reset)
 
 **Robert Paulson** is a developer who was roped into also being a sysadmin at a small IT company with 20 employees. He previously set up a production website and his company now has the funds to buy a machine for staging. Instead of trying to manually struggle with SELinux again, he wants to set up the staging site to be an exact copy of production — including SELinux rules.
 
 Robert logs into Cockpit, navigates to the SELinux area in the production server, clicks the export button, saves the configuration file. He then switches to the freshly installed staging server in Cockpit, navigates to the SELinux area, clicks import, uploads the configuration file, checks the import summary, and imports the settings.
 
-### Copy specific SELinux rules to another machine
+### Copy specific SELinux rules to another machine (preserve existing rules)
 
 **Phillip J. Fry** leads a small IT at a moderately sized firm. He set up a local development server and wants to make it easy for other developers to do the same thing on their test systems.
 
-After setting up his local web server to allow access with SELinux through Cockpit, he exports his configuration file. He looks through the text configuration and deletes the non-relevant lines. Phillip then adds the file to his company's intranet with instructions for his colleagues about how to set up their own test web servers.
+After setting up his local web server to allow access with SELinux through Cockpit, he exports his configuration file. He manually edits the file to remove non-relevant SELinux configuration. Phillip then adds the file to his company's intranet with instructions for his colleagues about how to set up their own test web servers.
+
+**Kasie Calkin** is a colleague of Phillip's.
+
+Kasie follows Phillip's instructions on a secondary machine, but this machine is already doing other tasks. When importing the SELinux, she decides to _not_ wipe out existing SELinux rules so she double-checks to ensure "reset to defaults" is turned off.
 
 ## SELinux page
 
