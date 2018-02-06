@@ -1,6 +1,7 @@
 ## Notes
 
 Related to:
+
 - https://github.com/cockpit-project/cockpit/wiki/Feature:-Manage-SELinux-policy
 - https://github.com/cockpit-project/cockpit/wiki/Feature:-SELinux-Troubleshooting
 
