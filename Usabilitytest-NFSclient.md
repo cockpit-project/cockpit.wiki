@@ -11,7 +11,7 @@ Notes: Andreas Nilsson
 The overarching research goal was to identify usability issues and understand participants’  expectations as well as their pain points.
 
 Summary of the observed usability issues and their frequencies
-The application looked familiar to all participants and they found the app to be visually appealing (mean=4.5 /5); with good layout and good use of space. Yet, we were able to identify the following usability/ UI problems based on our observations:
+The application looked familiar to all participants and they found the app to be visually appealing **(mean=4.5 /5)**; with good layout and good use of space. Yet, we were able to identify the following usability/ UI problems based on our observations:
 
 * Even though the field box for 'Path on Server' is a drop down, it is not visible. **(x4)**
 * It is not clear how to unmount/edit the mounted folder. The checkbox is not intuitive. **(x4)**
