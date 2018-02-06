@@ -10,6 +10,7 @@ Feature pages currently being planned or code in progress. Cockpit does design d
  * [OpenConnect VPN Server](https://github.com/cockpit-project/cockpit/wiki/Feature:-Ocserv)
  * [Hardware Devices](https://github.com/cockpit-project/cockpit/wiki/Feature:-Hardware-Devices)
  * [Privileged Actions](https://github.com/cockpit-project/cockpit/wiki/Feature:-unlocking-privileged-operations)
+ * [System Updates for dnf, yum, apt hosts](https://github.com/cockpit-project/cockpit/wiki/Feature:-System-Updates-for-dnf,-yum,-apt-hosts)
 
 ### Atomic
 
