@@ -13,26 +13,26 @@ The overarching research goal was to identify usability issues and understand pa
 Summary of the observed usability issues and their frequencies
 The application looked familiar to all participants and they found the app to be visually appealing (mean=4.5 /5); with good layout and good use of space. Yet, we were able to identify the following usability/ UI problems based on our observations:
 
-* Even though the field box for 'Path on Server' is a drop down, it is not visible. (x4)
-* It is not clear how to unmount/edit the mounted folder. The checkbox is not intuitive. (x4)
-* The mount line/box is not clickable. (x4)
-* The 'Unable to unmount' dialog lacks some important information for users to make a decision. (x4)
-* No way to browse the domain address or to pick the mount path on the mount dialog (no directory or a dropdown menu) (x3)
-* The difference between unmount and trash icon was not so clear. (x3)
-* The content is not customizable to the user's need (lack of ability to move and hide items). (x2)
-* The field boxes for the folder path and the destination are not clearly labeled. The meaning of "Path on Server" and "Local mount point" are unclear. (x2)
-* The storage logs do not show the applied changes such as mount, edit and delete activities. (x2)
-* No information regarding the actions that need immediate attention such as warnings, alerts and updates on the main page. (x1)
-* Missing page title/breadcrumbs. (x1)
-* No scrollbar on the side of the page. (x1)
-* The line about mounted folder doesn't show if the folder is read-only. (x1)
-* The sidebar organization is a bit confusing (in case we have more than one server). (x1)
+* Even though the field box for 'Path on Server' is a drop down, it is not visible. **(x4)**
+* It is not clear how to unmount/edit the mounted folder. The checkbox is not intuitive. **(x4)**
+* The mount line/box is not clickable. **(x4)**
+* The 'Unable to unmount' dialog lacks some important information for users to make a decision. **(x4)**
+* No way to browse the domain address or to pick the mount path on the mount dialog (no directory or a dropdown menu) **(x3)**
+* The difference between unmount and trash icon was not so clear. **(x3)**
+* The content is not customizable to the user's need (lack of ability to move and hide items). **(x2)**
+* The field boxes for the folder path and the destination are not clearly labeled. The meaning of "Path on Server" and "Local mount point" are unclear. **(x2)**
+* The storage logs do not show the applied changes such as mount, edit and delete activities. **(x2)**
+* No information regarding the actions that need immediate attention such as warnings, alerts and updates on the main page. **(x1)**
+* Missing page title/breadcrumbs. **(x1)**
+* No scrollbar on the side of the page. **(x1)**
+* The line about mounted folder doesn't show if the folder is read-only. **(x1)**
+* The sidebar organization is a bit confusing (in case we have more than one server). **(x1)**
 
 Additionally, the following statements received the lowest ratings as compared to the rest of SUS (System Usability Scale; an industry usability scale standard) questions:
 
-* I think that I would like to use Cockpit frequently. (2.75/ 4)
-* I would imagine that most people would be able to use Cockpit very quickly. (2.75/ 4)
-* I feel very confident using Cockpit. (2.5/ 4)
+* I think that I would like to use Cockpit frequently. **(2.75/ 4)**
+* I would imagine that most people would be able to use Cockpit very quickly. **(2.75/ 4)**
+* I feel very confident using Cockpit. **(2.5/ 4)**
 
 The total SUS rating with 4 participants was at the 77 percentile, which a good rating as compared to industry average. 
 
