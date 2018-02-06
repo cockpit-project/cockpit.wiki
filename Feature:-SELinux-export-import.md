@@ -57,7 +57,7 @@ The output should be a text formatted forced download and the filename should be
 
 As the file is plain text, it could be inspected and also manually edited before being imported into another machine.
 
-[![export and import butons mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/selinux-troubleshooting/selinux-import_export.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/selinux-troubleshooting/selinux-import_export.png)
+[![export and import butons mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/selinux-troubleshooting/selinux-export.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/selinux-troubleshooting/selinux-export.png)
 
 The dialog is system-provided. In this case, it's what Firefox provides to download a text file.
 
