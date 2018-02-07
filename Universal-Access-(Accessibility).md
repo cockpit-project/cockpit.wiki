@@ -10,36 +10,46 @@ Terms:
 - [MDN Accessibility overview](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_accessibility)
 - [WebAIM](https://webaim.org/)
 - Section 508
-	- HTML checklist:
-		- [HHS section 508 checklist](https://www.hhs.gov/web/section-508/making-files-accessible/checklist/html/index.html)
-		- [WebAIM section 508 checklist](https://webaim.org/standards/508/checklist)
-	- [Section508.gov Accessibility improvement](https://section508.gov/content/build/website-accessibility-improvement)
-	- [Development Methodology for Section 508 Compliance](https://www.nasa.gov/accessibility/section508/508-files/trainingRes/256985main_Web_Application_Methodology.pdf) (pdf)
+  - HTML checklist:
+    - [HHS section 508 checklist](https://www.hhs.gov/web/section-508/making-files-accessible/checklist/html/index.html)
+    - [WebAIM section 508 checklist](https://webaim.org/standards/508/checklist)
+    - [Section508.gov Accessibility improvement](https://section508.gov/content/build/website-accessibility-improvement)
+  - [Development Methodology for Section 508 Compliance](https://www.nasa.gov/accessibility/section508/508-files/trainingRes/256985main_Web_Application_Methodology.pdf) (pdf)
 - [Testing accessibility with real people](https://medium.theuxblog.com/danger-testing-accessibility-with-real-people-4515f72db648)
 - [Simply Accessible articles](https://simplyaccessible.com/articles/)
 
 ### Specific
 
+#### HTML-related
+
 - [Tabindex](https://webaim.org/techniques/keyboard/tabindex)
-	- summary: use 0 or -1, but nothing higher
+  - summary: use 0 or -1, but nothing higher
 - Skip link
 - [Landmarks: HTML5 vs. ARIA](https://dequeuniversity.com/assets/html/jquery-summit/html5/slides/landmarks.html)
 - [AIRA tabs (danger!)](https://simplyaccessible.com/article/danger-aria-tabs/)
 
-- Integration into the testing framework
-	- aXe: https://www.axe-core.org/
-	- Accessibility Developer Tools: https://github.com/GoogleChrome/accessibility-developer-tools
-- Browser add-ons
-	- aXe Extension: https://addons.mozilla.org/en-US/firefox/addon/axe-devtools/
-	- WAVE (WebAIM): https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool/
-	- Tota11y: Accessibility toolkit: https://addons.mozilla.org/en-US/firefox/addon/tota11y-accessibility-toolkit/
-		- Based on Tota11y by Khan Academy: https://khan.github.io/tota11y/
-- Desktop screen reader: Orca, included in GNOME
-	- `speech-dispatcher-flite` adds a better voice for Orca (which is used once it's selected)
-	- `orca -s` lets you configure Orca, including the voice used
-- Screen reader for the Web (on Linux)
-	- Epiphany (GNOME-Web) can use Orca
-	- Chrome has a plugin called [ChromeVox](https://chrome.google.com/webstore/detail/chromevox/kgejglhpjiefppelpmljglcjbhoiplfn?hl=en)
+#### Testing framework
+
+- aXe: https://www.axe-core.org/
+- Accessibility Developer Tools: https://github.com/GoogleChrome/accessibility-developer-tools
+
+#### Browser add-ons
+
+- aXe Extension: https://addons.mozilla.org/en-US/firefox/addon/axe-devtools/
+- WAVE (WebAIM): https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool/
+- Tota11y: Accessibility toolkit: https://addons.mozilla.org/en-US/firefox/addon/tota11y-accessibility-toolkit/
+  - Based on Tota11y by Khan Academy: https://khan.github.io/tota11y/
+
+#### Desktop screen reader
+
+- Orca is included in GNOME
+  - `speech-dispatcher-flite` adds a better voice for Orca (which is used once it's selected)
+  - `orca -s` lets you configure Orca, including the voice used
+
+#### Web screen reader
+
+- Epiphany (GNOME-Web) can use Orca
+- Chrome has a plugin called [ChromeVox](https://chrome.google.com/webstore/detail/chromevox/kgejglhpjiefppelpmljglcjbhoiplfn?hl=en)
 
 ## A quick guide to ChromeVox
 
