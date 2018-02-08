@@ -31,6 +31,10 @@ Terms:
   - Articles
     - [Landmarks: HTML5 vs. ARIA](https://dequeuniversity.com/assets/html/jquery-summit/html5/slides/landmarks.html)
     - [AIRA tabs (danger!)](https://simplyaccessible.com/article/danger-aria-tabs/)
+    - [Don’t Use ARIA Menu Roles for Site Nav](http://adrianroselli.com/2017/10/dont-use-aria-menu-roles-for-site-nav.html)
+      - "A properly-coded web page navigation menu needs no ARIA. Once you add ARIA, however, you have put yourself on the hook to handle some complex interactions."
+      - "Somehow many developers have come to the conclusion that a web page is inaccessible unless it uses ARIA. This is a combination of patterns that do not use semantic HTML, a misunderstanding of ARIA, and not having practical experience with assistive technology."
+      - "Tutorials often get it wrong, such as the always useless W3 Schools in its Bootstrap documentation. Not that Bootstrap is off the hook, given that its 2.x documentation recommended menu roles and I still see that code copy-pasted into projects today."
 
 #### Testing framework
 
