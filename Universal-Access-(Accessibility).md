@@ -25,8 +25,12 @@ Terms:
 - [Tabindex](https://webaim.org/techniques/keyboard/tabindex)
   - summary: use 0 or -1, but nothing higher
 - Skip link
-- [Landmarks: HTML5 vs. ARIA](https://dequeuniversity.com/assets/html/jquery-summit/html5/slides/landmarks.html)
-- [AIRA tabs (danger!)](https://simplyaccessible.com/article/danger-aria-tabs/)
+- ARIA (Accessible Rich Internet Applications)
+  - [ARIA @ MDN](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA)
+  - [Landmarks](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html)
+  - Articles
+    - [Landmarks: HTML5 vs. ARIA](https://dequeuniversity.com/assets/html/jquery-summit/html5/slides/landmarks.html)
+    - [AIRA tabs (danger!)](https://simplyaccessible.com/article/danger-aria-tabs/)
 
 #### Testing framework
 
