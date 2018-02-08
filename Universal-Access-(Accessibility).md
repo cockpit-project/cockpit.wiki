@@ -27,6 +27,9 @@ Terms:
 - Skip link
 - ARIA (Accessible Rich Internet Applications)
   - [ARIA @ MDN](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA)
+  - [WAI-ARIA Authoring Practices 1.1](https://www.w3.org/TR/wai-aria-practices-1.1/)
+    - [Editor's Draft (more recent WIP version of the above)](https://w3c.github.io/aria-practices/)
+    - First rule of ARIA club is [to not use ARIA, unless there's no other way](https://www.w3.org/TR/using-aria/#rule1) (that is: if there's a semantic element that provides the feature, use that instead — it's much prefered and simpler than marking up everything with ARIA)
   - [Landmarks](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html)
   - Articles
     - [Landmarks: HTML5 vs. ARIA](https://dequeuniversity.com/assets/html/jquery-summit/html5/slides/landmarks.html)
