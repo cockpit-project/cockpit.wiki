@@ -9,6 +9,7 @@ Terms:
 
 - [MDN Accessibility overview](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_accessibility)
 - [WebAIM](https://webaim.org/)
+- [The A11Y Project](https://a11yproject.com/): A community-driven effort to make web accessibility easier.
 - [Section 508](https://www.hhs.gov/web/section-508/)
   - HTML checklist:
     - [HHS section 508 checklist](https://www.hhs.gov/web/section-508/making-files-accessible/checklist/html/index.html)
