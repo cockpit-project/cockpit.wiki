@@ -18,6 +18,7 @@ Terms:
   - [Development Methodology for Section 508 Compliance](https://www.nasa.gov/accessibility/section508/508-files/trainingRes/256985main_Web_Application_Methodology.pdf) (pdf)
 - [Testing accessibility with real people](https://medium.theuxblog.com/danger-testing-accessibility-with-real-people-4515f72db648)
 - [Simply Accessible articles](https://simplyaccessible.com/articles/)
+- [Screen reader reliability tests @ PowerMapper](https://www.powermapper.com/tests/screen-readers/)
 
 ### Specific
 
