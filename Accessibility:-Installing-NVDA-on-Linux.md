@@ -27,9 +27,9 @@ _**Note**: If you have a Windows installation on another computer (or VM), you c
 
 	_alternatively, to skip step 1 & 2, you can run `gnome-boxes filename.vmdk` and GNOME Boxes will show its import dialog_
 
-5. Fix audio (related to [GNOME-Boxes issue #78](https://gitlab.gnome.org/GNOME/gnome-boxes/issues/78))
+5. Fix audio (related to [GNOME-Boxes issue #78](https://gitlab.gnome.org/GNOME/gnome-boxes/issues/78) — this will be fixed in Fedora 28 and higher)
 	1. Shutdown Windows
-	2. run
+	2. Run a command to change the soundcard from ac97 (unsupported in Windows 7+) to ich6 (supported in modern versions of Windows) — this requires `libvirt-client` to be installed:
 		```sh
 		EDITOR="sed -ie 's/ac97/ich6/'" virsh edit boxes-unknown
 		```
