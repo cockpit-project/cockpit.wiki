@@ -1,5 +1,7 @@
 [← Back to Cockpit Universal Access (Accessibility)](https://github.com/cockpit-project/cockpit/wiki/Universal-Access-(Accessibility))
 
+---
+
 [ChromeVox is an extension for Chrome](https://chrome.google.com/webstore/detail/chromevox/kgejglhpjiefppelpmljglcjbhoiplfn?hl=en), made available directly by Google. The extension has one of the nicest sounding voices on Linux for screen reading, as it uses the Google voices you're possibly familiar with on Android devices. While it's not one of the most common screen readers, it should help to give you the general feel of what using a screen reader is like, and help to show problem areas on websites and webapps.
 
 ChromeVox's default action key is `shift`+`alt`. All commands require usage of this key combo. (It can be changed if you prefer another shortcut.)
