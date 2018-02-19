@@ -8,20 +8,25 @@ _**Note**: If you have a Windows installation on another computer (or VM), you c
 
 # Instructions
 
-1. Download Windows testing VM from https://modern.ie/
-	- specific page is https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
+1. Download Windows testing VM from [Modern.IE](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/)
+
 	1. select virtual machine:
 		- Edge on Windows 10 "`MSEdge on Win10 (x64) Stable`" is a 9 GiB download
 		- IE11 on Windows 7 is nearly half the size @ 4.9 GiB, but you won't have Edge and the selection of voices won't be as good — if you download this instead, I _strongly_ recommend installing Firefox for a better NVDA experience
 	2. select platform: VMware
 	3. Click Download .ZIP
+
 2. Extract .ZIP file
+
 3. Run GNOME Boxes
+
 4. Import VMDK
 	1. navigate to extracted ZIP
 	2. select VMDK file
 	3. wait (get a coffee or tea; this takes a few minutes)
-	- _alternatively, to skip step 1 & 2, you can run `gnome-boxes filename.vmdk` and GNOME Boxes will show its import dialog_
+
+	_alternatively, to skip step 1 & 2, you can run `gnome-boxes filename.vmdk` and GNOME Boxes will show its import dialog_
+
 5. Fix audio (related to [GNOME-Boxes issue #78](https://gitlab.gnome.org/GNOME/gnome-boxes/issues/78))
 	1. Shutdown Windows
 	2. run
@@ -29,13 +34,19 @@ _**Note**: If you have a Windows installation on another computer (or VM), you c
 		EDITOR="sed -ie 's/ac97/ich6/'" virsh edit boxes-unknown
 		```
 	3. Start Windows again
-	- _**Note**: Your VM might be called something different. Check `virsh vol-list gnome-boxes` to see if it's `boxes-unknown` or something else._
-	- _Alternatively, you can use a USB sound card with Windows. This will have better performance and you won't need to run the `virsh` command above._
+
+	_**Note**: Your VM might be called something different. Check `virsh vol-list gnome-boxes` to see if it's `boxes-unknown` or something else._
+
+	_Alternatively, you can use a USB sound card with Windows. This will have better performance and you won't need to run the `virsh` command above._
+
 6. Download NVDA from https://www.nvaccess.org/download/ (you can search for "nvaccess")
 	- It's fine to download the old version. It's not that old and it lets you skip the form.
 	- For a newer version, you can _skip donation_, use a bogus email address, and unceck the _keep me up to date_ option. (However, I'd suggest just downloading the old version.)
+
 7. Install & run NVDA
+
 8. Perform [optional steps below](#optional)
+
 9. Take a snapshot.
 	1. In GNOME-Boxes, select the menu icon in the top-right of the window
 	2. Choose "properties"
