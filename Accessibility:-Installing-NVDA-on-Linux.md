@@ -1,5 +1,7 @@
 NVDA is Free Software for screen reading that runs on Windows and is currently the most commonly used screen reader. You can install NVDA on Windows in GNOME-Boxes on Linux for no cost, which helps a lot to check Cockpit (and other web apps / web pages) in a screen reader.
 
+_**Note**: If you have a Windows installation on another computer (or VM), you can simply [download & install NVDA](https://www.nvaccess.org/download/) & [perform the optional steps below](#optional)._
+
 # Instructions
 
 1. Download Windows testing VM from https://modern.ie/
@@ -29,8 +31,8 @@ NVDA is Free Software for screen reading that runs on Windows and is currently t
 	- It's fine to download the old version. It's not that old and it lets you skip the form.
 	- For a newer version, you can _skip donation_, use a bogus email address, and unceck the _keep me up to date_ option. (However, I'd suggest just downloading the old version.)
 7. Install & run NVDA
-9. Perform [optional steps below](#optional)
-10. Take a snapshot.
+8. Perform [optional steps below](#optional)
+9. Take a snapshot.
 	1. In GNOME-Boxes, select the menu icon in the top-right of the window
 	2. Choose "properties"
 	3. Visit the "Snapshots" tab
