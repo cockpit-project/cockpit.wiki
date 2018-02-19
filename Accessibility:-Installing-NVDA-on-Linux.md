@@ -8,7 +8,7 @@ _**Note**: If you have a Windows installation on another computer (or VM), you c
 	- specific page is https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
 	1. select virtual machine:
 		- Edge on Windows 10 "`MSEdge on Win10 (x64) Stable`" is a 9 GiB download
-		- IE11 on Windows 7 is about half the size, but you won't have Edge — if you download this instead, I _strongly_ recommend installing Firefox for a better NVDA experience
+		- IE11 on Windows 7 is nearly half the size @ 4.9 GiB, but you won't have Edge and the selection of voices won't be as good — if you download this instead, I _strongly_ recommend installing Firefox for a better NVDA experience
 	2. select platform: VMware
 	3. Click Download .ZIP
 2. Extract .ZIP file
