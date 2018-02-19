@@ -8,7 +8,7 @@ Terms:
 ## Cockpit-related accessibility documents
 
 - [Installing NVDA on Linux](https://github.com/cockpit-project/cockpit/wiki/Accessibility:-Installing-NVDA-on-Linux)
-- [ChromeVox HowTo](https://github.com/cockpit-project/cockpit/wiki/Accessibility:-ChromeVox-HowTo)
+- [ChromeVox HowTo](https://github.com/cockpit-project/cockpit/wiki/Accessibility:-ChromeVox-HowTo) (easier to install & set up on Linux — but, caution: it's not what our users will be using)
 
 ## Resources
 
