@@ -7,7 +7,7 @@ Terms:
 
 ## Cockpit-related accessibility documents
 
-- (Installing NVDA on Linux)[https://github.com/cockpit-project/cockpit/wiki/Accessibility:-Installing-NVDA-on-Linux]
+- [Installing NVDA on Linux](https://github.com/cockpit-project/cockpit/wiki/Accessibility:-Installing-NVDA-on-Linux)
 
 ## Resources
 
