@@ -5,6 +5,10 @@ Terms:
 - **Inclusive design**: designing to covere the needs for everyone, keeping in mind any special situational, temporary, or permament accomodations
   - [Microsoft has an amazing document (PDF)](https://download.microsoft.com/download/B/0/D/B0D4BF87-09CE-4417-8F28-D60703D672ED/INCLUSIVE_TOOLKIT_MANUAL_FINAL.pdf) on this exact topic.
 
+## Cockpit-related accessibility documents
+
+- (Installing NVDA on Linux)[https://github.com/cockpit-project/cockpit/wiki/Accessibility:-Installing-NVDA-on-Linux]
+
 ## Resources
 
 - [MDN Accessibility overview](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_accessibility)
