@@ -1,3 +1,5 @@
+[← Back to Cockpit Universal Access (Accessibility)](https://github.com/cockpit-project/cockpit/wiki/Universal-Access-(Accessibility))
+
 NVDA is Free Software for screen reading that runs on Windows and is currently the most commonly used screen reader. You can install NVDA on Windows in GNOME-Boxes on Linux for no cost, which helps a lot to check Cockpit (and other web apps / web pages) in a screen reader.
 
 _**Note**: If you have a Windows installation on another computer (or VM), you can simply [download & install NVDA](https://www.nvaccess.org/download/) & [perform the optional steps below](#optional)._
