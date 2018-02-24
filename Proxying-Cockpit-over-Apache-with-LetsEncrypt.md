@@ -54,7 +54,7 @@ You will need to do this every time the certificate gets renewed (every 3 months
 
 To be able to proxy traffic using Apache, run the following commands to enable each of these Apache modules.
 
-`sudo a2enmod proxy proxy_wstunnel proxy_http ssl`
+`sudo a2enmod proxy proxy_wstunnel proxy_http ssl rewrite`
 
 Then run the following command to edit the new virtual host file created by Let’s Encrypt (certbot) client.
 
