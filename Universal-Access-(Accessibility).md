@@ -12,17 +12,37 @@ Terms:
 
 ## Resources
 
+### Introduction
+
+- [Accessibility Fundamentals with Rob Dodson](https://www.youtube.com/watch?v=z8xUCzToff8) (video)
 - [MDN Accessibility overview](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_accessibility)
-- [WebAIM](https://webaim.org/)
-- [The A11Y Project](https://a11yproject.com/): A community-driven effort to make web accessibility easier.
-- [Section 508](https://www.hhs.gov/web/section-508/)
-  - HTML checklist:
-    - [HHS section 508 checklist](https://www.hhs.gov/web/section-508/making-files-accessible/checklist/html/index.html)
-    - [WebAIM section 508 checklist](https://webaim.org/standards/508/checklist)
-    - [Section508.gov Accessibility improvement](https://section508.gov/content/build/website-accessibility-improvement)
-  - [Development Methodology for Section 508 Compliance](https://www.nasa.gov/accessibility/section508/508-files/trainingRes/256985main_Web_Application_Methodology.pdf) (pdf)
-- [Testing accessibility with real people](https://medium.theuxblog.com/danger-testing-accessibility-with-real-people-4515f72db648)
+- ["Accessibility is hard" intro @ ALLY Project](https://a11yproject.com/about)
+
+### Documentation
+
+- [ARIA Authoring Practices](https://www.w3.org/TR/wai-aria-practices-1.1/): A "cheat-sheet" reference to make sure widgets (both built-in and custom-made) are accessible.
+
+### Articles
+
 - [Simply Accessible articles](https://simplyaccessible.com/articles/)
+
+### Organizations 
+
+- [The A11Y Project](https://a11yproject.com/): A community-driven effort to make web accessibility easier
+- [WebAIM](https://webaim.org/): Non-profit to help make the web more accessible
+
+### Section 508
+[Section 508](https://www.hhs.gov/web/section-508/) is law in the USA, to ensure everyone can use something.
+
+- HTML checklist:
+  - [HHS section 508 checklist](https://www.hhs.gov/web/section-508/making-files-accessible/checklist/html/index.html)
+  - [WebAIM section 508 checklist](https://webaim.org/standards/508/checklist)
+  - [Section508.gov Accessibility improvement](https://section508.gov/content/build/website-accessibility-improvement)
+- [Development Methodology for Section 508 Compliance](https://www.nasa.gov/accessibility/section508/508-files/trainingRes/256985main_Web_Application_Methodology.pdf) (pdf)
+
+### Testing 
+
+- [Testing accessibility with real people](https://medium.theuxblog.com/danger-testing-accessibility-with-real-people-4515f72db648)
 - [Screen reader reliability tests @ PowerMapper](https://www.powermapper.com/tests/screen-readers/)
 
 ### Specific
@@ -34,9 +54,7 @@ Terms:
 - Skip link
 - ARIA (Accessible Rich Internet Applications)
   - [ARIA @ MDN](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA)
-  - [WAI-ARIA Authoring Practices 1.1](https://www.w3.org/TR/wai-aria-practices-1.1/)
-    - [Editor's Draft (more recent WIP version of the above)](https://w3c.github.io/aria-practices/)
-    - First rule of ARIA club is [to not use ARIA, unless there's no other way](https://www.w3.org/TR/using-aria/#rule1) (that is: if there's a semantic element that provides the feature, use that instead — it's much prefered and simpler than marking up everything with ARIA)
+  - "First rule of ARIA club" is [to not use ARIA, unless there's no other way](https://www.w3.org/TR/using-aria/#rule1) (that is: if there's a semantic element that provides the feature, use that instead — it's much prefered and simpler than marking up everything with ARIA)
   - [Landmarks](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html)
   - Articles
     - [Landmarks: HTML5 vs. ARIA](https://dequeuniversity.com/assets/html/jquery-summit/html5/slides/landmarks.html)
