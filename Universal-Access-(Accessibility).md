@@ -45,9 +45,7 @@ Terms:
 - [Testing accessibility with real people](https://medium.theuxblog.com/danger-testing-accessibility-with-real-people-4515f72db648)
 - [Screen reader reliability tests @ PowerMapper](https://www.powermapper.com/tests/screen-readers/)
 
-### Specific
-
-#### HTML-related
+### HTML-specific resources
 
 - [Tabindex](https://webaim.org/techniques/keyboard/tabindex)
   - summary: use 0 or -1, but nothing higher
