@@ -94,7 +94,7 @@ Everything that live metrics has, plus:
 - Adjust "zoom" level
   - graphs could indicate 10 minutes, 1 hour, 12 hours, 1 day, 1 week, 1 month
 - Replay history in a given time range
-  - sped up (real-time would probablyhttps://flathub.org/repo/appstream/org.blender.Blender.flatpakref be too slow in most cases)
+  - sped up (real-time would probably be too slow in most cases)
   - scrubbing (moving back and forth in a timeline like an audio editor)
 - Show average/mean, min, max values of performance (CPU load, memory usage, disk IO, etc.) over a given timeframe
 - Summarize differences between different timeframes
