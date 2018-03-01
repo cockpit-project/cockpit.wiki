@@ -6,7 +6,7 @@ Through its plugin architecture, PCP records data not just about host informatio
 
 PCP is used for both live and historical data.
 
-# Use cases
+# Using PCP in Cockpit
 
 ## Use PCP for viewing data in Cockpit
 
