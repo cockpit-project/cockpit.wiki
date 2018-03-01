@@ -8,7 +8,7 @@ PCP is used for both live and historical data.
 
 # Using PCP in Cockpit
 
-## Use PCP for viewing data in Cockpit
+## View performance metrics of one host
 
 Without PCP, Cockpit only displays while it is running. When PCP is installed, statistics may be pulled from before Cockpit has been signed into.
 
@@ -33,35 +33,41 @@ Examples:
 
 Timeframe for these warnings should probably be between the past 24 hours to past week.
 
-### PCP dashboard
+### Detailed performance data
 
 View simple PCP-based stats from current machine. We're not going to go into the ultra-configurable route like Grafana. (If people want that, Grafana exists and can be used in parallel.)
 
 This would probably replace the separate CPU/Memory/Storage views.
 
-## Install PCP for usage with another tool
+It could be filterable to certain processes, containers, network interfaces, etc.
 
-PCP is useful not just for Cockpit, but for other tools.
+## Install PCP
 
-- Should PCP be installable via the "Applications" section as well as through the upcoming PackageKit lib?
+- Installation for usage within Cockpit would probably be done through the upcoming PackageKit library.
+- As PCP is useful not just for Cockpit, but for other tools, we could consider adding it to the "Applications" section.
 
-## Combined statistics from multiple machines that use PCP
+## Combined statistics from multiple hosts
 
-Simply combing all the data from multiple machines gets noisy. It should be possible to show exceptional events from various servers here as well, similar to the host-specific view.
+Simply combing all the data from multiple machines gets noisy.
 
-# New Concepts
+- Show exceptional events from various servers here as well, similar to the host-specific view.
+- Indicate from a group of machines which one is (or has been) acting differently.
 
-In addition to modifying our charts, we might want to consider:
+# New features for Cockpit metrics
 
+In addition to modifying our charts, we may want to consider the following more advanced features:
+
+- Auto-installation of PCP (manually triggered by a suggestion somewhere in the UI)
 - Review past 24 hours (week too?) in a sped-up playback
 - Show exceptional data (spikes and the times of spikes)
+- Filtering by process, container, network interface, etc.
 - Instead of customization, have different modes of charts in tabs? (Example: Flip between representations of CPUs.)
 
 # What can you do with PCP?
 
 Performance Co-Pilot can do a lot. It's highly modular and configurable.
 
-We'll want to carefully pick some of these (seemingly common) tasks without going too overboard.
+We'll want to carefully pick some of these (seemingly common) tasks without going too overboard. The following lists are from various tasks that can be accomplished through using PCP from the command line or within an existing interface.
 
 ## Live metrics
 
