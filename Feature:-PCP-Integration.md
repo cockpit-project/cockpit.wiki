@@ -20,7 +20,7 @@ However, there are a few issues currently:
 
 ### Time
 
-Graphs in Cockpit extend to the past 5 minutes, and this works with and without PCP.
+Graphs in Cockpit extend to the past 5 minutes (this works with and without PCP installed).
 
 PCP would let us look for specific historical events as well. We might want to consider checking the past 24 hours for problem activities.
 
@@ -56,6 +56,56 @@ In addition to modifying our charts, we might want to consider:
 - Review past 24 hours (week too?) in a sped-up playback
 - Show exceptional data (spikes and the times of spikes)
 - Instead of customization, have different modes of charts in tabs? (Example: Flip between representations of CPUs.)
+
+# What can you do with PCP?
+
+Performance Co-Pilot can do a lot. It's highly modular and configurable.
+
+We'll want to carefully pick some of these (seemingly common) tasks without going too overboard.
+
+## Live metrics
+
+- Display enabled performance metrics
+  - with short descriptions
+  - give detailed information about each performance metric and current values
+- Monitor metrics on a host
+  - disk write operations per partition
+  - CPU load
+  - memory usage
+  - disk write operations
+- Show process creation rate and unavailable versus available memory
+- Monitor metrics from multiple hosts
+- Compare metrics to help understand what happens on a system at a given time
+  - example: swap happens, IO spikes, CPU load increases, network traffic goes down
+- Display running processes in a given time window
+
+## Historical metrics
+
+Everything that live metrics has, plus:
+
+- View host over a given time period (with the correct timezone)
+  - Translate timezone to another timezone (ex: viewing a server in Europe in US/Eastern time)
+- Adjust "zoom" level
+  - graphs could indicate 10 minutes, 1 hour, 12 hours, 1 day, 1 week, 1 month
+- Replay history in a given time range
+  - sped up (real-time would probablyhttps://flathub.org/repo/appstream/org.blender.Blender.flatpakref be too slow in most cases)
+  - scrubbing (moving back and forth in a timeline like an audio editor)
+- Show average/mean, min, max values of performance (CPU load, memory usage, disk IO, etc.) over a given timeframe
+- Summarize differences between different timeframes
+  - example: easily determine "Monday mornings have heaver load than Sunday evenings"
+
+## Filtered views (applies to live and historical)
+
+- Process-specific view filters
+  - process ID
+  - process name
+- Network interface(s) filters
+- Container-specific views
+  - cgroup accounting
+    - disk IO: IOPs/bytes, service / wait time, aggregate / per device
+    - CPU accounting: per-cgroup processer usage, aggregate CPU usage
+    - memory: mapped anon pages, page cache, writeback, swap, active/inactive
+  - namespaces: show content & processes that differ inside versus outside of a container
 
 # Recommendations
 
