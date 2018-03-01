@@ -122,3 +122,6 @@ Everything that live metrics has, plus:
   - Also make it easy to install PCP when it isn't available
 - Main graphs should have a quick overview of recent data
 - Secondary page should have more in-depth information
+  - Possibly special views including filtering, containers, etc.
+  - Consider adding playback mode
+  - Add summary highlights
