@@ -69,6 +69,7 @@ ARIA stands for _Accessible Rich Internet Applications_.
 
 ### React
 
+- [React documentation: Accessibility](https://reactjs.org/docs/accessibility.html)
 - [Creating accessible React apps](https://medium.com/@svinkle/creating-accessible-react-apps-38dc1c2775cf)
 - [Getting Started with Web Accessibility in React](https://blog.usejournal.com/getting-started-with-web-accessibility-in-react-9e591fdb0d52)
 
