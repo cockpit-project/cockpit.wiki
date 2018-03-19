@@ -25,5 +25,6 @@ An overview of things currently in design can be found [here](Design).
 
 ### Further reading
  * [Create plugins for the user interface](http://stef.thewalter.net/creating-plugins-for-the-cockpit-user-interface.html)
+ * [Starter Kit - the turn-key template for your own pages](http://cockpit-project.org/blog/cockpit-starter-kit.html)
  * [Use DBUS from javascript in Cockpit](http://stef.thewalter.net/using-dbus-from-javascript-in-cockpit.html)
  * [Protocol for web access to system APIs](http://stef.thewalter.net/protocol-for-web-access-to-system-apis.html)
