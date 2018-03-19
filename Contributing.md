@@ -3,7 +3,7 @@ Cockpit is a meritocracy: prove you are reliable and you'll earn commit privileg
 
 Work currently in progress and bugs are in the [issue tracker](https://github.com/cockpit-project/cockpit/issues). There is no separate bug tracker, so use this liberally for bugs, feature requests and proposed changes. Modify the project in your own fork and issue a pull request once you want other developers to take a look at what you have done and discuss the proposed changes.
 
-In order to avoid duplicate work, it is advisable to show others what you are working on. You can do this on [irc, the mailing list and trello](About#contact-developers--stay-up-to-date) or by discussing issues in their respective github thread. If an issue has a developer assigned, you may wish to check with that developer to see if they are already working on the issue.
+In order to avoid duplicate work, it is advisable to show others what you are working on. You can do this on [irc or the mailing list](About#contact-developers--stay-up-to-date) or by discussing issues in their respective github thread. If an issue has a developer assigned, you may wish to check with that developer to see if they are already working on the issue.
 
 ### Getting Started
  * Guide: [Set up a system and start hacking](https://github.com/cockpit-project/cockpit/blob/master/HACKING.md)
