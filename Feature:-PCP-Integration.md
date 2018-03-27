@@ -42,7 +42,7 @@ Lucy van Pelt is a system admin who has been using Cockpit for the past several 
 
 ## Mockups
 
-
+[**Coming soon**]
 
 # Prior art
 
