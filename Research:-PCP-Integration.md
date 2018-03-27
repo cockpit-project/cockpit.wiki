@@ -1,3 +1,5 @@
+Related: [PCP feature page](https://github.com/cockpit-project/cockpit/wiki/Feature:-PCP-Integration)
+
 # Intro
 
 PCP, short for "[Performance Co-Pilot](http://pcp.io/)", is a system performance and analysis framework. It collects performance-related statistics from multiple hosts and operating systems, including popular Linux distributions, UNIX variants, Windows, and macOS.
