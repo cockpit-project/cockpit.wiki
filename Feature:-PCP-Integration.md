@@ -1,4 +1,4 @@
-This is a follow-up from [the PCP research](Research:-PCP-Integration).
+This is a follow-up from [the PCP research](https://github.com/cockpit-project/cockpit/wiki/Research:-PCP-Integration).
 
 # Stories
 
