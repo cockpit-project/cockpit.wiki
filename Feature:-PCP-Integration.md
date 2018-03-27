@@ -25,7 +25,9 @@ Charlie remounts the NFS share, restarts Apache, and contacts the customer.
 
 Lucy van Pelt is a system admin who has been using Cockpit for the past several months at work. She signed in to Cockpit to create a new account for a co-worker.
 
+After signing in, she notices the Samba service has been using a bunch of CPU for the past 6 hours.
 
+Using Cockpit, she's able to restart the offending Samba service and continue creating her co-worker's account.
 
 # Design
 
