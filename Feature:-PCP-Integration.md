@@ -58,7 +58,9 @@ Lucy van Pelt is a system admin who has been using Cockpit for the past several 
 
 ### GNOME System Monitor
 
-![gnome-system-monitor](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/gnome-system-monitor.png)
+|||
+|---|---|
+|Processes|![gnome-system-monitor](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/gnome-system-monitor.png)|
 
 ### Usage
 
@@ -69,14 +71,14 @@ Lucy van Pelt is a system admin who has been using Cockpit for the past several 
 
 ## Windows
 
-![windows-resource-monitor](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-resource-monitor.png)
-![windows-resource-monitor-ram](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-resource-monitor-ram.png)
-![windows-system-information-network](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-system-information-network.png)
-![windows-system-information](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-system-information.png)
-![windows-task-manager-app-history](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-task-manager-app-history.png)
-![windows-task-manager-details](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-task-manager-details.png)
-![windows-task-manager-performance](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-task-manager-performance.png)
-![windows-task-manager-services](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-task-manager-services.png)
+|||||
+|---|---|---|---|
+|Resource Monitor|![windows-resource-monitor](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-resource-monitor.png)|![windows-resource-monitor-ram](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-resource-monitor-ram.png)|
+|System Information <br> (Net & IO)|![windows-system-information-network](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-system-information-network.png)|![windows-system-information](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-system-information.png)|
+|Task Manager <br> Services & Details|![windows-task-manager-services](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-task-manager-services.png)|![windows-task-manager-details](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-task-manager-details.png)
+|Task Manager <br> Apps|![windows-task-manager-app-history](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-task-manager-app-history.png)|
+|Task Manager <br> Perf|![windows-task-manager-performance](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/relevant-art/windows-task-manager-performance.png)|
+
 
 ## OS X / macOS
 
