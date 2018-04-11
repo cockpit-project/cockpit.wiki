@@ -1,5 +1,24 @@
 This is a follow-up from [the PCP research](https://github.com/cockpit-project/cockpit/wiki/Research:-PCP-Integration).
 
+# Goals
+
+1. Report overall health based on metrics & heuristics
+2. Visualize resources
+3. Show resource hogs
+4. Provide high-level review of recent historical metrics
+5. Install & enable metrics collection (with PCP)
+6. Simple "notifications" of common issues based on predefined rulesets (in-page, while visiting the machine in Cockpit)
+
+## Possible future goals
+
+1. Notifications sent via email or SMS (using existing tooling; nothing custom in Cockpit)
+2. Notifications via browser push mechanism
+
+## Non-goals
+
+1. Customizable dashboard
+2. Detailed metrics view
+
 # Stories
 
 ## Troubleshooting a problematic process
@@ -30,25 +49,6 @@ After signing in, she notices the Samba service has been using a bunch of CPU fo
 Using Cockpit, she's able to restart the offending Samba service and continue creating her co-worker's account.
 
 # Design
-
-## Goals
-
-1. Report overall health based on metrics & heuristics
-2. Visualize resources
-3. Show resource hogs
-4. Provide high-level review of recent historical metrics
-5. Install & enable metrics collection (with PCP)
-6. Simple "notifications" of common issues based on predefined rulesets (in-page, while visiting the machine in Cockpit)
-
-## Possible future goals
-
-1. Notifications sent via email or SMS (using existing tooling; nothing custom in Cockpit)
-2. Notifications via browser push mechanism
-
-## Non-goals
-
-1. Customizable dashboard
-2. Detailed metrics view
 
 ## Mockups
 
