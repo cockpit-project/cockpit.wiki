@@ -50,10 +50,6 @@ Using Cockpit, she's able to restart the offending Samba service and continue cr
 
 # Design
 
-## Mockups
-
-[**Work in Progress**]
-
 ## Challenges
 
 - Having a bunch of graphs may be useful for gauging overall system performance, but it's difficult to correlate various aspects of the system and tie that to system processes.
