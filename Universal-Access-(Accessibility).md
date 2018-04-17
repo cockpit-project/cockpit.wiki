@@ -92,6 +92,9 @@ ARIA stands for _Accessible Rich Internet Applications_.
 - WAVE (WebAIM): https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool/
 - Tota11y: Accessibility toolkit: https://addons.mozilla.org/en-US/firefox/addon/tota11y-accessibility-toolkit/
   - Based on Tota11y by Khan Academy: https://khan.github.io/tota11y/
+- a11y.css: https://ffoodd.github.io/a11y.css/
+  - There's a bookmarklet on the page, letting you run it like an add-on (sort of), instead of adding it on the dev site. Be sure to select "English", click "Generate", and then drag and drop the "Grab your bookmarklet" to your bookmarks (or bookmarks bar).
+
 
 ### Desktop screen reader
 
