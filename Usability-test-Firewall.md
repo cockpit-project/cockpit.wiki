@@ -1,15 +1,26 @@
 **Method**
 
- * Test item: Cockpit Firewall page
- * Method: Moderated remote usability test via Bluejeans ~ 1 hour
- * Participants: 3 internal Red Hat IT admins, 3 external
+ * Test item: Cockpit - Firewall 
+ * Method: Moderated remote usability test via BlueJeans ~ 1 hour
+ * 6 Participants: 4 internals and 2 externals (5 novices, 1 expert)
  * Moderator: Sara Chizari
  * Notes: Andreas Nilsson
 
 **Research Goal**
-To find issues with administering the local firewall on a Fedora system
+
+The overarching research goal was to identify usability issues with the Firewall section and understand participants’ expectations as well as their pain points.
+
+# Recommendations
+
+ * Consider adding more columns on the Allowed Services table to show more information such whether the service is live/active and also if the rule is for the sending traffic or receiving traffic.
+ * Considering allowing user to sort and filter the Allowed Services table.
+ * Consider allowing user to create custom firewall rules.
+ * Consider allowing deactivating/disabling firewall rules.
+ * Consider asking user if they are sure they want to add and/or delete a service.
+ * Consider showing a “loading state” for the pages that need some time to load.
 
 **Summary of the observed usability issues and their frequencies**
+
  * Not clear if the allowed services are unidirectional or bidirectional. **(3x)**
  * Not clear if the firewall is allowing sending traffic or receiving traffic from the rules listed on the page. **(3x)**
  * The system doesn't allow deactivating/ disabling the firewall rules. **(3x)**
@@ -49,13 +60,25 @@ To find issues with administering the local firewall on a Fedora system
  * (Observation - Networking page) The distinction between Firewall link and 5 Active Rules is not clear. **(1x)**
  * Network logs doesn't reflect the changes to the firewall rules. **(1x)**
 
+# Task overview
+Legend:
+- Participant had difficulty (based on observation)
++ Participant had no difficulty (based on observation)
+
+**(+-++-+) Task 1: Navigate to where you can see the status of the firewall.**
+(66% passed, ease: 4.8/5, 13 observed issues)
+
+**(++++++) Task 2: Identify allowed services**
+(100% passed, ease: 4.7/ 5, 8 observed issues)
+
+**(+-++++) Task 3: Allow the httpd service to send traffic through the firewall**
+(83% passed, ease: 4.8/ 5, 11 observed issues)
+
+**(++++++) Task 4: Stop allowing the IMAP service to send traffic through the firewall**
+(100% passed, ease: 4.7/ 5, 4 observed issues)
 
 
 # Set up:
 * Check out [PR 8032](https://github.com/cockpit-project/cockpit/pull/8032)
 * ./bots/image-customize -s [firewall-usabilitytest.sh](https://andreasn.portknox.net/s/SefFA5sw4XDBb8W) fedora-27
 * vm-run fedora-27 --network
-
-# Participants
-
-# Results
