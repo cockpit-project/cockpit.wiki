@@ -26,7 +26,7 @@ The overarching research goal was to identify usability issues with the Firewall
  * The Add Services function doesn't allow adding custom services (i.e. a service that doesn't exist already). **(3x)** [issue #9048](https://github.com/cockpit-project/cockpit/issues/9048)
  * Not clear if adding a service will also activates the service. Participants assumed adding a service using Add Services dialog doesn't start the service, it only lets the service through the firewall. **(3x)**
  * Wanted the system to ask for reassurance before allowing a service. **(3x)**
- * Wanted a clear feedback from the system that the service is added and whether it is active/live. **(3x)**
+ * Wanted a clear feedback from the system that the service is added and whether it is active/live. **(3x)** [issue #9054](https://github.com/cockpit-project/cockpit/issues/9054)
  * Wanted the system to ask for reassurance before deleting a service. **(3x)**
  * (Observation) Wanted to validate/confirm firewall changes/requests in Logs. **(3x)**
  * (Observation - Firewall page) There is a mismatch between the terminology used and the function of 'Add Services' on Firewall page. The 'Add service' dialog allows adding 'ports' without providing any feedback on whether the associated service is live or active. **(3x)**
