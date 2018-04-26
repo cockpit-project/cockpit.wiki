@@ -17,7 +17,7 @@ The overarching research goal was to identify usability issues with the Firewall
  * Consider allowing user to create custom firewall rules.  [issue #9048](https://github.com/cockpit-project/cockpit/issues/9048)
  * Consider allowing deactivating/disabling firewall rules. [issue #9053](https://github.com/cockpit-project/cockpit/issues/9053)
  * Consider asking user if they are sure they want to add and/or delete a service.
- * Consider showing a “loading state” for the pages that need some time to load.
+ * Consider showing a “loading state” for the pages that need some time to load. [issue #9055](https://github.com/cockpit-project/cockpit/issues/9055)
 
 **Summary of the observed usability issues and their frequencies**
 
