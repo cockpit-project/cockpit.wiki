@@ -21,8 +21,7 @@ The overarching research goal was to identify usability issues with the Firewall
 
 **Summary of the observed usability issues and their frequencies**
 
- * Not clear if the allowed services are unidirectional or bidirectional. **(3x)**
- * Not clear if the firewall is allowing sending traffic or receiving traffic from the rules listed on the page. **(3x)**
+ * Not clear if the allowed services are unidirectional or bidirectional. Not clear if the firewall is allowing sending traffic or receiving traffic from the rules listed on the page.  **(3x)** [issue #9047](https://github.com/cockpit-project/cockpit/issues/9047)
  * The system doesn't allow deactivating/ disabling the firewall rules. **(3x)**
  * The Add Services function doesn't allow adding custom services (i.e. a service that doesn't exist already). **(3x)**
  * Not clear if adding a service will also activates the service. Participants assumed adding a service using Add Services dialog doesn't start the service, it only lets the service through the firewall. **(3x)**
