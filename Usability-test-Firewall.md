@@ -15,7 +15,7 @@ The overarching research goal was to identify usability issues with the Firewall
  * Consider adding more columns on the Allowed Services table to show more information such whether the service is live/active and also if the rule is for the sending traffic or receiving traffic.
  * Considering allowing user to sort and filter the Allowed Services table.
  * Consider allowing user to create custom firewall rules.
- * Consider allowing deactivating/disabling firewall rules.
+ * Consider allowing deactivating/disabling firewall rules. [issue #9053](https://github.com/cockpit-project/cockpit/issues/9053)
  * Consider asking user if they are sure they want to add and/or delete a service.
  * Consider showing a “loading state” for the pages that need some time to load.
 
