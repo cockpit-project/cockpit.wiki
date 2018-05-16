@@ -2,12 +2,15 @@ This is a follow-up from [the PCP research](https://github.com/cockpit-project/c
 
 # Goals
 
-1. Report overall health based on metrics & heuristics
-2. Visualize resources
-3. Show resource hogs
-4. Provide high-level review of recent historical metrics
-5. Install & enable metrics collection (with PCP)
-6. Simple "notifications" of common issues based on predefined rulesets (in-page, while visiting the machine in Cockpit)
+1. Install & enable metrics collection (with PCP)
+2. Show overall health
+   - based on metrics & heuristics
+   - simple "notifications" of common issues based on predefined rulesets (in-page, while visiting the machine in Cockpit)
+   - provide quick-fixes
+   - explain fixes when a quick-fix is not possible (quick summary; link for more details)
+3. Visualize resource usage
+   - show current resource hogs
+   - provide high-level review of recent historical metrics
 
 ## Possible future goals
 
