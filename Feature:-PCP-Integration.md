@@ -24,7 +24,7 @@ This is a follow-up from [the PCP research](https://github.com/cockpit-project/c
 
 # Stories
 
-## Troubleshooting a problematic process
+## Current issue: Troubleshooting a problematic process
 
 Charlie Brown is a PHP developer at a Blockhead Industries, an all-in-one web company that helps businesses set up & maintain sites. Some customers have custom PHP code running and others use WordPress. In addition, all customers have access to several tools, such as phpMySQL and phpfm.
 
@@ -43,7 +43,15 @@ After glancing at the CPU graph for the past 6 hours, he sees a spike 4 hours ag
 
 Charlie remounts the NFS share, restarts Apache, and contacts the customer.
 
-## Incidental investigation
+## Past issue: Inspecting history
+
+Marcie Carlin works with Charlie in the IT department and heard from a co-worker over lunch that the webserver has been slow to respond in the evenings for the past few days.
+
+Back at her desk, Marcie logs into the webserver through Cockpit. There are no current problems, and system load looks fine. She clicks on the history link and views a summary of what has happened recently.
+
+Aha! There is an indexing process with a high CPU load that's kicked off during 6 pm every day. After a bit of snooping in the console, she discovers the crontab was modified and someone made a typo. The indexing was supposed to run on the weekends at 6 am, not every day at 6 pm.
+
+## Notification of issues: Incidental investigation
 
 Lucy van Pelt is a system admin who has been using Cockpit for the past several months at work. She signed in to Cockpit to create a new account for a co-worker.
 
