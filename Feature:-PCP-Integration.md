@@ -73,7 +73,7 @@ Using Cockpit, she's able to restart the offending Samba service and continue cr
 ## Mockups
 
 - [PCP installer link & workflow prototype](https://garrett.github.io/cockpit-mockweb/overview/overview-no-pcp) (click "Enable persistent metrics…")
-- [Health & live metrics]https://garrett.github.io/cockpit-mockweb/overview/overview()
+- [Health & live metrics](https://garrett.github.io/cockpit-mockweb/overview/overview)
 - [Historical view of metrics](https://garrett.github.io/cockpit-mockweb/overview/history)
 
 # Prior art
