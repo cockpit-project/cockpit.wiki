@@ -14,6 +14,8 @@ Sarah reads about a new kernel security vulnerability in the news and worries th
 
 **Philip J Fry** is a junior sysadmin. 23 years old and fairly new on the job. He's a bit nervous that someone might figure out he's not THAT good of a sysadmin, but so far things have been going well. He's been tasked with installing Docker on one of the servers at their office, as the company want to migrate some of the services on the server from traditional packages to containers.
 
+_Note: `docker` is now automatically pulled in from the `cockpit-docker` package. Also, this story better adheres to [the Applications support feature](https://github.com/cockpit-project/cockpit/wiki/Server-Applications#wireframes)._
+
 **Robert Paulson** is a developer at a small IT company. He's 52 years old. He's a senior engineer, but got tossed the sysadmin hat at the company. He mostly does engineering, but is also tasked with maintaining the company's build- and fileservers. He doesn't know all the server subsystems in detail and doesn't want to spend too much time doing system administration, since it takes away time from his regular projects.
 Something is acting weird with one of their servers, so he called support for his OS provider. They asked him to create a diagnostics report to be able to examine the error. 
 
