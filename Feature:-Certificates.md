@@ -33,7 +33,11 @@ We should implement as many solutions as we can. Some of these will work in some
    - The website should have a quick start page, linked and/or included from [the running page](http://cockpit-project.org/running.html)
    - Mentioned from within Cockpit (see point #3)
    - Mentioned (& linked?) at the Cockpit log in screen
-2. Cockpit-based UI to add certificates (letsencrypt / upload) ­— used in a browser where a self-signed cert has been accepted — intended for first-run (after accepting self-signed cert) & expiring certificate usage
+2. Cockpit-based UI to add certificates (letsencrypt / upload)
+   - used in a browser where a self-signed cert has been accepted
+   - intended for first-run (after temporarily accepting self-signed cert)
+   - also used for an expiring certificate
+   - could upload cert files individually or contained in a zip (or tgz)
 3. Prominent warning within Cockpit itself, with a link to fix it (using the Cockpit-based UI in #2)
 4. Automatically use a cert from a FreeIPA domain, if it applies
 5. Kickstart directive for installing certs (mentioned by [@sgallagh](https://github.com/sgallagher); probably has one of "the biggest effect-vs-effort ratios")
