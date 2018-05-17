@@ -34,3 +34,4 @@ We should implement as many solutions as we can. Some of these will work in some
 3. Cockpit-based UI to add certificates (letsencrypt / upload) ­— used in a browser where a self-signed cert has been accepted
 4. Prominent warning within Cockpit itself, with a link to fix it (using the Cockpit-based UI)
 5. Automatically use a cert from a FreeIPA domain, if it applies
+6. Kickstart directive for installing certs (mentioned by [@sgallagh](https://github.com/sgallagher); probably has one of "the biggest effect-vs-effort ratios")
