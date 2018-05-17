@@ -45,7 +45,7 @@ After glancing at the CPU graph for the past 6 hours, he sees a spike 4 hours ag
 
 Charlie remounts the NFS share, restarts Apache, and contacts the customer.
 
-## Past issue: Inspecting history
+## Recent issue: Inspecting non-current events
 
 Marcie Carlin works with Charlie in the IT department and heard from a co-worker over lunch that the webserver has been slow to respond in the evenings for the past few days.
 
