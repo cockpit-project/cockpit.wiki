@@ -39,7 +39,7 @@ The page says it can't run the system, because a component is missing and sugges
  * Synology Diskstation 5.0 [Article](http://blog.steelooper.com/2014/08/synology-make-sure-it-is-up-to-date.html) [Video](https://www.youtube.com/watch?v=M8q-Wt_2PqY)
  * [GNOME Packages](http://www.howtogeek.com/wp-content/uploads/2012/11/centos02.png)
 
-## Wireframes
+## Mockups
 
 ### Software Updates
 
@@ -60,4 +60,8 @@ The page says it can't run the system, because a component is missing and sugges
 
 ## Related issues & PRs
 
--  [storage: Install NFS packages on demand (#8913)](https://github.com/cockpit-project/cockpit/pull/8913)
+- [packagekit: Add OS package update support (#6724)](https://github.com/cockpit-project/cockpit/pull/6724)
+- [systemd: Show package updates status on front page (#8822)](https://github.com/cockpit-project/cockpit/pull/8822)
+- [Factorize PackageKit functionality into common library (#8772)](https://github.com/cockpit-project/cockpit/pull/8772)
+- [storage: Install NFS packages on demand (#8913)](https://github.com/cockpit-project/cockpit/pull/8913)
+- [storage: Install VDO support on demand (#9141)](https://github.com/cockpit-project/cockpit/pull/9141)
