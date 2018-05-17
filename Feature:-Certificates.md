@@ -27,11 +27,19 @@ TBD
 
 We should implement as many solutions as we can. Some of these will work in some cases (Letsencrypt for a host that's exposed to the Internet) and some will be needed for others (Cockpit UI for uploading an existing cert, for those not familiar with Linux).
 
+### To-be-implemented
+
 1. Better documentation
    - The website should have a quick start page, linked and/or included from [the running page](http://cockpit-project.org/running.html)
-   - Mentioned in Cockpit (see point #4)
-2. Command line helper command to fix certificate issues (by running letsencrypt or installing a certificate)
-3. Cockpit-based UI to add certificates (letsencrypt / upload) ­— used in a browser where a self-signed cert has been accepted
-4. Prominent warning within Cockpit itself, with a link to fix it (using the Cockpit-based UI)
-5. Automatically use a cert from a FreeIPA domain, if it applies
-6. Kickstart directive for installing certs (mentioned by [@sgallagh](https://github.com/sgallagher); probably has one of "the biggest effect-vs-effort ratios")
+   - Mentioned from within Cockpit (see point #3)
+   - Mentioned (& linked?) at the Cockpit log in screen
+2. Cockpit-based UI to add certificates (letsencrypt / upload) ­— used in a browser where a self-signed cert has been accepted — intended for first-run (after accepting self-signed cert) & expiring certificate usage
+3. Prominent warning within Cockpit itself, with a link to fix it (using the Cockpit-based UI in #2)
+4. Automatically use a cert from a FreeIPA domain, if it applies
+5. Kickstart directive for installing certs (mentioned by [@sgallagh](https://github.com/sgallagher); probably has one of "the biggest effect-vs-effort ratios")
+
+### Implemented solutions
+
+1. Command line helper command to fix certificate issues (by running letsencrypt or installing a certificate)
+   - see [remotectl](https://cockpit-project.org/guide/latest/remotectl.8) & docs at [cockpit-ws #cockpit-ws-transport](https://cockpit-project.org/guide/latest/cockpit-ws.8#cockpit-ws-transport)
+2. [Cockpit Guide: HTTPS](https://cockpit-project.org/guide/latest/https)
