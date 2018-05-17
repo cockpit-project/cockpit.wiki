@@ -3,14 +3,16 @@ This is a follow-up from [the PCP research](https://github.com/cockpit-project/c
 # Goals
 
 1. Install & enable metrics collection (with PCP)
+   - [uses PackageKit insta-installer](https://github.com/cockpit-project/cockpit/wiki/Feature:-OS-Package-Installation-and-Updates#packagekit-on-demand-installer) (also [see demo](https://garrett.github.io/cockpit-mockweb/overview/overview-no-pcp) — click on the "Enable" link)
 2. Show overall health
    - based on metrics & heuristics
-   - simple "notifications" of common issues based on predefined rulesets (in-page, while visiting the machine in Cockpit)
-   - provide quick-fixes
-   - explain fixes when a quick-fix is not possible (quick summary; link for more details)
+   - simple awareness of common issues based on predefined rulesets (in-page, while visiting the machine in Cockpit)
+   - quick-fixes where possible
+   - explain fixes when quick-fixes are not possible (quick summary; link for more details)
 3. Visualize resource usage
-   - show current resource hogs
-   - provide high-level review of recent historical metrics
+   - current: show system utilization
+   - current: show resource hogging processes
+   - historical: high-level review of recent metrics
 
 ## Possible future goals
 
