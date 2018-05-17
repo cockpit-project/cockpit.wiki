@@ -41,4 +41,23 @@ The page says it can't run the system, because a component is missing and sugges
 
 ## Wireframes
 
-## Feedback
+### Software Updates
+
+#### Package-based Updates
+
+[![mockup for software updates](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-packages.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/software-updates-packages.png)
+
+#### Update notification
+
+[![update notification](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/update-notification.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/software-updates/update-notification.png)
+
+### PackageKit On-demand Installer
+
+- On-demand installer for NFS, with a prompt workflow
+  [![mockup for packagekit installer](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/packagekit/packagekit-install-prompt-nfs.png)](https://raw.githubusercontent.com/cockpit-project/cockpit-design/master/packagekit/packagekit-install-prompt-nfs.png)
+- [Interactive mockup for displaying more information in a dialog](https://garrett.github.io/cockpit-mockweb/dialog-scale/) (in this example: deps for nfs-utils)
+- [Interactive mockup for installing PCP](https://garrett.github.io/cockpit-mockweb/overview/overview-no-pcp) (click "Enable persistent metrics...")
+
+## Related issues & PRs
+
+-  [storage: Install NFS packages on demand (#8913)](https://github.com/cockpit-project/cockpit/pull/8913)
