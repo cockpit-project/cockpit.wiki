@@ -25,8 +25,12 @@ TBD
 
 ## Solutions
 
-- Better documentation
-  - The website should have a quick start page, linked and/or included from [the running page](http://cockpit-project.org/running.html).
-  - Cockpit itself should treat the certificate issue as a problem and prominently include messaging to this effect, as well as a way to fix the problem.
-- Command line helper command to fix certificate issues (by running letsencrypt or installing a certificate)
-- Cockpit-based UI to add certificates (letsencrypt / upload) ­— used in a browser where a self-signed cert has been accepted
+We should implement as many solutions as we can. Some of these will work in some cases (Letsencrypt for a host that's exposed to the Internet) and some will be needed for others (Cockpit UI for uploading an existing cert, for those not familiar with Linux).
+
+1. Better documentation
+  a. The website should have a quick start page, linked and/or included from [the running page](http://cockpit-project.org/running.html).
+  b. Cockpit itself should treat the certificate issue as a problem and prominently include messaging to this effect, as well as a way to fix the problem.
+2. Command line helper command to fix certificate issues (by running letsencrypt or installing a certificate)
+3. Cockpit-based UI to add certificates (letsencrypt / upload) ­— used in a browser where a self-signed cert has been accepted
+4. Prominent warning within Cockpit itself, with a link to fix it (using the Cockpit-based UI)
+5. Automatically use a cert from a FreeIPA domain, if it applies
