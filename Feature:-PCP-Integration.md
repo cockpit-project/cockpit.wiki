@@ -4,7 +4,7 @@ This is a follow-up from [the PCP research](https://github.com/cockpit-project/c
 
 1. Install & enable metrics collection (with PCP)
    - [uses PackageKit insta-installer](https://github.com/cockpit-project/cockpit/wiki/Feature:-OS-Package-Installation-and-Updates#packagekit-on-demand-installer) (also [see demo](https://garrett.github.io/cockpit-mockweb/overview/overview-no-pcp) — click on the "Enable" link)
-2. Show overall health
+2. Show overall health (see related [Health feature page](https://github.com/cockpit-project/cockpit/wiki/Feature:-System-Health))
    - based on metrics & heuristics
    - simple awareness of common issues based on predefined rulesets (in-page, while visiting the machine in Cockpit)
    - quick-fixes where possible
