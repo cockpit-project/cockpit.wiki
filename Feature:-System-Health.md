@@ -24,7 +24,7 @@ Some of these issues have simple solutions that Cockpit can automatically fix.
    - Display issue, which may include:
      - Bad clusters on a disk
      - IO issues
-6. Swap is active
+6. Swap is currently active
    - Display warning that swap is active (PCP needs to be installed for more details; see below)
 7. Issues with bringing up network interfaces
    - Show problematic network interfaces; click to switch to the network page
@@ -39,7 +39,7 @@ Several detectable issues require PCP to be installed to be accurate and/or usef
    - Identify top offenders over a window of time and provide actions to stop/restart services and/or kill processes
 2. Not enough memory is free
    - Identify top offenders and provide actions (similar to CPU load), suggest upgrading RAM
-3. Swap is often used
+3. Swap is often used (PCP-enhanced version of swap rule above)
    - Related to not enough available memory issue (above)
    - Show top memory offenders while swap is active (this should help identify the offenders)
 4. Network is constantly saturated
