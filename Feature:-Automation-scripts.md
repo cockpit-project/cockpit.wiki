@@ -1,0 +1,18 @@
+A way for automating certain tasks made on one machine to several machines.
+First case will be exporting an SELinux policy.
+Primary goal: export state from Machine A to Machine B, C & D
+Secondary goal: learn Ansible syntax(?!)
+
+## Stories
+Adam is a system administrator at a company selling plants and flowers online.
+The business is expanding rapidly, and as they scale up their server park to meet increased website visits, they want to start dipping their toes into automation of some tasks, using Ansible. He needs to apply the SELinux policy on one of his web servers to 3 new servers that will also serve traffic, in a load balancing fashion.
+
+## Workflows
+
+## Prior art
+Windows Server 2012
+
+## Wireframes
+
+
+## Feedback
