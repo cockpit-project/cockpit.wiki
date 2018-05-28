@@ -50,6 +50,12 @@ Several detectable issues require PCP to be installed to be accurate and/or usef
 8. Packet receive (RX) queue is too small, causing many packages to be dropped
    - Provide a means to specify a new queue length, with a suggested default
 
+### Red Hat Insights integration
+
+Another source of system information would be to integrate with [Red Hat Insights](https://www.redhat.com/en/technologies/management/insights) for registered RHEL machines that have access to the service.
+
+(This would be in addition to the non-PCP and PCP health information above.)
+
 ## Mockups
 
 - [Health issues in overview page](https://garrett.github.io/cockpit-mockweb/overview/overview)
