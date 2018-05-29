@@ -10,8 +10,8 @@ The business is expanding rapidly, and as they scale up their server park to mee
 ## Workflows
 
 ## Prior art
-Windows Server 2012
-
+![Windows Server](http://scom.aca-computers.nl/image/0147ca83ca47_12C52/clip_image022.jpg)
+![Azure](https://i.stack.imgur.com/vwdqc.png)
 ## Wireframes
 
 
