@@ -18,6 +18,6 @@ He then runs it and verifies it works as expected.
 ![Azure](https://i.stack.imgur.com/vwdqc.png)
 
 ## Wireframes
-![mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/c4258448c4ebf5878ba7b63db53f8dc312bf2e0c/selinux-troubleshooting/selinux-automation.png)
+![mockup](https://raw.githubusercontent.com/cockpit-project/cockpit-design/0b4e474b7d1788bf7ee4b44683c07b80fe697d8d/selinux-troubleshooting/selinux.png)
 
 ## Feedback
