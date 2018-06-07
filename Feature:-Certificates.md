@@ -39,7 +39,7 @@ We should implement as many solutions as we can. Some of these will work in some
    - also used for an expiring certificate
    - could upload cert files individually or contained in a zip (or tgz)
 3. Prominent warning within Cockpit itself, with a link to fix it (using the Cockpit-based UI in #2)
-4. Automatically use a cert from a FreeIPA domain, if it applies
+4. Automatically use a cert from a FreeIPA domain, if it applies (**done**)
 5. Kickstart directive for installing certs (mentioned by [@sgallagh](https://github.com/sgallagher); probably has one of "the biggest effect-vs-effort ratios")
 
 ### Implemented solutions
@@ -47,3 +47,4 @@ We should implement as many solutions as we can. Some of these will work in some
 1. Command line helper command to fix certificate issues (by running letsencrypt or installing a certificate)
    - see [remotectl](https://cockpit-project.org/guide/latest/remotectl.8) & docs at [cockpit-ws #cockpit-ws-transport](https://cockpit-project.org/guide/latest/cockpit-ws.8#cockpit-ws-transport)
 2. [Cockpit Guide: HTTPS](https://cockpit-project.org/guide/latest/https)
+3. [FreeIPA integration](https://cockpit-project.org/blog/cockpit-169.html#system-request-freeipa-ssl-certificate-for-cockpits-web-server)
