@@ -10,3 +10,6 @@ As a sysadmin I need to be able to add new virtual network cards to a virtual ma
 **RHV**
 
 ![RHV](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Virtualization/3.1/html/Power_User_Portal_Guide/images/TemplateNetworkInterface2.png)
+
+**VMWare vSphere**
+![VMWare vSphere](https://www.virtuatopia.com/images/d/d2/Vmware_server_virtual_network_adapter_settings.jpg)
