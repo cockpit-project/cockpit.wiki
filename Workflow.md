@@ -27,7 +27,7 @@ These are the rules we try to follow when working on Cockpit.
 
   See https://sandofsky.com/blog/git-workflow.html for the motivation.  In brief, merge commits are confusing when rolling back history to find the commit that introduced a particular bug/feature.
 
-  Thus, we normally use "Rebase and Merge" when merging pull requests, but see below for the special "GH #nnnn" line that needs to be present for this to work.
+  Thus, we normally use "Rebase and Merge" when merging pull requests, but see below for the special "Closes #nnnn" line that needs to be present for this to work.
 
 * Each commit on master should have been reviewed.  (Almost each.)
 
@@ -35,17 +35,15 @@ These are the rules we try to follow when working on Cockpit.
 
   We trust that all information about the review process will be available from GitHub, thus we don't add Reviewed-By lines or similar markers to the commit messages anymore.  However, we need a strong connection between the commits and the actual pull request so that the review for every commit on master can be found.
 
-  Thus, commits should explicitly reference their pull request. The last line of the commit message should just be "#nnnn".
+  Thus, commits should explicitly reference their pull request. The last line of the commit message should just be "Closes #nnnn".
 
-  It is best if the author of a pull request adds the "#nnnn" line to his/her own pull requests.  This requires rewriting the PR since the number isn't known yet when creating the pull request.
+  It is best if the author of a pull request adds the "Closes #nnnn" line to his/her own pull requests.  This requires rewriting the PR since the number isn't known yet when creating the pull request.
 
 * The subject of a commit should start with a short `<topic>: ` prefix.
 
-  This is usually the package name for frontend code, such as `shell`, `base`, or `server-systemd`, or some other suitable directory name.  Check the existing commits for examples.
+  This is usually the package name for frontend code, such as `shell`, `base`, or `systemd`, or some other suitable directory name.  Check the existing commits for examples.
 
 * If a commit fixes an issue, it should have a `Fixes #NNN` line.
-
-  At the bottom, before the `Reviewed-by` line.
 
 * Force pushing to master is allowed, BUT...
 
