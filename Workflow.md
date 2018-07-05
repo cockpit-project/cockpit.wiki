@@ -188,7 +188,7 @@ Audio quality can be ranked (in order of best to worst):
 1. Dedicated studio condenser microphone. ([A not-so-bad one can be purchased for €35](https://smile.amazon.de/gp/product/B01MQYWKYY/) — be sure to use the USB adapter if you get it.)
 2. Phone's built-in microphone (as it's optimized for speech quality)
 3. Webcam microphone
-4. Headset/headphones/earbuds microphone (but the quality varies: sometimes it's great, sometimes it's awful)\
+4. Headset/headphones/earbuds microphone (but the quality varies: sometimes it's great, sometimes it's awful)
 100. Laptop's built-in microphone
 
 _All_ of the above options will have a background hiss or background noise, unless you go with a higher-end dedicated microphone. Sometimes this comes from line noise; other times it may pick up noise from nearby electronics. Nearly every audio file benefits from processing in a tool like Audacity.
