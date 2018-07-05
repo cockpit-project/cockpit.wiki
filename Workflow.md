@@ -116,9 +116,15 @@ Firefox has two built-in ways to take screenshots.
 
 ## Chrome
 
-Chrome does not have screenshot tools built-in by default. Sorry. You can install a third-party extension to do a screenshot, but be wary as there are rogue extensions and screenshot permissions are a pretty big security/privacy issue.
+Chrome does not have an easy-to-find screenshot tool built-in by default. It does, however, have hidden developer functionality to take a screenshot:
 
-However, Chrome does have a tricky way to get a vector screenshot. This is super-useful for mockups and experimentation.
+1. Press "F12" (or hit `Ctrl`+`Shift`+`I`) to activate developer tools, if not active already.
+2. Hit `Ctrl`+`Alt`+`P` to bring up developer tool action palette.
+3. Start to type "screenshot"
+4. Select full size (full page), node (selected element), or screenshot (visible).
+5. Chrome saves the screenshot in ~/Downloads/
+
+Also, Chrome has a tricky way to get a vector screenshot. This is super-useful for mockups and experimentation.
 
 1. Open developer tools (F12, just like any other browser).
 2. Click on the dev tools' ⠇ menu next to the × button.
