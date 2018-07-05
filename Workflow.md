@@ -11,7 +11,7 @@ These are the rules we try to follow when working on Cockpit.
 
 * The tip of master must always pass the test suites
 
-  A fleet of robots run the test suites for each pull request.  This includes unit tests, integration tests, and browser-compatability tests.
+  A fleet of robots run the test suites for each pull request.  This includes unit tests, integration tests, and browser-compatibility tests.
 
   The integration tests performed are slow and brittle, and not all failures are caused by bugs in the pull request, but don't just blame every failure on the crappy tests.
 
