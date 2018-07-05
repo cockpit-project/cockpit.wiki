@@ -21,6 +21,10 @@ These are the rules we try to follow when working on Cockpit.
   * https://github.com/cockpit-project/cockpit/blob/master/test/README
   * the [documentation tree](https://github.com/cockpit-project/cockpit/tree/master/doc), used for [the guide](http://files.cockpit-project.org/guide/latest/)
 
+* Screenshots and/or videos should be included in every pull request that causes visual changes.
+
+  Having visuals communicates changes, helps with design reviews, and provides a way to highlight features in the release notes on Cockpit-project.org.
+
 # Git-related / Merging Conventions
 
 * No merge commits on master.
