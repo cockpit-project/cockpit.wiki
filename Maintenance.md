@@ -48,7 +48,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
 1. Reformat the release announcement to textual form, and send it to [cockpit-devel@lists.fedorahosted.org](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/) and CC: [server@lists.fedorahosted.org](https://lists.fedorahosted.org/archives/list/server@lists.fedoraproject.org/). Also BCC: three Red Hat internal mailing lists (ask Martin or Stef about these).
 
-Use the header, footer, and formatting like in the [Cockpit 172 announcement](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/thread/WWEOZ7RPPXSVZ47CPZ2BWZHRE7GYYRI7/).
+   Use the header, footer, and formatting like in the [Cockpit 172 announcement](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/thread/WWEOZ7RPPXSVZ47CPZ2BWZHRE7GYYRI7/).
 
 1. Ask Martin to upload the new release to Debian. This step is not currently automated.
 
