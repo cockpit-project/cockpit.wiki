@@ -10,9 +10,9 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
 1. Review the changes since the previous release with `git shortlog $PREV..` and pick out the noteworthy bits. Stick to new features and ignore changes to bots/, tests, non-critical bug fixes.
 
-1. From that, draft a new release note blog post on the [cockpit-project.org repo](https://github.com/cockpit-project/cockpit-project.github.io/) in a pull request (from your own cloned repo). Describe user-visible changes from an user's (not developer's) point of view. Include screencasts, screenshots, and thank external contributors.
+1. From that, draft a new release note blog post on the [cockpit-project.org repo](https://github.com/cockpit-project/cockpit-project.github.io/) in a pull request (from your own cloned repo). Describe user-visible changes from an user's (not developer's) point of view. Include screencasts, screenshots, and thank external contributors. Use the `master` branch in your repository, then you get an automatically rendered page once you enable [GitHub pages](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/#enabling-github-pages-to-publish-your-site-from-master-or-gh-pages) for your cloned repo.
 
-   As an example, look at the release notes of [Cockpit 169](https://cockpit-project.org/blog/cockpit-169.html) (with a video) which was done in [PR #177](https://github.com/cockpit-project/cockpit-project.github.io/pull/177), or [Cockpit 171](https://cockpit-project.org/blog/cockpit-171.html) (with external contributions) which was done in [PR #185](https://github.com/cockpit-project/cockpit-project.github.io/pull/185).
+   As an example, look at the release notes of [Cockpit 169](https://cockpit-project.org/blog/cockpit-169.html) (with a video) which was done in [PR #177](https://github.com/cockpit-project/cockpit-project.github.io/pull/177), or [Cockpit 171](https://cockpit-project.org/blog/cockpit-171.html) (with external contributions) which was done in [PR #185](https://github.com/cockpit-project/cockpit-project.github.io/pull/185). Both PRs refer to the preview page.
 
    Let some native English speaker review the blog post for correct spelling, grammar, and legibility. Usually Garrett and Allison. Ask them to start reviewing the headings first (as that blocks the next step), and the contents later.
 
@@ -31,6 +31,36 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
     ```
 
    Push it to cockpit's master: `git push --tags origin` (you might use a different origin name).
+
+1. This should trigger cockpituous release through the [release webhook](https://github.com/cockpit-project/cockpit/settings/hooks), which will call [cockpituous' release-runner](https://github.com/cockpit-project/cockpituous/tree/master/release#release-scripts) on cockpit's [release script](https://github.com/cockpit-project/cockpit/blob/master/bots/major-cockpit-release). This is a running [pod on CentOS CI](https://console.apps.ci.centos.org:8443/console/project/cockpit/browse/pods/release). It will inform about the release on IRC in #cockpit, and you can follow the release log on fedorapeople.org (link is in the IRC notification). If it does not start, or fails, ask Martin or Stef for troubleshooting.
+
+    Depending on how loaded the Fedora koji and COPR builders are, this can easily take an hour or two.
+
+1. Verify that the new version is:
+
+   - current and verified on the [GitHub project release page](https://github.com/cockpit-project/cockpit/releases/)
+   - [built in COPR](https://copr.fedorainfracloud.org/coprs/g/cockpit/cockpit-preview/builds/)
+   - built on Dockerhub into a current [cockit/ws container]https://hub.docker.com/r/cockpit/ws/tags/
+   - current on the [cockpit documentation site](https://cockpit-project.org/guide/latest/).
+   - present on [Fedora bodhi](https://bodhi.fedoraproject.org/updates/?packages=cockpit) for testing and landing.
+
+1. Land the pull request for the release announcement.
+
+1. Reformat the release announcement to textual form, and send it to [cockpit-devel@lists.fedorahosted.org](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/) and CC: [server@lists.fedorahosted.org](https://lists.fedorahosted.org/archives/list/server@lists.fedoraproject.org/). Also BCC: three Red Hat internal mailing lists (ask Martin or Stef about these).
+
+Use the header, footer, and formatting like in the [Cockpit 172 announcement](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/thread/WWEOZ7RPPXSVZ47CPZ2BWZHRE7GYYRI7/).
+
+1. Ask Martin to upload the new release to Debian. This step is not currently automated.
+
+1. Test the packages on bodhi on your machine:
+   ```sh
+   alias kojiget='koji download-build --arch=noarch --arch=x86_64'
+   kojiget cockpit-172-1.fc28
+   rpm --freshen -V *.rpm
+   ```
+   Make sure the update works, go through all the pages in Cockpit (make sure you disable your `~/.local/share/cockpit for this!), and report back on bodhi with a +1.
+
+1. After getting enough karma (usually after a day or two), you get an email notification that you can request the package to land in Fedora. See `bodhi updates request  --help`.
 
 # Merging Pull Requests
 
