@@ -56,7 +56,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
    ```sh
    alias kojiget='koji download-build --arch=noarch --arch=x86_64'
    kojiget cockpit-172-1.fc28
-   rpm --freshen -V *.rpm
+   rpm --freshen --verbose *.rpm
    ```
    Make sure the update works, go through all the pages in Cockpit (make sure you disable your `~/.local/share/cockpit for this!), and report back on bodhi with a +1.
 
