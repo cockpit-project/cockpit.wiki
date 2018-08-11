@@ -76,9 +76,9 @@ Change this file so it looks like the following.
   # allow for upgrading to websockets
   RewriteEngine On
   RewriteCond %{HTTP:Upgrade} =websocket [NC]
-  RewriteRule /(.*)           ws://127.0.0.1:9090/ [P,L]
+  RewriteRule /(.*)           ws://127.0.0.1:9090/$1 [P,L]
   RewriteCond %{HTTP:Upgrade} !=websocket [NC]
-  RewriteRule /(.*)           http://127.0.0.1:9090/ [P,L]
+  RewriteRule /(.*)           http://127.0.0.1:9090/$1 [P,L]
 
   # Proxy to your local cockpit instance
   ProxyPass / http://127.0.0.1:9090/
