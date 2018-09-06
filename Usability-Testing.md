@@ -12,4 +12,4 @@
 
 **Network**
 * Test success in setting up a Bridge.
-* Test success in changing from DHCP to manual IP address.
+* [Test success in changing from DHCP to manual IP address](https://github.com/cockpit-project/cockpit/pull/5918#issuecomment-418969789).
