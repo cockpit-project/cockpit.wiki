@@ -18,8 +18,8 @@
  * Join a domain 
 
 # Recommendations
- * "I recommend using more plain english within the interface. There were many instances of Linux terminology that did not have a clear Windows analog. Explanatory text would have been helpful in these situations.”
- * “Get nouns and verbs closer together.”
+ * Use more plain english within the interface. There were many instances of Linux terminology that did not have a clear Windows analog. Explanatory text would have been helpful in these situations.
+ * Get nouns and verbs closer together.
  * Users easily miss what they just create. The interface needs subtle change cues to help users notice changes they make. [Issue 10059](https://github.com/cockpit-project/cockpit/issues/10059)
  * The error messages are not informative. Use errors to guide users on how they can solve the issue. 
  * Table items seem like plain data and not clickable. If contents/items are interactive, make them look clickable/ expandable/ interactive. 
