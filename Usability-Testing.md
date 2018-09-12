@@ -3,7 +3,7 @@
 * Software updates - summer 2017
 * NFS Client - January 2018 https://github.com/cockpit-project/cockpit/wiki/Usability-test-NFSclient
 * Firewall - March 2018 https://github.com/cockpit-project/cockpit/wiki/Usability-test-Firewall
-* Various tasks (software updates, storage volumes, RAID, bonding, services, domain) - summer 2018 https://github.com/cockpit-project/cockpit/wiki/Usability-test-Various
+* Various tasks (software updates, storage volumes, RAID, bonding, services, domain) - summer 2018 https://github.com/cockpit-project/cockpit/wiki/Usability-test-General
 
 ## These are some tests that would be good to run in the future
 
