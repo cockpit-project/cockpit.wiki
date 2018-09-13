@@ -34,6 +34,7 @@
  * [services: services page is hard to navigate](https://github.com/cockpit-project/cockpit/issues/10010)
  * [storage: formatting a logical volume perfoms poorly design-wise](https://github.com/cockpit-project/cockpit/issues/10014)
  * [storage: hard to notice a new volume group that was just created](https://github.com/cockpit-project/cockpit/issues/10059)
+ * [domains: asking to leave when clicking an active domain is not expected behavior](https://github.com/cockpit-project/cockpit/issues/10063)
 
 
 
