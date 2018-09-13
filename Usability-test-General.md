@@ -25,17 +25,26 @@
  * Table items seem like plain data and not clickable. If contents/items are interactive, make them look clickable/ expandable/ interactive. 
 
 
-**Summary of the observed usability issues**
+#Summary of the observed usability issues
+
+**Storage:**
  * [design issues trying to grow a logical volume](https://github.com/cockpit-project/cockpit/issues/10008)
  * [RAID creation throws an error when I put a name with space in the name](https://github.com/cockpit-project/cockpit/issues/9976)
- * [Hard to identify the security level on Software Updates page](https://github.com/cockpit-project/cockpit/issues/9934)
- * [design issues trying to update a system where the subscription has lapsed](https://github.com/cockpit-project/cockpit/issues/9926)
- * [services: using only Enable as a string is problematic for non-linux admins](https://github.com/cockpit-project/cockpit/issues/10009)
- * [services: services page is hard to navigate](https://github.com/cockpit-project/cockpit/issues/10010)
  * [storage: formatting a logical volume perfoms poorly design-wise](https://github.com/cockpit-project/cockpit/issues/10014)
  * [storage: hard to notice a new volume group that was just created](https://github.com/cockpit-project/cockpit/issues/10059)
- * [domains: asking to leave when clicking an active domain is not expected behavior](https://github.com/cockpit-project/cockpit/issues/10063)
  * [storage: hard to identify newly created logical volumes](https://github.com/cockpit-project/cockpit/issues/10064)
+
+**Software Updates:**
+ * [Hard to identify the security level on Software Updates page](https://github.com/cockpit-project/cockpit/issues/9934)
+ * [design issues trying to update a system where the subscription has lapsed](https://github.com/cockpit-project/cockpit/issues/9926)
+
+**Services:**
+ * [services: using only Enable as a string is problematic for non-linux admins](https://github.com/cockpit-project/cockpit/issues/10009)
+ * [services: services page is hard to navigate](https://github.com/cockpit-project/cockpit/issues/10010)
+
+**Domains:**
+ * [domains: asking to leave when clicking an active domain is not expected behavior](https://github.com/cockpit-project/cockpit/issues/10063)
+
 
 
 
