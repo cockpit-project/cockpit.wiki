@@ -38,6 +38,7 @@
 **Software Updates:**
  * [Hard to identify the security level on Software Updates page](https://github.com/cockpit-project/cockpit/issues/9934)
  * [design issues trying to update a system where the subscription has lapsed](https://github.com/cockpit-project/cockpit/issues/9926)
+ * [software updates: no way to install individual updates](https://github.com/cockpit-project/cockpit/issues/10066)
 
 **Services:**
  * [services: using only Enable as a string is problematic for non-linux admins](https://github.com/cockpit-project/cockpit/issues/10009)
