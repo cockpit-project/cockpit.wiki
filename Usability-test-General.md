@@ -25,7 +25,7 @@
  * Table items seem like plain data and not clickable. If contents/items are interactive, make them look clickable/ expandable/ interactive. 
 
 
-#Summary of the observed usability issues
+# Summary of the observed usability issues
 
 **Storage:**
  * [design issues trying to grow a logical volume](https://github.com/cockpit-project/cockpit/issues/10008)
