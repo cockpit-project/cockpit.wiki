@@ -27,6 +27,11 @@
 
 # Summary of the observed usability issues
 
+**Software Updates:**
+ * [Hard to identify the security level on Software Updates page](https://github.com/cockpit-project/cockpit/issues/9934)
+ * [design issues trying to update a system where the subscription has lapsed](https://github.com/cockpit-project/cockpit/issues/9926)
+ * [software updates: no way to install individual updates](https://github.com/cockpit-project/cockpit/issues/10066)
+
 **Storage:**
  * [design issues trying to grow a logical volume](https://github.com/cockpit-project/cockpit/issues/10008)
  * [RAID creation throws an error when I put a name with space in the name](https://github.com/cockpit-project/cockpit/issues/9976)
@@ -35,10 +40,8 @@
  * [storage: hard to identify newly created logical volumes](https://github.com/cockpit-project/cockpit/issues/10064)
  * [storage: design issues when mounting a volume in the default location](https://github.com/cockpit-project/cockpit/issues/10065)
 
-**Software Updates:**
- * [Hard to identify the security level on Software Updates page](https://github.com/cockpit-project/cockpit/issues/9934)
- * [design issues trying to update a system where the subscription has lapsed](https://github.com/cockpit-project/cockpit/issues/9926)
- * [software updates: no way to install individual updates](https://github.com/cockpit-project/cockpit/issues/10066)
+**Network**
+ * [Network bonds: Network jargony names in mode](https://github.com/cockpit-project/cockpit/issues/842)
 
 **Services:**
  * [services: using only Enable as a string is problematic for non-linux admins](https://github.com/cockpit-project/cockpit/issues/10009)
