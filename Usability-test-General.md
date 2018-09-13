@@ -26,13 +26,18 @@
 
 
 **Summary of the observed usability issues**
+ * [design issues trying to grow a logical volume](https://github.com/cockpit-project/cockpit/issues/10008)
+ * [RAID creation throws an error when I put a name with space in the name](https://github.com/cockpit-project/cockpit/issues/9976)
+ * [Hard to identify the security level on Software Updates page](https://github.com/cockpit-project/cockpit/issues/9934)
+ * [design issues trying to update a system where the subscription has lapsed](https://github.com/cockpit-project/cockpit/issues/9926)
+ * [services: using only Enable as a string is problematic for non-linux admins](https://github.com/cockpit-project/cockpit/issues/10009)
+ * [services: services page is hard to navigate](https://github.com/cockpit-project/cockpit/issues/10010)
+ * [storage: formatting a logical volume perfoms poorly design-wise](https://github.com/cockpit-project/cockpit/issues/10014)
+ * [storage: hard to notice a new volume group that was just created](https://github.com/cockpit-project/cockpit/issues/10059)
 
-https://github.com/cockpit-project/cockpit/issues/10008
-https://github.com/cockpit-project/cockpit/issues/9976
-https://github.com/cockpit-project/cockpit/issues/9934
-https://github.com/cockpit-project/cockpit/issues/9926
-https://github.com/cockpit-project/cockpit/issues/10009
-https://github.com/cockpit-project/cockpit/issues/10010
-https://github.com/cockpit-project/cockpit/issues/10014
-https://github.com/cockpit-project/cockpit/issues/10059
+
+
+
+
+
 
