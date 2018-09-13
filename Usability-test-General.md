@@ -33,6 +33,7 @@
  * [storage: formatting a logical volume perfoms poorly design-wise](https://github.com/cockpit-project/cockpit/issues/10014)
  * [storage: hard to notice a new volume group that was just created](https://github.com/cockpit-project/cockpit/issues/10059)
  * [storage: hard to identify newly created logical volumes](https://github.com/cockpit-project/cockpit/issues/10064)
+ * [storage: design issues when mounting a volume in the default location](https://github.com/cockpit-project/cockpit/issues/10065)
 
 **Software Updates:**
  * [Hard to identify the security level on Software Updates page](https://github.com/cockpit-project/cockpit/issues/9934)
