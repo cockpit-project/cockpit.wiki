@@ -80,6 +80,7 @@ As this will be an ongoing effort, we should probably have a performance tag for
 
 ## Resources
 
+- [The Critical Request](https://css-tricks.com/the-critical-request/): Good explanation of how browsers prioritize page requests and how to speed things up
 - [The Cost of JavaScript](https://medium.com/@addyosmani/the-cost-of-javascript-in-2018-7d8950fbb5d4)
 - [Can You Afford It? Real-world Web Performance Budgets](https://infrequently.org/2017/10/can-you-afford-it-real-world-web-performance-budgets/)
 - [Optimizing Performance in React](https://reactjs.org/docs/optimizing-performance.html)
