@@ -86,3 +86,4 @@ As this will be an ongoing effort, we should probably have a performance tag for
 - [Optimizing Performance in React](https://reactjs.org/docs/optimizing-performance.html)
 - [React Perf Tools](https://reactjs.org/docs/perf.html)
 - [React is Slow, React is Fast](https://marmelab.com/blog/2017/02/06/react-is-slow-react-is-fast.html)
+- [Peeking under the hood of redesigned Gmail](https://medium.com/@boriscoder/peeking-under-the-hood-of-redesigned-gmail-dd84b532e0f5), an example of how to use Chrome's devtools to identify why a site is slow
