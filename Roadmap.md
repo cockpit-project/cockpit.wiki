@@ -1,4 +1,4 @@
-Planning is mostly done in [Trello](https://trello.com/b/mtBhMA1l/cockpit).
+Planning is mostly done in a Red Hat internal Jira.
 
 Features and milestones will have cards there and link to github issues or wiki pages if necessary. If specific people are responsible for the content of a card, they will be assigned to the card.
 
