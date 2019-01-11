@@ -4,7 +4,6 @@ This wiki serves to help get developers started working with or contributing to 
 
 ## Quick Links
 
-[About Cockpit](About) | [Roadmap / Development](Roadmap) | [Contributing](Contributing) | [Demos](Demos) | [Documentation](http://cockpit-project.org/guide/latest/)
-:---: | :---: | :---: | :---: | :---:
- | | | |  ![Documentation](http://cockpit-project.org/images/item-documentation.png)
-An introduction to the project and information on how stay up to date or to contact developers. | Roadmap of planned features and modules currently in development. | What you need to know to contribute to Cockpit: Design and coding guidelines, how to start hacking... | Talks and videos about Cockpit. | User documentation and interface description.
+|[About Cockpit](About) | [Roadmap / Development](Roadmap) | [Contributing](Contributing) | [Demos](Demos) | [Documentation](http://cockpit-project.org/guide/latest/)|
+|:---: | :---: | :---: | :---: | :---:|
+| An introduction to the project and information on how stay up to date or to contact developers. | Roadmap of planned features and modules currently in development. | What you need to know to contribute to Cockpit: Design and coding guidelines, how to start hacking... | Talks and videos about Cockpit. | User documentation and interface description.|
