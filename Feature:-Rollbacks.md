@@ -6,7 +6,7 @@ As an administrator, I want to roll back to a previous state of the system if a 
 * add configuration of snapshotting on the page (in the Update History section) or possibly move history into a new subpage (but then consistently)
 * if snapshotting is not enabled/used, keep the page and history as-is (or also move it to a subpage)
 * if snapshotting is enabled, present one list for snapshots and history, and align the PackageKit history time stamps with the snapshot time stamps
-* * Auto-cleanup: avoid piling up an indefinite number of snapshots automatically: keep the most recent n (3?) snapshots, auto-delete the older ones when updating
+* Auto-cleanup: avoid piling up an indefinite number of snapshots automatically: keep the most recent n (3?) snapshots, auto-delete the older ones when updating
 * but also add a delete icon for manually creating them; if we can figure out a meaningful size, show it
 * Have this apply to automatic updates as well, because that is where this becomes really powerful. For auto-updates: do the snapshotting there as well when enabled; but as they don't get recorded in the PackageKit history, just show the date/size, not the content
 * For the admin to be able to identify the snapshot easier, store PackageKit timestamp in boom's human readable name; corrolate timestamp back with PK in the snapshot list
