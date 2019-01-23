@@ -30,7 +30,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
     - Fix wrong color on the bikeshed
     ```
 
-   Push it to cockpit's master: `git push --tags origin` (you might use a different origin name).
+   Push it to cockpit's master: `git push origin $((PREV + 1))` (you might use a different origin name).
 
 1. This should trigger cockpituous release through the [release webhook](https://github.com/cockpit-project/cockpit/settings/hooks), which will call [cockpituous' release-runner](https://github.com/cockpit-project/cockpituous/tree/master/release#release-scripts) on cockpit's [release script](https://github.com/cockpit-project/cockpit/blob/master/bots/major-cockpit-release). This is a running [pod on CentOS CI](https://console.apps.ci.centos.org:8443/console/project/cockpit/browse/pods/release). It will inform about the release on IRC in #cockpit, and you can follow the release log on fedorapeople.org (link is in the IRC notification). If it does not start, or fails, ask Martin or Stef for troubleshooting.
 
