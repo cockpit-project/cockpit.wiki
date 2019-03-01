@@ -9,6 +9,8 @@
 
 **Services** - With the fixes landing in [10837](https://github.com/cockpit-project/cockpit/pull/11241) and [11241](https://github.com/cockpit-project/cockpit/pull/11241) we need to test if these addresses the issues found in the [Various Tasks study](https://github.com/cockpit-project/cockpit/wiki/Usability-test-General)
 
+**Domains** - Another sore point in the [Various Tasks study](https://github.com/cockpit-project/cockpit/wiki/Usability-test-General) was the flow around domain info and leaving domains. This was addressed in [11096](https://github.com/cockpit-project/cockpit/pull/11096) and released in [Cockpit 187](https://cockpit-project.org/blog/cockpit-187.html), but we would need to run a new test and verify that the new flow performs better.
+
 **Software Update Rollbacks** - Done some updates to the software page in general since the [Various Tasks study](https://github.com/cockpit-project/cockpit/wiki/Usability-test-General) and [new functionality in development for Rollbacks](https://github.com/cockpit-project/cockpit/pull/11201)
 
 **Create VM from image** - New feature landed in master recently with [11206](https://github.com/cockpit-project/cockpit/pull/11206) to provision new VMs using a disk image. Might need the Cloud-init integration to be interesting enough to test?
