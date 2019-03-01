@@ -7,7 +7,11 @@
 
 ## These are some tests that would be good to run in the future
 
-**Services** - With the fixes landing in [10837](https://github.com/cockpit-project/cockpit/pull/11241) and [11241](https://github.com/cockpit-project/cockpit/pull/11241) we need to test if these addresses the issues found in the [Various Tasks study from summer 2018](https://github.com/cockpit-project/cockpit/wiki/Usability-test-General)
+**Services** - With the fixes landing in [10837](https://github.com/cockpit-project/cockpit/pull/11241) and [11241](https://github.com/cockpit-project/cockpit/pull/11241) we need to test if these addresses the issues found in the [Various Tasks study](https://github.com/cockpit-project/cockpit/wiki/Usability-test-General)
+
+**Software Update Rollbacks** - Done some updates to the software page in general since the [Various Tasks study](https://github.com/cockpit-project/cockpit/wiki/Usability-test-General) and [new functionality in development for Rollbacks](https://github.com/cockpit-project/cockpit/pull/11201)
+
+**Create VM from image** - New feature landed in master recently with [11206](https://github.com/cockpit-project/cockpit/pull/11206) to provision new VMs using a disk image. Might need the Cloud-init integration to be interesting enough to test?
 
 **SELinux**
 * Test success rate in resolving a specific issue.
