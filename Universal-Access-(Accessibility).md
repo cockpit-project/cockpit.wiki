@@ -32,6 +32,10 @@ Terms:
 - [The A11Y Project](https://a11yproject.com/): A community-driven effort to make web accessibility easier
 - [WebAIM](https://webaim.org/): Non-profit to help make the web more accessible
 
+### Screenreader survey results
+
+- [WebAIM Screen Reader User Survey #7 Results](https://webaim.org/projects/screenreadersurvey7/)
+
 ### Section 508
 [Section 508](https://www.hhs.gov/web/section-508/) is law in the USA, to ensure everyone can use something.
 
