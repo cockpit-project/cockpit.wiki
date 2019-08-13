@@ -1,3 +1,5 @@
+**This is totally obsolete.  Don't read this.**
+
 I often merge multiple pull requests in one go, if they are simple enough.
 
 * I rebase the commits of each pull request onto master, by cherry picking them one by one
