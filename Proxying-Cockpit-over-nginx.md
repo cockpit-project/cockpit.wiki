@@ -40,6 +40,7 @@ server {
         # Required to proxy the connection to Cockpit
         proxy_pass http://127.0.0.1:9090;
         proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto $scheme;
 
         # Required for web sockets to function
         proxy_http_version 1.1;
