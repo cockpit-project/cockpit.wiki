@@ -7,7 +7,7 @@
  * Notes: Andreas Nilsson
 
 **Research Goal**
-
+Understand potential usability issues with different sections of Cockpit UI
 
 # Task overview
  * Identify and install security updates
