@@ -4,7 +4,7 @@
 * [NFS Client](https://github.com/cockpit-project/cockpit/wiki/Usability-test-NFSclient) - January 2018 
 * [Firewall](https://github.com/cockpit-project/cockpit/wiki/Usability-test-Firewall) - March 2018 
 * [Software updates, storage volumes, RAID, bonding, services, domain](https://github.com/cockpit-project/cockpit/wiki/Usability-test-General) - summer 2018 
-* [Storage and Firewall]() - summer 2019 
+* [Storage and Firewall](https://github.com/cockpit-project/cockpit/wiki/Usability-testing-of-Firewall-and-Storage) - summer 2019 
 
 
 ## These are some tests that would be good to run in the future
