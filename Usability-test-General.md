@@ -3,7 +3,7 @@
  * Test items: Cockpit - storage volumes, network bonding, services, storage RAID, identity domains
  * Method: Moderated remote usability test via BlueJeans ~ 1 hour
  * 21 Participants: all external (11 Windows Server Admins, 10 Linux Server Admins)
- * Moderator: Sara Chizari
+ * Researcher: Sara Chizari
  * Notes: Andreas Nilsson
 
 **Research Goal**
