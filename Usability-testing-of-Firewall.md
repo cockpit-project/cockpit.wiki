@@ -3,7 +3,7 @@
  * Test item: Cockpit - Firewall 
  * Method: Moderated remote usability test via BlueJeans ~ 1 hour
  * 6 Participants: 4 internals and 2 externals (5 novices, 1 expert)
- * Moderator: Sara Chizari
+ * Researcher: Sara Chizari
  * Notes: Andreas Nilsson
 
 **Research Goal**
