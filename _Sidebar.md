@@ -18,3 +18,5 @@
  * [Template](New-Features)
 
 [**Maintenance**](https://github.com/cockpit-project/cockpit/wiki/Maintenance)
+
+[**User Experience Research**](https://github.com/cockpit-project/cockpit/wiki/User-Experience-Research)
