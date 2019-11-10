@@ -76,7 +76,7 @@ Kareem happens to notice, under all the firwall rules, that Cockpit is suggestin
 
 > _**Summary**: Turn off firewalld to use alternative firewall clients. These clients may include `ufw`, `iptables`, `nftables`, `ipfw`, etc._
 
-> _**Note**: While not simply not including `cockpit-firewalld` and removing or disabling `firewalld` manually is an option, providing a discoverable way to turn off `firewalld` before attempting to use an alternate might not be a bad idea. It's up for discussion._
+> _**Note**: While simply not including `cockpit-firewalld` and removing or disabling `firewalld` manually is an option, providing a discoverable way to turn off `firewalld` before attempting to use an alternate might not be a bad idea. It's up for discussion._
 
 Jane is a self-described "old school wizardess" who has been using FreeBSD for years and considers herself a pro with `ipfw`. She appreciates using Cockpit to administer machines easily, yet she really wants to get her hands dirty at the command line for fine-tuning the firewall.
 
