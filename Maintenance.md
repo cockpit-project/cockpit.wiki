@@ -4,7 +4,7 @@ We are using the [Cockpituous](https://github.com/cockpit-project/cockpituous) c
 
 We release every other Wednesday, at the end of each agile Sprint. Detailled release procedure:
 
-1. Issues and PRs that are urgent for the next release should have a [priority label](https://github.com/cockpit-project/cockpit/labels/priority). Review the list, and ask team members if they still have anything for the current release.
+1. Issues and PRs that are urgent for the next release should have a [release-blocker label](https://github.com/cockpit-project/cockpit/labels/release-blocker). Review the list, and ask team members if they still have anything for the current release.
 
 1. Find out the previous release: `PREV=$(git describe --abbrev=0 --tags); echo $PREV`
 
