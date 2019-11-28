@@ -21,11 +21,11 @@ His wish is to have a nice-looking graphical tool listing devices for this verif
 Part of his job is to manage VMs with host device passthrough via IOMMU Groups.
 To properly assign IOMMU Group to a VM, he needs to understand IOMMU Group particular devices belongs to.
 
-### Chnage device driver
+### Change device driver
 
 **James** works in the same team as Frank. He's requested to reuse the host machine for other tasks then just virtualization but is not allowed to reboot it.
 He knows, devices used by a VM are bound to the VFIO driver (either manually or by oVirt, e.g.).
-So to fulfill his task he needs to unbind the device (like i915 graphics card) from the VFIO and bind it to it's corresponding driver so the device can start operate normally for other applications.
+So to fulfill his task he needs to unbind the device (like i915 graphics card) from the VFIO and bind it to its corresponding driver so the device can start operate normally for other applications.
 
 ### Configure device-specific functions, like spawning SR-IOV virtual functions
 
@@ -43,7 +43,7 @@ The company runs high-performance VMs usually requiring access to specialized HW
 For high performance computing is crucial to align the VM topology with the topology of underlying host.
 The devices are associated to VM by IOMMU Groups, each of them belonging to a NUMA node or particular CPU.
 B.J. is responsible for fine-tuning of the computational environment.
-To properly pin particular VM in a virt management console to one or more NUMA nodes, B.J. needs to understand it's topology well.
+To properly pin particular VM in a virt management console to one or more NUMA nodes, B.J. needs to understand its topology well.
 
 ## Some of the tools used so far:
 * lspci, hwloc, lshw, lstopo, modinfo
@@ -60,12 +60,12 @@ _Prior:_ add/remove HW device (either hot (un)plug or with cold reboot)
 
 By Frank: Review IOMMU Group(s) (Read-only)
 * select IOMMU Group
-* check list of it's devices
+* check list of its devices
 * check details for particular device - driver, address, type, etc.
   * see what other devices belong to IOMMU Group
 
 By James: Change device driver
-* select a device by it's class
+* select a device by its class
 * review device's details, esp. driver
 * unbind from the driver
 * bind to new driver
