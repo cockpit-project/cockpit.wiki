@@ -89,13 +89,16 @@ For this example we will assume:
 server {
     ...
 
-    location /secret {
+    location /secret/ {
+        # Required to proxy the connection to Cockpit
+        proxy_pass https://127.0.0.1:9090/secret/;
+
         ...
     }
 }
 ```
 
-The /secret location block here contains the exact same information as the location block in the [original example](#virtual-host-file), the /secret location block should be placed at the end of the virtual server block.
+The /secret/ location block here contains the exact same information as the location block in the [original example](#virtual-host-file), the /secret/ location block should be placed at the end of the virtual server block.
 
 You will also need to let Cockpit know that you are serving the requests from a subdirectory by modifying the cockpit.conf file:
 
