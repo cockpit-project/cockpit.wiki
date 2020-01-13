@@ -227,4 +227,4 @@ Shell navigation:
 
 - _"No "[ ] Reuse my password" checkbox. Cockpit will remember from the last session for this user whether or not it had superuser powers."_ What is the behavior on the very first login ever? - Andreas
 
-- I don't quite understand the shell navigation UX part. Would need some examples I think.
+- I don't quite understand the shell navigation UX part. Would need some examples I think. - Andreas
