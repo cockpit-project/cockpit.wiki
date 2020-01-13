@@ -224,3 +224,7 @@ Shell navigation:
   session, cockpit-bridge would need to re-exec itself in some tricky
   way.  Also, this would probably make it harder to change privilege
   levels without a full reload of the pages.  So...
+
+- _"No "[ ] Reuse my password" checkbox. Cockpit will remember from the last session for this user whether or not it had superuser powers."_ What is the behavior on the very first login ever? - Andreas
+
+- I don't quite understand the shell navigation UX part. Would need some examples I think.
