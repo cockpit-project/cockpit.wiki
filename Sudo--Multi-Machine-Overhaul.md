@@ -165,8 +165,6 @@ bastion host in the middle to get to the primary machine) ...
   sudo and ask me for a password if necessary.  The password should
   not be used for anything else.
 
-  > This is not well-defined. E. g. technically, launching cockpit-bridge is one action, but conceptually it is not. Likewise, setting up a D-Bus signal listener might feel like a continuous thing. It seems better to explicitly get or drop privileges, as above. So big +1 for not doing this.
-
 ---------------------
 
 ### UX
@@ -211,7 +209,7 @@ Shell navigation:
 
   mvo: I think it's confusing for Cockpit to assume that your shop is setup like this.  And if it is not, Cockpit tells you that there is a problem that needs trouble shooting.  I want to turn this around and not have Cockpit make this assumption and more closely reflect how SSH works.  If you access a secondary machine, of course you need to log in with your password, anything else would be magical and actually disturbing, no?  And from there, Cockpit can maybe help you add convience, maybe even by remembering your login password, but only after explicit request.  Not because remembering the password would be unsafe per se, but because then the user understands what is going on and is no longer surprised and disturbed.
 
-  > pitti: If you remove a host from the dashboard, it just gets marked as invisible in machines JSON. That's a good place to remember previous sessions. Adding a host could offer typeahead search, too.
+  pitti: If you remove a host from the dashboard, it just gets marked as invisible in machines JSON. That's a good place to remember previous sessions. Adding a host could offer typeahead search, too.
 
 - mvo: I would consider removing the user synch feature.  I think it's too
   easy to cause chaos with it.
@@ -255,3 +253,5 @@ Shell navigation:
 - pitti: [ssh-auto-agen] is apparently what Cockpit does right now, but it feels rather opportunistic/inconsistent to me. gnome-keyring does that more explicitly: It offers to remember your gpg/ssh passphrases and stores that in its keyring. I most certainly don't want Cockpit to maintain its own keyring. I'm not sure whether we should encourage users to use the same passphrase for account and SSH keys -- is that considered best practice?
 
   mvo: Interesting, I had just assumed that the agent thing is best practice.  We should at least make it explicit so that no key is automatically loaded unless the user has requested it.  I have changed the text.
+
+- pitt: [sudo-one-shot] This is not well-defined. E. g. technically, launching cockpit-bridge is one action, but conceptually it is not. Likewise, setting up a D-Bus signal listener might feel like a continuous thing. It seems better to explicitly get or drop privileges, as above. So big +1 for not doing this.
