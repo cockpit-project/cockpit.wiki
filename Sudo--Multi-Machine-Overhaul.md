@@ -203,20 +203,28 @@ Shell navigation:
   replaces /etc/cockpit/machines.d/.  The dashboard would still
   manage machines.d (for backward compat), but the shell would not.  Details to be figured out.
 
+  > pitti: machines.d/ is there so that you can easily pre-populate the dashboard through Ansible scripts, or generate the JSON files from your local network data. It also shares multiple machines state between several administrators. It could instead grow the fields that we are missing, such as a non-default identity and whether or not the machine is currently connected?
+
 - Cockpit will no longer use a stored password to log into secondary
   machines.  The way to get prompt-less access is to set up key auth
   for SSH, maybe using the login password as the passphrase.  Cockpit
   can explain this at length and help with generating the keys and
   copying them over to the secondary machine.
 
+  > Background: This was meant to be "poor admin's IdM", so if you centrally manage your logins with NIS/YP or such, it would just work. With proper IdM you'd just use kerberos SSO and not deal with passwords in Cockpit in the first place, of course. Setting up SSH keys sounds good to me, but rather complex and of secondary importance to me to clean this all up.
+
   I would consider removing the user synch feature.  I think it's too
   easy to cause chaos with it.
+
+ > Background: That's part of "poor admin's IdM", but without centrally managed NSS. I agree that this feels over the top and hackish.
 
 - Because of the above, Cockpit doesn't need to remember the login
   password after login is complete.  It still needs to give it out to
   sudo and right now sudo is started only on-demand but maybe making
   it "one-time-use" would work.  It's not super critical to delete the
-  password form cockpit-ws, I think, but it would be cleaner.
+  password from cockpit-ws, I think, but it would be cleaner.
+
+  > pitti: It's quite important as cockpit-ws multiplexes a lot of sessions, and has a very vulnerable attack surface. So the password should always be transient in cockpit-ws only, basically only live between /cockpit/login and calling the session handler. The `authorization` conversation should "use up" the password, i. e. delete it afterwards ideally.
 
 - Instead of
 
@@ -228,6 +236,8 @@ Shell navigation:
 
   for superuser sessions?  The "superuser" option to channels wouldn't
   try to start anything on demand.
+
+  > pitti: Wouldn't that make sudo-start next to impossible? 
 
   In order to implement dropping/gaining privileges inside the
   session, cockpit-bridge would need to re-exec itself in some tricky
