@@ -214,6 +214,7 @@ Shell navigation:
   copying them over to the secondary machine.
 
   > Background: This was meant to be "poor admin's IdM", so if you centrally manage your logins with NIS/YP or such, it would just work. With proper IdM you'd just use kerberos SSO and not deal with passwords in Cockpit in the first place, of course. Setting up SSH keys sounds good to me, but rather complex and of secondary importance to me to clean this all up.
+  >> mvo: I think it's confusing for Cockpit to assume that your shop is setup like this.  And if it is not, Cockpit tells you that there is a problem that needs trouble shooting.  I want to turn this around and not have Cockpit make this assumption and more closely reflect how SSH works.  If you access a secondary machine, of course you need to log in with your password, anything else would be magical and actually disturbing, no?  And from there, Cockpit can maybe help you add convience, maybe even by remembering your login password, but only after explicit request.  Not because remembering the password would be unsafe per se, but because then the user understands what is going on and is no longer surprised and disturbed.
 
   I would consider removing the user synch feature.  I think it's too
   easy to cause chaos with it.
@@ -246,6 +247,8 @@ Shell navigation:
   way.  Also, this would probably make it harder to change privilege
   levels without a full reload of the pages.  So...
 
-- _"No "[ ] Reuse my password" checkbox. Cockpit will remember from the last session for this user whether or not it had superuser powers."_ What is the behavior on the very first login ever? - Andreas
+  > andreasn: _"No "[ ] Reuse my password" checkbox. Cockpit will remember from the last session for this user whether or not it had superuser powers."_ What is the behavior on the very first login ever?
+  >> mvo: No sudo on the first login ever, I'd say.  This gives us the opportunity to teach people about how this works on Unix.
 
-- I don't quite understand the shell navigation UX part. Would need some examples I think. - Andreas
+  > andreasn: I don't quite understand the shell navigation UX part. Would need some examples I think.
+  >> mvo: Yes, I am totally in the middle of that.
