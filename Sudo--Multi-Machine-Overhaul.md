@@ -84,6 +84,10 @@ bastion host in the middle to get to the primary machine) ...
 
   > pitti: I think this choice should be persistent (see ssh-history and sticky-ssh). But I don't yet have a solid opinion where to persist this choice. ~/.ssh/config would be ideal, but I am rather afraid of programmatically changing it -- not just because it's very sensitive and error prone, but also because this could be considered intrusive by users. So machines.d/ JSON would be the logical alternative, and given that it already overrides other settings from ssh config (at least the port), it would not be too bad to add the identity there as well? In many cases the identity would already be part of ~/.ssh/config, and we should certainly use it if it's there (ssh-config).
 
+  > mvo: I want to move the shell away from machines.d.  I feel that the set of machines you are connected to depends on the task you are doing, and forcing everyone to work with a single list seems limiting.  Maybe we could actually omit sticky-ssh altogether.  Dashboards like our current one where you carefully maintain a view of your infrastructur are useful and I want to keep it, and in fact we should probably invest a bit to make it more capable than just a single list.  But I feel that the shell should be independent of it.  I should do some survey of what people are actually doing with the dashboard.
+
+  > mvo: The dashboard should certainly feed ssh-history so that connecting to a machine from the shell that is already known is super easy.
+
 - I want to use a specific port for a secondary session. [ssh-port]
 
   Cockpit should assume that port 22 is the SSH port on the secondary
