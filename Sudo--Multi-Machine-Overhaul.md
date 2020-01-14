@@ -39,10 +39,11 @@ without a bastion host in the middle) ...
   My personal account is in the "wheel" group (or equivalent) and I can
   run things like "sudo su" on the command line.  Sudo might ask for
   the password of my personal account, or it might not.  Cockpit
-  should ask me for my password if necessaey and only if necessary.
+  should ask me for my password if necessary and only if necessary.
 
 - I want Cockpit to remember whether the last session had superuser
-  powers for the next session. [sudo-sticky]
+  powers for the next session (in the same browser for the same user).
+  [sudo-sticky]
 
   After logging out, I want Cockpit to either behave like
   "sudo-immediate" or "sudo-prevent" by default on the next login.
@@ -50,8 +51,6 @@ without a bastion host in the middle) ...
   This should also work if the next login doesn't actually involve a
   login page where I could change this setting, such as with a
   automatic Kerberos or OAuth login.
-
-  > pitti: The login page currently stores that in a cookie (or localstorage?), so it's per browser profile instead of really by user; the latter also does not really work consistently across machines. I think it's fine to bind a browser profile to a "role" of the user. I just want to explicitly spell it out.
 
 - I want the login to succeed even if my personal account can't run
   sudo. [sudo-failure-is-fine]
