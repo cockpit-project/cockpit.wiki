@@ -165,6 +165,10 @@ bastion host in the middle to get to the primary machine) ...
   sudo and ask me for a password if necessary.  The password should
   not be used for anything else.
 
+- I don't want to be prompted for a password for a secondary machine if it matches my password for the primary machine. [ssh-auto-password]
+
+  I have my machines setup to all have the same accounts with the same password (NIS/YP/FreeIPA/...).  If I access a secondary machine I want Cockpit to try my login password first.
+
 ---------------------
 
 ### UX
