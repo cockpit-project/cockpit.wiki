@@ -200,9 +200,8 @@ Shell navigation:
 
 - The browser will remember a whole lot from one session to the next,
   including the list of secondary sessions and all their params.  This
-  replaces /var/lib/cockpit/machines.  The dashboard would still
-  manage /var/lib/cockpit/machines (for backward compat), but the
-  shell would not.  Details to be figured out.
+  replaces /etc/cockpit/machines.d/.  The dashboard would still
+  manage machines.d (for backward compat), but the shell would not.  Details to be figured out.
 
 - Cockpit will no longer use a stored password to log into secondary
   machines.  The way to get prompt-less access is to set up key auth
