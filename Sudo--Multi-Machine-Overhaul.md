@@ -51,6 +51,8 @@ without a bastion host in the middle) ...
   login page where I could change this setting, such as with a
   automatic Kerberos or OAuth login.
 
+  > pitti: The login page currently stores that in a cookie (or localstorage?), so it's per browser profile instead of really by user; the latter also does not really work consistently across machines. I think it's fine to bind a browser profile to a "role" of the user. I just want to explicitly spell it out.
+
 - I want the login to succeed even if my personal account can't run
   sudo. [sudo-failure-is-fine]
 
@@ -81,6 +83,8 @@ bastion host in the middle to get to the primary machine) ...
 - I want to use a specific SSH identity for a secondary
   session. [ssh-identity]
 
+  > pitti: I think this choice should be persistent (see ssh-history and sticky-ssh). But I don't yet have a solid opinion where to persist this choice. ~/.ssh/config would be ideal, but I am rather afraid of programmatically changing it -- not just because it's very sensitive and error prone, but also because this could be considered intrusive by users. So machines.d/ JSON would be the logical alternative, and given that it already overrides other settings from ssh config (at least the port), it would not be too bad to add the identity there as well? In many cases the identity would already be part of ~/.ssh/config, and we should certainly use it if it's there (ssh-config).
+
 - I want to use a specific port for a secondary session. [ssh-port]
 
   Cockpit should assume that port 22 is the SSH port on the secondary
@@ -110,6 +114,8 @@ bastion host in the middle to get to the primary machine) ...
   This should be attempted for all keys that SSH tries by default, and
   for all keys that were held ready in the previous primary session.
 
+  > pitti: This is apparently what Cockpit does right now, but it feels rather opportunistic/inconsistent to me. gnome-keyring does that more explicitly: It offers to remember your gpg/ssh passphrases and stores that in its keyring. I most certainly don't want Cockpit to maintain its own keyring. I'm not sure whether we should encourage users to use the same passphrase for account and SSH keys -- is that considered best practice?
+
 - I want to close a session on a secondary machine without completely
   logging out of Cockpit. [ssh-close]
 
@@ -120,6 +126,8 @@ bastion host in the middle to get to the primary machine) ...
   pick from the most recent 10 sessions or so.  This should bring back
   the host for that session (obviously), but also account, ssh port,
   and ssh identity, etc.
+
+  > pitti: If you remove a host from the dashboard, it just gets marked as invisible in machines JSON. That's a good place to remember previous sessions. Adding a host could offer typeahead search, too.
 
 - I want Cockpit to remember the secondary sessions from one primary
   session to the next. [sticky-ssh]
@@ -166,6 +174,8 @@ bastion host in the middle to get to the primary machine) ...
   If a task requires superuser powers, Cockpit should perform it with
   sudo and ask me for a password if necessary.  The password should
   not be used for anything else.
+
+  > This is not well-defined. E. g. technically, launching cockpit-bridge is one action, but conceptually it is not. Likewise, setting up a D-Bus signal listener might feel like a continuous thing. It seems better to explicitly get or drop privileges, as above. So big +1 for not doing this.
 
 ---------------------
 
