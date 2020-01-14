@@ -82,12 +82,6 @@ bastion host in the middle to get to the primary machine) ...
 - I want to use a specific SSH identity for a secondary
   session. [ssh-identity]
 
-  > pitti: I think this choice should be persistent (see ssh-history and sticky-ssh). But I don't yet have a solid opinion where to persist this choice. ~/.ssh/config would be ideal, but I am rather afraid of programmatically changing it -- not just because it's very sensitive and error prone, but also because this could be considered intrusive by users. So machines.d/ JSON would be the logical alternative, and given that it already overrides other settings from ssh config (at least the port), it would not be too bad to add the identity there as well? In many cases the identity would already be part of ~/.ssh/config, and we should certainly use it if it's there (ssh-config).
-
-  > mvo: I want to move the shell away from machines.d.  I feel that the set of machines you are connected to depends on the task you are doing, and forcing everyone to work with a single list seems limiting.  Maybe we could actually omit sticky-ssh altogether.  Dashboards like our current one where you carefully maintain a view of your infrastructur are useful and I want to keep it, and in fact we should probably invest a bit to make it more capable than just a single list.  But I feel that the shell should be independent of it.  I should do some survey of what people are actually doing with the dashboard.
-
-  > mvo: The dashboard should certainly feed ssh-history so that connecting to a machine from the shell that is already known is super easy.
-
 - I want to use a specific port for a secondary session. [ssh-port]
 
   Cockpit should assume that port 22 is the SSH port on the secondary
@@ -114,10 +108,6 @@ bastion host in the middle to get to the primary machine) ...
   password, I might want that key to be unlocked during login and
   automatically be used afterwards.  There should be a way to request that for specific keys.
 
-  > pitti: This is apparently what Cockpit does right now, but it feels rather opportunistic/inconsistent to me. gnome-keyring does that more explicitly: It offers to remember your gpg/ssh passphrases and stores that in its keyring. I most certainly don't want Cockpit to maintain its own keyring. I'm not sure whether we should encourage users to use the same passphrase for account and SSH keys -- is that considered best practice?
-
-  > mvo: Interesting, I had just assumed that the agent thing is best practice.  We should at least make it explicit so that no key is automatically loaded unless the user has requested it.  I have changed the text.
-
 - I want to close a session on a secondary machine without completely
   logging out of Cockpit. [ssh-close]
 
@@ -128,8 +118,6 @@ bastion host in the middle to get to the primary machine) ...
   pick from the most recent 10 sessions or so.  This should bring back
   the host for that session (obviously), but also account, ssh port,
   and ssh identity, etc.
-
-  > pitti: If you remove a host from the dashboard, it just gets marked as invisible in machines JSON. That's a good place to remember previous sessions. Adding a host could offer typeahead search, too.
 
 - I want Cockpit to remember the secondary sessions from one primary
   session to the next. [sticky-ssh]
@@ -197,58 +185,73 @@ Shell navigation:
 
 ### Discussion
 
-- Because of "sudo-sticky" we might not need a "reuse my password"
+- mvo: Because of "sudo-sticky" we might not need a "reuse my password"
   checkbox on the login page at all.  Win!
 
-- The browser will remember a whole lot from one session to the next,
+- mvo: The browser will remember a whole lot from one session to the next,
   including the list of secondary sessions and all their params.  This
   replaces /etc/cockpit/machines.d/.  The dashboard would still
-  manage machines.d (for backward compat), but the shell would not.  Details to be figured out.
+  manage machines.d (for backward compat), but the shell would not.
 
-  > pitti: machines.d/ is there so that you can easily pre-populate the dashboard through Ansible scripts, or generate the JSON files from your local network data. It also shares multiple machines state between several administrators. It could instead grow the fields that we are missing, such as a non-default identity and whether or not the machine is currently connected?
+  pitti: machines.d/ is there so that you can easily pre-populate the dashboard through Ansible scripts, or generate the JSON files from your local network data. It also shares multiple machines state between several administrators. It could instead grow the fields that we are missing, such as a non-default identity and whether or not the machine is currently connected?
 
-- Cockpit will no longer use a stored password to log into secondary
+  pitti: I think [ssh-identity] should be persistent (see ssh-history and sticky-ssh). But I don't yet have a solid opinion where to persist this choice. ~/.ssh/config would be ideal, but I am rather afraid of programmatically changing it -- not just because it's very sensitive and error prone, but also because this could be considered intrusive by users. So machines.d/ JSON would be the logical alternative, and given that it already overrides other settings from ssh config (at least the port), it would not be too bad to add the identity there as well? In many cases the identity would already be part of ~/.ssh/config, and we should certainly use it if it's there (ssh-config).
+
+  mvo: I want to move the shell away from machines.d.  I feel that the set of machines you are connected to depends on the task you are doing, and forcing everyone to work with a single list seems limiting.  Maybe we could actually omit sticky-ssh altogether.  Dashboards like our current one where you carefully maintain a view of your infrastructur are useful and I want to keep it, and in fact we should probably invest a bit to make it more capable than just a single list.  But I feel that the shell should be independent of it.  I should do some survey of what people are actually doing with the dashboard.
+
+  mvo: The dashboard should certainly feed ssh-history so that connecting to a machine from the shell that is already known is super easy.
+
+- mvo: Cockpit will no longer use a stored password to log into secondary
   machines.  The way to get prompt-less access is to set up key auth
   for SSH, maybe using the login password as the passphrase.  Cockpit
   can explain this at length and help with generating the keys and
   copying them over to the secondary machine.
 
-  > Background: This was meant to be "poor admin's IdM", so if you centrally manage your logins with NIS/YP or such, it would just work. With proper IdM you'd just use kerberos SSO and not deal with passwords in Cockpit in the first place, of course. Setting up SSH keys sounds good to me, but rather complex and of secondary importance to me to clean this all up.
-  >> mvo: I think it's confusing for Cockpit to assume that your shop is setup like this.  And if it is not, Cockpit tells you that there is a problem that needs trouble shooting.  I want to turn this around and not have Cockpit make this assumption and more closely reflect how SSH works.  If you access a secondary machine, of course you need to log in with your password, anything else would be magical and actually disturbing, no?  And from there, Cockpit can maybe help you add convience, maybe even by remembering your login password, but only after explicit request.  Not because remembering the password would be unsafe per se, but because then the user understands what is going on and is no longer surprised and disturbed.
+  pitti: This was meant to be "poor admin's IdM", so if you centrally manage your logins with NIS/YP or such, it would just work. With proper IdM you'd just use kerberos SSO and not deal with passwords in Cockpit in the first place, of course. Setting up SSH keys sounds good to me, but rather complex and of secondary importance to me to clean this all up.
 
-  I would consider removing the user synch feature.  I think it's too
+  mvo: I think it's confusing for Cockpit to assume that your shop is setup like this.  And if it is not, Cockpit tells you that there is a problem that needs trouble shooting.  I want to turn this around and not have Cockpit make this assumption and more closely reflect how SSH works.  If you access a secondary machine, of course you need to log in with your password, anything else would be magical and actually disturbing, no?  And from there, Cockpit can maybe help you add convience, maybe even by remembering your login password, but only after explicit request.  Not because remembering the password would be unsafe per se, but because then the user understands what is going on and is no longer surprised and disturbed.
+
+  > pitti: If you remove a host from the dashboard, it just gets marked as invisible in machines JSON. That's a good place to remember previous sessions. Adding a host could offer typeahead search, too.
+
+- mvo: I would consider removing the user synch feature.  I think it's too
   easy to cause chaos with it.
 
- > Background: That's part of "poor admin's IdM", but without centrally managed NSS. I agree that this feels over the top and hackish.
+  pitti: That's part of "poor admin's IdM", but without centrally managed NSS. I agree that this feels over the top and hackish.
 
-- Because of the above, Cockpit doesn't need to remember the login
+- mvo: Because of the above, Cockpit doesn't need to remember the login
   password after login is complete.  It still needs to give it out to
   sudo and right now sudo is started only on-demand but maybe making
   it "one-time-use" would work.  It's not super critical to delete the
   password from cockpit-ws, I think, but it would be cleaner.
 
-  > pitti: It's quite important as cockpit-ws multiplexes a lot of sessions, and has a very vulnerable attack surface. So the password should always be transient in cockpit-ws only, basically only live between /cockpit/login and calling the session handler. The `authorization` conversation should "use up" the password, i. e. delete it afterwards ideally.
+  pitti: It's quite important as cockpit-ws multiplexes a lot of sessions, and has a very vulnerable attack surface. So the password should always be transient in cockpit-ws only, basically only live between /cockpit/login and calling the session handler. The `authorization` conversation should "use up" the password, i. e. delete it afterwards ideally.
 
-- Instead of
+- mvo: Instead of
 
-     cockpit-session -> cockpit-bridge -> sudo cockpit-bridge --privileged
+       cockpit-session -> cockpit-bridge -> sudo cockpit-bridge --privileged
 
   we could have
 
-     cockpit-session -> sudo cockpit-bridge
+       cockpit-session -> sudo cockpit-bridge
 
   for superuser sessions?  The "superuser" option to channels wouldn't
   try to start anything on demand.
 
-  > pitti: Wouldn't that make sudo-start next to impossible? 
+  pitti: Wouldn't that make sudo-start next to impossible? 
 
-  In order to implement dropping/gaining privileges inside the
+  mvo: In order to implement dropping/gaining privileges inside the
   session, cockpit-bridge would need to re-exec itself in some tricky
   way.  Also, this would probably make it harder to change privilege
   levels without a full reload of the pages.  So...
 
-  > andreasn: _"No "[ ] Reuse my password" checkbox. Cockpit will remember from the last session for this user whether or not it had superuser powers."_ What is the behavior on the very first login ever?
-  >> mvo: No sudo on the first login ever, I'd say.  This gives us the opportunity to teach people about how this works on Unix.
+- andreasn: _"No "[ ] Reuse my password" checkbox. Cockpit will remember from the last session for this user whether or not it had superuser powers."_ What is the behavior on the very first login ever?
 
-  > andreasn: I don't quite understand the shell navigation UX part. Would need some examples I think.
-  >> mvo: Yes, I am totally in the middle of that.
+  mvo: No sudo on the first login ever, I'd say.  This gives us the opportunity to teach people about how this works on Unix.
+
+- andreasn: I don't quite understand the shell navigation UX part. Would need some examples I think.
+
+  mvo: Yes, I am totally in the middle of that.
+
+- pitti: [ssh-auto-agen] is apparently what Cockpit does right now, but it feels rather opportunistic/inconsistent to me. gnome-keyring does that more explicitly: It offers to remember your gpg/ssh passphrases and stores that in its keyring. I most certainly don't want Cockpit to maintain its own keyring. I'm not sure whether we should encourage users to use the same passphrase for account and SSH keys -- is that considered best practice?
+
+  mvo: Interesting, I had just assumed that the agent thing is best practice.  We should at least make it explicit so that no key is automatically loaded unless the user has requested it.  I have changed the text.
