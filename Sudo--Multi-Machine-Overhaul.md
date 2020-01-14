@@ -111,13 +111,12 @@ bastion host in the middle to get to the primary machine) ...
   login to the primary session. [ssh-auto-agent]
 
   If a SSH key is protected by a passphrase that is equal to my
-  password, I want that key to be unlocked during login and
-  automatically be used afterwards.
-
-  This should be attempted for all keys that SSH tries by default, and
-  for all keys that were held ready in the previous primary session.
+  password, I might want that key to be unlocked during login and
+  automatically be used afterwards.  There should be a way to request that for specific keys.
 
   > pitti: This is apparently what Cockpit does right now, but it feels rather opportunistic/inconsistent to me. gnome-keyring does that more explicitly: It offers to remember your gpg/ssh passphrases and stores that in its keyring. I most certainly don't want Cockpit to maintain its own keyring. I'm not sure whether we should encourage users to use the same passphrase for account and SSH keys -- is that considered best practice?
+
+  > mvo: Interesting, I had just assumed that the agent thing is best practice.  We should at least make it explicit so that no key is automatically loaded unless the user has requested it.  I have changed the text.
 
 - I want to close a session on a secondary machine without completely
   logging out of Cockpit. [ssh-close]
