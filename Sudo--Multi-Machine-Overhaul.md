@@ -318,3 +318,5 @@ Shell navigation:
 - mvo: Dashboards...  I think we abuse the dashboard navigation category for applications.  The real dashboard only really makes sense for the primary session, but applications like Fleet Commander should also be accessible on secondary machines.
 
 - mvo: We could allow URLs like https://dev.mvo.lan:9090/frodo@192.168.100.234 where the user name for the remote machine is specified explicitly.
+
+- mvo: The stretch use case here is probably using a dashboard/application via ssh as superuser via a bastion host.  Secondary machines via bastion hosts don't work right now.
