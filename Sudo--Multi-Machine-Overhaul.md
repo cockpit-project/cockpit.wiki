@@ -207,9 +207,13 @@ Shell navigation:
 
        [ ] Automatically connect to this machine when I log in.
 
+  After adding a machine, it appears in the [HOST v] selector in the top row and will be selected immediately.
+
+  When checking the "Automatically connect" option, the machine will be in that selector immediately after log in, but Cockpit will only connect to it when it is actually selected the first time.
+
   The SSH port can be added to the address like host:22.
 
-  When the log in doesn't succeed:
+  When the log in doesn't succeed upon connecting:
 
        Credentials for HOST
 
@@ -217,7 +221,17 @@ Shell navigation:
 
   XXX - this is where the user can select a key and provide the passphrase.  When doing that, they can also select whether the key should be unlocked when they log in.
 
-...
+- The [PRIVS] thing shows whether or not the user has superuser powers.  It is not shown for root, but for any other user, regardless of whether they can actually gain superuser powers or not.  It can drop or gain superuser powers.  When gaining privs, a password prompt always appears:
+
+       Credentials for unlocking privileged tasks
+
+       Password:     ________________________
+
+       [ ] Unlock privileged tasks automatically with my password when I log in
+
+  The password can be left blank in case sudo doesn't ask for one, but the dialog always opens so that we can show the "Unlock automatically" option.
+
+  When that option is selected, Cockpit will try to gain superuser privs on the next log in, by giving the login password to sudo when needed.
 
 ---------------------
 
@@ -295,3 +309,5 @@ Shell navigation:
   mvo: Interesting, I had just assumed that the agent thing is best practice.  We should at least make it explicit so that no key is automatically loaded unless the user has requested it.  I have changed the text.
 
 - pitt: [sudo-one-shot] This is not well-defined. E. g. technically, launching cockpit-bridge is one action, but conceptually it is not. Likewise, setting up a D-Bus signal listener might feel like a continuous thing. It seems better to explicitly get or drop privileges, as above. So big +1 for not doing this.
+
+- mvo: The text above only talks about sudo, but this is always meant to include pkexec.
