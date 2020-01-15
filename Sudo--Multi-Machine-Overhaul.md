@@ -175,11 +175,47 @@ bastion host in the middle to get to the primary machine) ...
 
 Login screen:
 
-- No "[ ] Reuse my password" checkbox.  Cockpit will remember from the last session for this user whether or not it had superuser powers.  The way change that is to drop/gain those powers in the session, and that will stick to the next session.
+- No "[ ] Reuse my password" checkbox.  Cockpit can remember from the last session for this user whether or not it had superuser powers.  The way change that is to drop/gain those powers in the session, and that will optionally stick to the next session.  On the very first login, the session will not get superuser powers.
 
 Shell navigation:
 
-- Secondary machines are marked up as clearly secondary and contribute to the top row.  The top row would continue showing the branding, OS, and user menu for the primary session, but new elements would appear that show the user menu for the current secondary session.  Maybe the elements for the primary session will be replaced by the secondary ones.
+- The top row always reflects the current machine.
+
+      [+] [HOST v]  OS-BRAND                   [PRIVS] | (A) [USER v]
+
+- The [USER v] menu applies to the current machine.  It shows the account on that machine, and the Cockpit version on that machine, etc.  There might be issues with "Display Language", "Log Out" and "Authentication" since they always apply to the primary session.  What about
+
+       Display Language
+       ----------------
+       About Cockpit
+       Account Settings
+       Disconnect from HOST
+       ----------------
+       Authentication
+       Log Out
+
+  The three items in the middle are for the current machine, the rest is for the primary session.  The "Disconnect from HOST" is the reverse of the [+] button; maybe disconnecting should be moved closer to that button.
+
+- The dashboards would also come from the current machine.
+
+- The [+] button opens a new SSH connection to a secondary machine.  It does not add it to machines.d.
+
+       Connect to remote host
+
+       Address:         ____________________________
+       Login:           ____________________________
+
+       [ ] Automatically connect to this machine when I log in.
+
+  The SSH port can be added to the address like host:22.
+
+  When the log in doesn't succeed:
+
+       Credentials for HOST
+
+       Password:        _____________________________
+
+  XXX - this is where the user can select a key and provide the passphrase.  When doing that, they can also select whether the key should be unlocked when they log in.
 
 ...
 
