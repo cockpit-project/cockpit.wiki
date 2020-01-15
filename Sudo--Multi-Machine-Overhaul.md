@@ -312,3 +312,5 @@ Shell navigation:
 - pitt: [sudo-one-shot] This is not well-defined. E. g. technically, launching cockpit-bridge is one action, but conceptually it is not. Likewise, setting up a D-Bus signal listener might feel like a continuous thing. It seems better to explicitly get or drop privileges, as above. So big +1 for not doing this.
 
 - mvo: The text above only talks about sudo, but this is always meant to include pkexec.
+
+- mvo: Dashboards...  I think we abuse the dashboard navigation category for applications.  The real dashboard only really makes sense for the primary session, but applications like Fleet Commander should also be accessible on secondary machines.
