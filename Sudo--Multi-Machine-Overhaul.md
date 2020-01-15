@@ -181,7 +181,7 @@ Shell navigation:
 
 - The top row always reflects the current machine.
 
-      [+] [HOST v]  OS-BRAND                   [PRIVS] | (A) [USER v]
+      [+] [HOST v]  OS-BRAND            (?) [HELP]  [PRIVS] | (A) [USER v]
 
 - The [USER v] menu applies to the current machine.  It shows the account on that machine, and the Cockpit version on that machine, etc.  There might be issues with "Display Language", "Log Out" and "Authentication" since they always apply to the primary session.  What about
 
@@ -196,7 +196,9 @@ Shell navigation:
 
   The three items in the middle are for the current machine, the rest is for the primary session.  The "Disconnect from HOST" is the reverse of the [+] button; maybe disconnecting should be moved closer to that button.
 
-- The dashboards would also come from the current machine.
+- The [HELP] menu applies to the current machine.
+
+- The dashboards/applications would also come from the current machine.
 
 - The [+] button opens a new SSH connection to a secondary machine.  It does not add it to machines.d.
 
