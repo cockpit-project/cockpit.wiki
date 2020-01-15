@@ -227,11 +227,11 @@ Shell navigation:
 
        Password:     ________________________
 
-       [ ] Unlock privileged tasks automatically with my password when I log in
+       [ ] Unlock privileged tasks automatically when I log in / when I connect to this machine
 
-  The password can be left blank in case sudo doesn't ask for one, but the dialog always opens so that we can show the "Unlock automatically" option.
+  The password can be left blank in case sudo doesn't ask for one, but the dialog always opens so that we can show the "Unlock automatically" option.  If sudo doesn't work, there will be a useful error message.
 
-  When that option is selected, Cockpit will try to gain superuser privs on the next log in, by giving the login password to sudo when needed.
+  When that option is selected, Cockpit will try to gain superuser privs on the next connection to this machine, by giving the login password to sudo when needed.  The password either comes from the Cockpit login screen or the "Credentials for HOST" dialog.
 
 ---------------------
 
