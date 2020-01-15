@@ -315,7 +315,7 @@ Shell navigation:
 
 - mvo: The text above only talks about sudo, but this is always meant to include pkexec.
 
-- mvo: Dashboards...  I think we abuse the dashboard navigation category for applications.  The real dashboard only really makes sense for the primary session, but applications like Fleet Commander should also be accessible on secondary machines.
+- mvo: Dashboards...  I think we abuse the dashboard navigation category for applications.  The real dashboard only really makes sense for the primary session, but applications like Fleet Commander or Image Builder should also be accessible on secondary machines.
 
 - mvo: We could allow URLs like https://dev.mvo.lan:9090/frodo@192.168.100.234 where the user name for the remote machine is specified explicitly.
 
