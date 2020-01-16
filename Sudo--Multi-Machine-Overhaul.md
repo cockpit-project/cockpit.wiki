@@ -209,22 +209,42 @@ Shell navigation:
 
        [ ] Automatically connect to this machine when I log in.
 
+  The "Address" field does autocompletion for recently used addresses and addresses from machines.d.  If a auto-completed address is selected, that will also pre-fill the "Login" field the "Credentials for HOST" dialog below.  (Note that using a auto-completed address will just provide the defaults for the Credentials dialog, it will not immediately use them on the first connection.)
+
   After adding a machine, it appears in the [HOST v] selector in the top row and will be selected immediately.
 
   When checking the "Automatically connect" option, the machine will be in that selector immediately after log in, but Cockpit will only connect to it when it is actually selected the first time.
 
   The SSH port can be added to the address like host:22.
 
-  When the log in doesn't succeed upon connecting:
+  When the log in doesn't succeed non-interactively upon connecting, Cockpit starts asking for input.  (This should be like our existing Troubleshoot dialog but talk less about "failure", and also allow specifying SSH identities.)
 
        Credentials for HOST
 
        Login:           <login>______________________
+       Authentication:  Password                    v
        Password:        _____________________________
 
-  XXX - this is where the user can select a key and provide the passphrase.  When doing that, they can also select whether the key should be unlocked when they log in.
-
   The "Login" is repeated here to remind people which password they are supposed to type, and also to give them a chance to correct a mistake.  Also, also, new machines can come from typed in URLs and in that case we need to give the user a chance to specify it.
+
+  Instead of "Password" authentication, there is also at least "Key":
+
+       Credentials for HOST
+
+       Login:           <login>______________________
+       Authentication:  Key                         v
+       Key:             id_rsa                      v
+       Passphrase:      _____________________________
+
+       If the passphrase for this key is the same as your login password,
+       the Web Console can automatically unlock it during log in.
+
+       [ ] Make it so.
+
+  The "Key" dropdown lists all files in ~/.ssh/ that have the right permissions and have a corresponding ".pub" 
+  sibling, or whatever is appropriate to list all available SSH keys.
+
+  The choice of key will be remembered for the next connection to this machine, just like the "Login".
 
 - The [PRIVS] thing shows whether or not the user has superuser powers.  It is not shown for root, but for any other user, regardless of whether they can actually gain superuser powers or not.  It can drop or gain superuser powers.  When gaining privs, a password prompt always appears:
 
