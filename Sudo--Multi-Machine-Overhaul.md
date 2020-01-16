@@ -222,7 +222,9 @@ Shell navigation:
        Login:           <login>______________________
        Password:        _____________________________
 
-  XXX - this is where the user can select a key and provide the passphrase.  When doing that, they can also select whether the key should be unlocked when they log in.  The "Login" is repeated here to remind people which password they are supposed to type, and also to give them a chance to correct a mistake.  Also, also, new machines can come from typed in URLs and in that case we need to give the user a chance to specify it.
+  XXX - this is where the user can select a key and provide the passphrase.  When doing that, they can also select whether the key should be unlocked when they log in.
+
+  The "Login" is repeated here to remind people which password they are supposed to type, and also to give them a chance to correct a mistake.  Also, also, new machines can come from typed in URLs and in that case we need to give the user a chance to specify it.
 
 - The [PRIVS] thing shows whether or not the user has superuser powers.  It is not shown for root, but for any other user, regardless of whether they can actually gain superuser powers or not.  It can drop or gain superuser powers.  When gaining privs, a password prompt always appears:
 
