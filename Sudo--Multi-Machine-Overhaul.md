@@ -179,41 +179,18 @@ Login screen:
 
 Shell navigation:
 
-- The top row always reflects the current machine.
+- [ designed elsewhere ]
 
-      [+] [HOST v]  OS-BRAND            (?) [HELP]  [PRIVS] | (A) [USER v]
-
-- The [USER v] menu applies to the current machine.  It shows the account on that machine, and the Cockpit version on that machine, etc.  There might be issues with "Display Language", "Log Out" and "Authentication" since they always apply to the primary session.  What about
-
-       Display Language
-       ----------------
-       About Cockpit
-       Account Settings
-       Disconnect from HOST
-       ----------------
-       Authentication
-       Log Out
-
-  The three items in the middle are for the current machine, the rest is for the primary session.  The "Disconnect from HOST" is the reverse of the [+] button; maybe disconnecting should be moved closer to that button.
-
-- The [HELP] menu applies to the current machine.
-
-- The dashboards/applications would also come from the current machine.
-
-- The [+] button opens a new SSH connection to a secondary machine.  It does not add it to machines.d.
+- When opening a new SSH connection to a secondary machine:
 
        Connect to remote host
 
        Address:         ____________________________
        Login:           ____________________________
 
-       [ ] Automatically connect to this machine when I log in.
-
   The "Address" field does autocompletion for recently used addresses and addresses from machines.d.  If a auto-completed address is selected, that will also pre-fill the "Login" field the "Credentials for HOST" dialog below.  (Note that using a auto-completed address will just provide the defaults for the Credentials dialog, it will not immediately use them on the first connection.)
 
   After adding a machine, it appears in the [HOST v] selector in the top row and will be selected immediately.
-
-  When checking the "Automatically connect" option, the machine will be in that selector immediately after log in, but Cockpit will only connect to it when it is actually selected the first time.
 
   The SSH port can be added to the address like host:22.
 
@@ -246,17 +223,13 @@ Shell navigation:
 
   The choice of key will be remembered for the next connection to this machine, just like the "Login".
 
-- The [PRIVS] thing shows whether or not the user has superuser powers.  It is not shown for root, but for any other user, regardless of whether they can actually gain superuser powers or not.  It can drop or gain superuser powers.  When gaining privs, a password prompt always appears:
+- The [PRIVS] thing shows whether or not the user has superuser powers.  It is not shown for root, but for any other user, regardless of whether they can actually gain superuser powers or not.  It can drop or gain superuser powers.  When gaining privs, a password prompt only appears when necessary:
 
        Credentials for unlocking privileged tasks
 
        Password:     ________________________
 
-       [ ] Unlock privileged tasks automatically when I log in / when I connect to this machine
-
-  The password can be left blank in case sudo doesn't ask for one, but the dialog always opens so that we can show the "Unlock automatically" option.  If sudo doesn't work, there will be a useful error message.
-
-  When that option is selected, Cockpit will try to gain superuser privs on the next connection to this machine, by giving the login password to sudo when needed.  The password either comes from the Cockpit login screen or the "Credentials for HOST" dialog.
+- When sudo doesn't ask for a password, there still is a confirmation dialog before reloading everything.
 
 ---------------------
 
