@@ -1,5 +1,3 @@
-[ TODO: Add a "Super" property to the D-Bus API that the shell reads to drive the "Privileged" indicator. No need to open a channel. ]
-
 Superuser bridges are described in the manifests.  They are identified
 as superuser bridges and each gets a symbolic id and short textual i18n
 title.  They are exposed via the bridge D-Bus API in a property.
@@ -56,6 +54,10 @@ There is a new "cockpit.Superuser" D-Bus interface:
 
  List of the superuser bridges from all manifests.
 
+ - property Superuser : s
+
+ The currently active superuser bridge, or "none" if none is active.
+
  - method Start (id : s)
 
  Start the indicated superuser bridge.  This method returns once the
@@ -97,8 +99,6 @@ First ever login, no superuser bridge.
 
 - cockpit-ws could forget the password, but doesn't in order not to break the dashboard.
 
-- shell.js opens a superuser channel, which fails, and shows "Not privileged"
-
 Become superuser during a session.
 
 - user clicks on "Not privileged" button.
@@ -136,8 +136,6 @@ Become superuser during a session.
 
 - shell.js reloads everything.
 
-- shell.js opens a superuser channel, which succeeds, and shows "Privileged"
-
 Login and become superuser immediately.
 
 - login.js examines localStorage, finds that a "sudo" superuser bridge
@@ -153,8 +151,6 @@ Login and become superuser immediately.
 - cockpit-ws sends { "superuser": { "id": "sudo", "password": "..." } } init message
 
 - cockpit-ws could forget the password, but doesn't in order not to break the dashboard.
-
-- shell.js opens a superuser channel, which succeeds, and shows "Privileged"
 
 Cease being superuser during session
 
@@ -175,8 +171,6 @@ Cease being superuser during session
   active.
 
 - shell.js reloads everything.
-
-- shell.js opens a superuser channel, which fails, and shows "Not privileged"
 
 ## Discussion
 
