@@ -1,3 +1,5 @@
+[ TODO: Add a "Super" property to the D-Bus API that the shell reads to drive the "Privileged" indicator. No need to open a channel. ]
+
 Superuser bridges are described in the manifests.  They are identified
 as superuser bridges and each gets a symbolic id and short textual i18n
 title.  They are exposed via the bridge D-Bus API in a property.
