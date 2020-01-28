@@ -205,6 +205,8 @@ bridge, it will now withhold the password for "authorize" messages
 from "sudo".  TBD - how to determine which messages are from sudo.
 All the "plain1" ones?
 
+If there is no D-Bus API, open a superuser channel to figure out whether session has superuser powers or not.
+
 ### Old shell with new bridge
 
 legacy bridge behavior when init doesn't have
