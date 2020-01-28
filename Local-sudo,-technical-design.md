@@ -54,7 +54,7 @@ There is a new "cockpit.Superuser" D-Bus interface:
 
  List of the superuser bridges from all manifests.
 
- - property Superuser : s
+ - property Current : s
 
  The currently active superuser bridge, or "none" if none is active.
 
