@@ -223,14 +223,6 @@ Shell navigation:
 
   The choice of key will be remembered for the next connection to this machine, just like the "Login".
 
-- The [PRIVS] thing shows whether or not the user has superuser powers.  It is not shown for root, but for any other user, regardless of whether they can actually gain superuser powers or not.  It can drop or gain superuser powers.  When gaining privs, a password prompt only appears when necessary:
-
-       Credentials for unlocking privileged tasks
-
-       Password:     ________________________
-
-- When sudo doesn't ask for a password, there still is a confirmation dialog before reloading everything.
-
 ---------------------
 
 ### Discussion
