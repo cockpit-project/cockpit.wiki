@@ -1,0 +1,216 @@
+Superuser bridges are described in the manifests.  They are identified
+as superuser bridges and each gets a symbolic id and short textual i18n
+title.  They are exposed via the bridge D-Bus API in a property.
+
+    "bridges": [
+        {
+            "superuser": {
+              "id": "pkexec",
+              "title": "Polkit"
+            }
+            "match": { "superuser": null },
+            "spawn": [ "@PKEXEC@", "--disable-internal-agent",
+                       "cockpit-bridge", "--privileged" ],
+        },
+        {
+            "superuser": {
+              "id": "sudo",
+              "title": "Sudo"
+            }
+            "match": { "superuser": null },
+            "environ": [ "SUDO_ASKPASS=@libexecdir@/cockpit-askpass" ],
+            "spawn": [ "@SUDO@", "-A", "cockpit-bridge", "--privileged" ],
+        }
+    ]
+
+The "init" message from the bridge has a new "features" element:
+
+    { "features": { "explicit-superuser": true } }
+
+This means that the bridge understands the new "superuser" element in
+the "init" message from cockpit-ws.
+
+The "init" message from cockpit-ws to a bridge contains a new element
+to request or prevent starting of a superuser bridge at login:
+
+    { "superuser": false }
+
+    { "superuser": { "id": "sudo", "password": "..." } }
+
+When "superuser" is false, the bridge will not start a superuser
+bridge.  All channel openings requesting one will fail instead of
+trying to start "sudo".
+
+When "superuser" is not false, the bridge will immediately start the
+requested superuser bridge and use the provided password.  If there
+are other PAM prompts, starting will fail.  No other channels are
+opened until this is done.  If the superuser bridge fails to start, no
+error is reported back to cockpit-ws, and the bridge continues to
+behave as if "superuser" was false.
+
+There is a new "cockpit.Superuser" D-Bus interface:
+
+ - property Bridges : a(ss)
+
+ List of the superuser bridges from all manifests.
+
+ - method Start (id : s)
+
+ Start the indicated superuser bridge.  This method returns once the
+ bridge is running or has definitely failed to start.  While it is
+ starting, there might be "Prompt" signals that need to be answered
+ with a call to "Answer".  The bridge itself does not ever timeout,
+ but the command spawned to get a superuser bridge might.
+
+ It's an error if there is already a superuser bridge running, or is
+ currently starting up.
+
+ - method Stop ()
+
+ Stop the current superuser bridge.  All open superuser channels will
+ be closed.
+
+ - signal Prompt (message : s, prompt : s, default : s, echo : b)
+
+ While a superuser bridge is starting up, this signal might be emitted
+ to prompt for credentials, such as a password or a 2fa code.  You
+ need to call the "Answer" method to continue the process.
+
+ - method Answer (text : s)
+
+# Flows
+
+First ever login, no superuser bridge.
+
+- login.js examines localStorage, finds nothing.
+
+- login.js authorizes with "X-Superuser: none" header
+
+- cockpit-ws remembers password
+
+- cockpit-session sends "authorize" message, gets password, start
+  ssh-agent, as usual
+
+- cockpit-ws sends { "superuser": false } init message
+
+- cockpit-ws could forget the password, but doesn't in order not to break the dashboard.
+
+- shell.js opens a superuser channel, which fails, and shows "Not privileged"
+
+Become superuser during a session.
+
+- user clicks on "Not privileged" button.
+
+- shell.js accesses cockpit.Superuser D-Bus API on current machine.
+
+- shell.js makes a dialog based on what it finds.
+
+- user selects "sudo" and clicks "Do it".
+
+- shell.js calls Start("sudo") and keeps the dialog open
+
+- cockpit-bridge spawns "sudo -A"
+
+- sudo-askpass gets invoked, outputs "authorize" message on stdout
+
+- cockpit-bridge picks up that message, keeps it pending, and emits a
+  "Prompt" D-Bus signal
+
+- shell.js gets the "Prompt" signal and changes the dialog
+  appropriately.
+
+- user inputs answer, hits "Do it" again.
+
+- shell.js calls "Answer"
+
+- cockpit-bridge replies to the pending "authorize" message.
+
+- sudo is happy and the privileged bridge starts
+
+- cockpit-bridge replies to the "Start" method.
+
+- shell.js makes a note in localStorage that the "sudo" superuser
+  bridge is active.
+
+- shell.js reloads everything.
+
+- shell.js opens a superuser channel, which succeeds, and shows "Privileged"
+
+Login and become superuser immediately.
+
+- login.js examines localStorage, finds that a "sudo" superuser bridge
+  should be started.
+
+- login.js authorizes with "X-Superuser: sudo" header
+
+- cockpit-ws remembers password
+
+- cockpit-session sends "authorize" message, gets password, start
+  ssh-agent, as usual
+
+- cockpit-ws sends { "superuser": { "id": "sudo", "password": "..." } } init message
+
+- cockpit-ws could forget the password, but doesn't in order not to break the dashboard.
+
+- shell.js opens a superuser channel, which succeeds, and shows "Privileged"
+
+Cease being superuser during session
+
+- user clicks on "Privileged" button.
+
+- shell.js opens dialog saying that user is currently superuser via
+  "Sudo".
+
+- user clicks "Do it"
+
+- shell.js calls "Stop" method
+
+- cockpit-bridge sends "logout" to superuser bridge and waits for it to exit
+
+- cockpit-bridge replies to "Stop" method
+
+- shell.js makes a note in localStorage that no superuser bridge is
+  active.
+
+- shell.js reloads everything.
+
+- shell.js opens a superuser channel, which fails, and shows "Not privileged"
+
+## Discussion
+
+Cockpit already passes semi-complex "authorize" control messages
+around to implement prompting during login.  One option would be to
+build on that and bubble the "authorize" messages all the way from
+sudo-askpass to shell.js.  However, with multi-hop "authorize"
+messages we need to be sure where they come from and not mix them up.
+With sudo on remote machines we would have to bubble the "authorize"
+messages over two bridges from both sudo and ssh.  If we keep
+"authorize" messages single hop and do the rest with D-Bus, things
+become immediately clear.
+
+When starting a SSH bridge, the parent bridge also needs to dtrt with
+the "init" message, so we should plan for code sharing between
+cockpit-ws and cockpit-bridge here.
+
+If there is only one superuser bridge defined in the manifests, the
+shell would start it right away when the user clicks "Not privileged",
+without showing any dialog.  In this case, when the call to Start is
+done, the shell should not immediately reload everything and show a
+quick confirmation dialog before doing that.
+
+### New shell with old bridge
+
+legacy shell behavior when init doesn't have "explicit-superuser"
+feature: Set flag and ask people to login again.  Do the old thing
+when dropping.
+
+If cockpit-ws would pass { "superuser-bridge": false } to a new
+bridge, it will now withhold the password for "authorize" messages
+from "sudo".  TBD - how to determine which messages are from sudo.
+All the "plain1" ones?
+
+### Old shell with new bridge
+
+legacy bridge behavior when init doesn't have
+"start-superuser-bridge": start superuser bridge on demand, forward
+authorize
