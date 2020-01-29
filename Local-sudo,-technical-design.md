@@ -1,27 +1,5 @@
 Superuser bridges are described in the manifests.  They are identified
-as superuser bridges and each gets a symbolic id and short textual i18n
-title.  They are exposed via the bridge D-Bus API in a property.
-
-    "bridges": [
-        {
-            "superuser": {
-              "id": "pkexec",
-              "title": "Polkit"
-            }
-            "match": { "superuser": null },
-            "spawn": [ "@PKEXEC@", "--disable-internal-agent",
-                       "cockpit-bridge", "--privileged" ],
-        },
-        {
-            "superuser": {
-              "id": "sudo",
-              "title": "Sudo"
-            }
-            "match": { "superuser": null },
-            "environ": [ "SUDO_ASKPASS=@libexecdir@/cockpit-askpass" ],
-            "spawn": [ "@SUDO@", "-A", "cockpit-bridge", "--privileged" ],
-        }
-    ]
+as superuser bridges via the existing `privileged` field.  Each superuser bridge gets a unique symbolic id that is automatically derived from the `spawn` option of the bridge. They are exposed via the bridge D-Bus API in a property.
 
 The "init" message from the bridge has a new "features" element:
 
@@ -50,9 +28,9 @@ behave as if "superuser" was false.
 
 There is a new "cockpit.Superuser" D-Bus interface:
 
- - property Bridges : a(ss)
+ - property Bridges : as
 
- List of the superuser bridges from all manifests.
+ List of the superuser bridges from all manifests, as an array of their ids.
 
  - property Current : s
 
@@ -188,11 +166,15 @@ When starting a SSH bridge, the parent bridge also needs to dtrt with
 the "init" message, so we should plan for code sharing between
 cockpit-ws and cockpit-bridge here.
 
+With our current manifests, we would have "pkexec" and "sudo" superuser bridges.
+Since we want to expose to the user the full PAM conversation (or similar) that a superuser
+bridge does, we let the user first choose which supweruser bridge to use.  If this is deemed to be bad UX, we should only configure one superuser bridge, probably the "sudo" one.
+
 If there is only one superuser bridge defined in the manifests, the
 shell would start it right away when the user clicks "Not privileged",
 without showing any dialog.  In this case, when the call to Start is
-done, the shell should not immediately reload everything and show a
-quick confirmation dialog before doing that.
+done without any prompting in between, the shell should not immediately
+reload everything and show a quick confirmation dialog before doing that.
 
 ### New shell with old bridge
 
@@ -219,9 +201,9 @@ authorize
 
  * pitti: I'm not a fan of showing an option to select between sudo and polkit, TBH. I see how this could be relevant in specific situations (custom sudo or custom polkit rules), but for the vast majority of users it would just be  confusion. *If* we are going to do that for the "teach the user how Linux works" aspect, then let's please not i18n the title, and in fact drop it completely. We can just show the command (`basename(spawn[0])`). This would also collapse the need for a separate `superuser` object in the manifest.
 
- * mvo: Having proper PAM conversations pretty much requires that we are only interacting with a single superuser bridge, right?  The way to avoid having the user select one is to only configure one superuser bridge, I'd say. So we might want to change our default config to just "sudo" (or just "pkexec") and document how people can change that.
+ * mvo: Having proper PAM conversations pretty much requires that we are only interacting with a single superuser bridge, right?  The way to avoid having the user select one is to only configure one superuser bridge, I'd say. So we might want to change our default config to just "sudo" (or just "pkexec") and document how people can change that. [DONE]
 
- * mvo: So, what about keeping `privileged: true` and deriving the id from the spawn option, like you propose? I would drop the title from the D-Bus API, with the expectation that most people will not actually see the option to choose a bridge since we will configure only one. But the shell would be ready for that.
+ * mvo: So, what about keeping `privileged: true` and deriving the id from the spawn option, like you propose? I would drop the title from the D-Bus API, with the expectation that most people will not actually see the option to choose a bridge since we will configure only one. But the shell would be ready for that. [DONE]
 
  * pitti: Similarly, `"superuser" and `"match": { "superuser": null }` are now very redundant -- could we ever have one without the other?
 
