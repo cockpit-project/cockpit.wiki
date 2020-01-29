@@ -217,6 +217,12 @@ authorize
 
  * pitti: We recently introduced `"privileged": true` to the shell's manifest for the root bridges. Your current design removes this again and replaces it with the `"superuser":` object. We could probably get away with this API break, given that nothing else outside of cockpit uses that  yet, but it's a bit awkward.
 
- * Similarly, `"superuser" and `"match": { "superuser": null }` are now very redundant -- could we ever have one without the other?
+ * pitti: I'm not a fan of showing an option to select between sudo and polkit, TBH. I see how this could be relevant in specific situations (custom sudo or custom polkit rules), but for the vast majority of users it would just be  confusion. *If* we are going to do that for the "teach the user how Linux works" aspect, then let's please not i18n the title, and in fact drop it completely. We can just show the command (`basename(spawn[0])`). This would also collapse the need for a separate `superuser` object in the manifest.
 
- * I'm not a fan of showing an option to select between sudo and polkit, TBH. I see how this could be relevant in specific situations (custom sudo or custom polkit rules), but for the vast majority of users it would just be  confusion. *If* we are going to do that for the "teach the user how Linux works" aspect, then let's please not i18n the title, and in fact drop it completely. We can just show the command (`basename(spawn[0])`). This would also collapse the need for a separate `superuser` object in the manifest.
+ * mvo: Having proper PAM conversations pretty much requires that we are only interacting with a single superuser bridge, right?  The way to avoid having the user select one is to only configure one superuser bridge, I'd say. So we might want to change our default config to just "sudo" (or just "pkexec") and document how people can change that.
+
+ * mvo: So, what about keeping `privileged: true` and deriving the id from the spawn option, like you propose? I would drop the title from the D-Bus API, with the expectation that most people will not actually see the option to choose a bridge since we will configure only one. But the shell would be ready for that.
+
+ * pitti: Similarly, `"superuser" and `"match": { "superuser": null }` are now very redundant -- could we ever have one without the other?
+
+ * mvo: I had the same thought. What do you prefer? Keeping the `match` or keeping `privileged`?  Both seem a bit magical to me.  But given that we have `privileged` already in there, maybe we just keep both.
