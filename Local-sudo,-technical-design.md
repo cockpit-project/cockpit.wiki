@@ -187,6 +187,8 @@ bridge, it will now withhold the password for "authorize" messages
 from "sudo".  TBD - how to determine which messages are from sudo.
 All the "plain1" ones?
 
+Since superuser bridges are no longer started on demand via `open` control commands, they must be "non-dynamic peers", i.e. they must not use any `${...}` expansion in their `spawn` line.  We don't have any channel options when starting a superuser bridge.
+
 If there is no D-Bus API, open a superuser channel to figure out whether session has superuser powers or not.
 
 ### Old shell with new bridge
