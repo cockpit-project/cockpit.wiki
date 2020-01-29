@@ -212,3 +212,11 @@ If there is no D-Bus API, open a superuser channel to figure out whether session
 legacy bridge behavior when init doesn't have
 "start-superuser-bridge": start superuser bridge on demand, forward
 authorize
+
+## Review comments/discussion
+
+ * pitti: We recently introduced `"privileged": true` to the shell's manifest for the root bridges. Your current design removes this again and replaces it with the `"superuser":` object. We could probably get away with this API break, given that nothing else outside of cockpit uses that  yet, but it's a bit awkward.
+
+ * Similarly, `"superuser" and `"match": { "superuser": null }` are now very redundant -- could we ever have one without the other?
+
+ * I'm not a fan of showing an option to select between sudo and polkit, TBH. I see how this could be relevant in specific situations (custom sudo or custom polkit rules), but for the vast majority of users it would just be  confusion. *If* we are going to do that for the "teach the user how Linux works" aspect, then let's please not i18n the title, and in fact drop it completely. We can just show the command (`basename(spawn[0])`). This would also collapse the need for a separate `superuser` object in the manifest.
