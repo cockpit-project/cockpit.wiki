@@ -1,5 +1,5 @@
 ## Overview
-Deploy the Cockpit with LetsEncrypt without a webserver.  
+Deploy the Cockpit with LetsEncrypt without a webserver. Cockpit will be run as daemon from systemd   
 For the configuration with apache follow this guide: [Proxying Cockpit over Apache with LetsEncrypt](https://github.com/cockpit-project/cockpit/wiki/Proxying-Cockpit-over-Apache-with-LetsEncrypt)
 
 ## TLS/SSL certificate with Let's Encrypt
@@ -15,7 +15,7 @@ Create somewere this script and replace your domain: update-cockpit-cert-from-le
 
     DOMAIN=COCKPIT.YOUR-DOMAIN.COM
 
-    echo "create /etc/systemd/system/cockpit.socket.d/listen.conf"
+    echo "create /etc/systemd/system/cockpit.socket.d/listen.conf for rut it as daemon on port 443"
     cat <<EOF > /etc/systemd/system/cockpit.socket.d/listen.conf
     [Socket]
     ListenStream= 
@@ -36,8 +36,10 @@ Create somewere this script and replace your domain: update-cockpit-cert-from-le
 You need to run this script as a cronjob. I´m not sure how the best methode ist. 
 
 ## ToDo
-It would be greath, if you could define on the configuration to use the domain with the form from letsencrypt.  
-Maybe replace the selfcertificate with this as default. 
+It would be greath, if you could define on the configuration to use the domain with the form from letsencrypt. 
+Maybe a empty file like "/etc/cockpit/ws-certs.d/letsencrypt-COCKPIT.YOUR-DOMAIN.COM" or similar. So it is not necesary to define a cronjob to update the configuration. 
+
+Maybe replace the selfcertificate with this solution as default. 
 
  
 
