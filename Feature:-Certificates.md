@@ -48,3 +48,4 @@ We should implement as many solutions as we can. Some of these will work in some
    - see [remotectl](https://cockpit-project.org/guide/latest/remotectl.8) & docs at [cockpit-ws #cockpit-ws-transport](https://cockpit-project.org/guide/latest/cockpit-ws.8#cockpit-ws-transport)
 2. [Cockpit Guide: HTTPS](https://cockpit-project.org/guide/latest/https)
 3. [FreeIPA integration](https://cockpit-project.org/blog/cockpit-169.html#system-request-freeipa-ssl-certificate-for-cockpits-web-server)
+4. Docu for use with LetsEncrypt withou apache: https://github.com/cockpit-project/cockpit/wiki/Cockpit-with-LetsEncrypt
