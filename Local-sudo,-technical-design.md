@@ -176,26 +176,15 @@ without showing any dialog.  In this case, when the call to Start is
 done without any prompting in between, the shell should not immediately
 reload everything and show a quick confirmation dialog before doing that.
 
-### New shell with old bridge
+Compatability here is only concerned with the bastion host case, where login+ws and shell+bridge are not necessarily the same version.  (But login and ws are always the same version, and shell+bridge as well.  Shell and bridge might be different versions when we start looking at multiple machines, but not just yet.)
 
-legacy shell behavior when init doesn't have "explicit-superuser"
-feature: Set flag and ask people to login again.  Do the old thing
-when dropping.
+### New login/ws with old shell/bridge
 
-If cockpit-ws would pass { "superuser-bridge": false } to a new
-bridge, it will now withhold the password for "authorize" messages
-from "sudo".  TBD - how to determine which messages are from sudo.
-All the "plain1" ones?
+Ws doesn't see `explicit-superuser: true` in init message from bridge.  Ws will reply once to `plain1` auth messages with stored password and then forget it.  Ws initially always remembers password, as if the old "Reuse my password for privileged tasks" checkbox would always be on.  "logout" message with `disconnect: false` needs to work.
 
-Since superuser bridges are no longer started on demand via `open` control commands, they must be "non-dynamic peers", i.e. they must not use any `${...}` expansion in their `spawn` line.  We don't have any channel options when starting a superuser bridge.
+### Old login/ws with new shell/bridge
 
-If there is no D-Bus API, open a superuser channel to figure out whether session has superuser powers or not.
-
-### Old shell with new bridge
-
-legacy bridge behavior when init doesn't have
-"start-superuser-bridge": start superuser bridge on demand, forward
-authorize
+Bridge doesn't see `superuser` option in init message.  Bridge doesn't poison privileged bridges on startup, sends "plain1" authorize messages when prompting.
 
 ## Review comments/discussion
 
