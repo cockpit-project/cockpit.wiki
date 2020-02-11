@@ -184,7 +184,7 @@ Ws doesn't see `explicit-superuser: true` in init message from bridge.  Ws will 
 
 ### Old login/ws with new shell/bridge
 
-Bridge doesn't see `superuser` option in init message.  Bridge doesn't poison privileged bridges on startup, sends "plain1" authorize messages when prompting.
+Bridge doesn't see `superuser` option in init message.  Bridge uses old-style on-demand starting of all privileged bridges, sends "plain1" authorize messages when prompting.
 
 ## Review comments/discussion
 
