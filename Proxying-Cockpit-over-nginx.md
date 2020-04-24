@@ -104,6 +104,8 @@ You will also need to let Cockpit know that you are serving the requests from a 
 
 ```
 [WebService]
+Origins = https://domain.tld wss://domain.tld
+ProtocolHeader = X-Forwarded-Proto
 UrlRoot=/secret
 ```
 
