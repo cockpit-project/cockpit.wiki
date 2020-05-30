@@ -71,6 +71,7 @@ If all else fails you can use cockpits self signed certificates which are stored
 
 ### 502 Bad Gateway & SELinux 
 If SELinux is enabled, change boolean setting (solves 502 gateway error):
+
 `setsebool -P httpd_can_network_connect on`
 
 
