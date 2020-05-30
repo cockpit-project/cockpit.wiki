@@ -69,7 +69,7 @@ Alternatively if you don't require a valid certificate you can [generate your ow
 
 If all else fails you can use cockpits self signed certificates which are stored in `/etc/cockpit/ws-certs.d/`. To do this you will need to split the `0-self-signed.cert` into two files, one containing the key and one containing the certificate.
 
-##502 Bad Gateway & SELinux 
+### 502 Bad Gateway & SELinux 
 If SELinux is enabled, change boolean setting (solves 502 gateway error):
 `setsebool -P httpd_can_network_connect on`
 
