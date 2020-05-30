@@ -11,7 +11,7 @@ Get certificate, replace E-Mail and Domain with yours:
 You don´t need a cronjob anymore. Cerbot package make it for you.  
 
 ## cockpit configuration
-Create somewere this script and replace your domain: update-cockpit-cert-from-letsencrypt.sh  
+Create somewhere this script and replace your domain: update-cockpit-cert-from-letsencrypt.sh  
 
     DOMAIN=COCKPIT.YOUR-DOMAIN.COM
 
@@ -33,13 +33,13 @@ Create somewere this script and replace your domain: update-cockpit-cert-from-le
 
     echo "Check Cockpit https://$DOMAIN/" 
 
-You need to run this script as a cronjob. I´m not sure how the best methode ist. 
+You need to run this script as a cronjob. I´m not sure how the best method is. 
 
 ## ToDo
-It would be greath, if you could define on the configuration to use the domain with the form from letsencrypt. 
-Maybe a empty file like "/etc/cockpit/ws-certs.d/letsencrypt-COCKPIT.YOUR-DOMAIN.COM" or similar. So it is not necesary to define a cronjob to update the configuration. 
+It would be great, if you could define on the configuration to use the domain with the form from letsencrypt. 
+Maybe a empty file like "/etc/cockpit/ws-certs.d/letsencrypt-COCKPIT.YOUR-DOMAIN.COM" or similar. So it is not necessary to define a cronjob to update the configuration. 
 
-Maybe replace the selfcertificate with this solution as default. 
+Maybe replace the self-certificate with this solution as default. 
 
  
 
