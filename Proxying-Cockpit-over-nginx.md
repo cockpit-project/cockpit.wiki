@@ -55,10 +55,6 @@ server {
 }
 ```
 
-##SELinux
-If SELinux is enabled, change boolean setting:
-`setsebool -P httpd_can_network_connect on`
-
 > **_NOTE:_** Since Cockpit automatically handles the http to https redirect you can have one server block which covers both http and https connections.
 
 Once you have added the new virtual host block you will need to restart nginx.
@@ -72,6 +68,11 @@ It is recommended you generate a valid, signed certificate for your server, you 
 Alternatively if you don't require a valid certificate you can [generate your own certificate](https://www.digitalocean.com/community/tutorials/openssl-essentials-working-with-ssl-certificates-private-keys-and-csrs#generating-ssl-certificates). This approach is only recommended for testing as you will get browser security warnings notifying you the connection is not secure.
 
 If all else fails you can use cockpits self signed certificates which are stored in `/etc/cockpit/ws-certs.d/`. To do this you will need to split the `0-self-signed.cert` into two files, one containing the key and one containing the certificate.
+
+##502 Bad Gateway & SELinux 
+If SELinux is enabled, change boolean setting (solves 502 gateway error):
+`setsebool -P httpd_can_network_connect on`
+
 
 ## Other configurations
 
