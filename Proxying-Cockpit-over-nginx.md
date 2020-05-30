@@ -55,6 +55,10 @@ server {
 }
 ```
 
+##SELinux
+If SELinux is enabled, change boolean setting:
+`setsebool -P httpd_can_network_connect on`
+
 > **_NOTE:_** Since Cockpit automatically handles the http to https redirect you can have one server block which covers both http and https connections.
 
 Once you have added the new virtual host block you will need to restart nginx.
