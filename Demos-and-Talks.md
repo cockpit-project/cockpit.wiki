@@ -1,6 +1,14 @@
+### 2020
+* [Authenticate to Cockpit from anywhere](https://www.youtube.com/watch?v=m92Vl-FZdA8) ([slides](https://piware.de/docs/cockpit-auth-anywhere.pdf), [notes](https://piware.de/docs/cockpit-auth-anywhere-notes.pdf)) (Martin Pitt, DevConf.cz)
+
+### 2019
+* [Your-turn key Cockpit UI in a CICD ecosystem](https://www.youtube.com/watch?v=f19UAkxmuIg) ([slides with notes](https://piware.de/docs/cockpit-ecosystem-with-notes.pdf), [slide sources](https://piware.de/gitweb/?p=talk-cockpit-ecosystem.git;a=tree)) (Martin Pitt, DevConf.cz)
+* [Set up Smart Card authentication with Cockpit 209](https://www.youtube.com/watch?v=v07cHZQsRyo) (Martin Pitt)
+
 ### 2018
 * [Cockpit - Moving towards more advanced use-cases](https://www.youtube.com/watch?v=-FV4TgaelJg&t=11s) (Lars Karlitski, Andreas Nilsson, DevConf.cz)
 * [Cockpit: A Linux Sysadmin Session in your Browser](https://www.youtube.com/watch?v=Oq6Vbwl-HqM&t=348s) (Stef Walter, FOSDEM)
+* [Is Cockpit Secure?](https://media.ccc.de/v/ASG2018-231-is_cockpit_secure) ([blog post](https://cockpit-project.org/blog/is-cockpit-secure.html)) (Stef Walter, All Systems Go)
 
 ### 2016
 * [Cockpit: A Linux Session In Your Browser](https://www.youtube.com/watch?v=KJ3JkEdi14c) (Peter Volpe, FOSDEM)
