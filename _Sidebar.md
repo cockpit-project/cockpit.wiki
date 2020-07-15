@@ -2,9 +2,9 @@
 
 [**About**](About)
 
-[**Contributing**](Contributing)
- * [Coding Guidelines](Cockpit-Coding-Guidelines)
- * [Workflow and Review Criteria](Workflow)
+[**Contributing**](../Contributing)
+ * [Coding Guidelines](../Cockpit-Coding-Guidelines)
+ * [Workflow and Review Criteria](../Workflow)
 
 **Design Guidelines**
  * [Interface Styleguide](https://github.com/cockpit-project/cockpit/wiki/Interface-Styleguide)
@@ -17,6 +17,10 @@
  * [Done](Done-Features)
  * [Template](New-Features)
 
-[**Maintenance**](https://github.com/cockpit-project/cockpit/wiki/Maintenance)
+**Team/Project guidelines**
+ * [Release process](../ReleaseProcess)
+ * [Development principles](../DevelopmentPrinciples)
+
 
 [**User Experience Research**](https://github.com/cockpit-project/cockpit/wiki/User-Experience-Research)
+ 
