@@ -1,4 +1,4 @@
-# Releases
+# Release Process
 
 We are using the [Cockpituous](https://github.com/cockpit-project/cockpituous) continuous delivery tools for Cockpit. Contact Stef or Martin for help if you need to use it or something broke with it.
 
@@ -59,7 +59,3 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
    rpm --freshen --verbose *.rpm
    ```
    Make sure the update works, go through all the pages in Cockpit (make sure you disable your `~/.local/share/cockpit for this!), and report back on bodhi with a +1. After getting enough karma (usually after a day or two), the package should automatically be pushed to stable.
-
-# Merging Pull Requests
-
-See separate [Pull Request Review Workflow](../Workflow) page.
