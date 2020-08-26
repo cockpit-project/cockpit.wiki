@@ -19,6 +19,7 @@
 
 **Team/Project guidelines**
  * [Release process](ReleaseProcess)
+ * [Sprint pilot](SprintPilot)
  * [Development principles](DevelopmentPrinciples)
 
 
