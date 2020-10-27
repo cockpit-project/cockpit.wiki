@@ -16,5 +16,6 @@ Pilot duty rotates between these team members:
  * [Katerina](https://github.com/kkoukiou)
  * [Marius](https://github.com/mvollmer)
  * [Sanne](https://github.com/Gundersanne)
+ * [Lis](https://github.com/allisonkarlitskaya)
 
 The current pilot is mentioned in the `#cockpit` Freenode IRC channel topic.
