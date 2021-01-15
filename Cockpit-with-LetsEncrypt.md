@@ -15,7 +15,7 @@ Create somewhere this script and replace your domain: update-cockpit-cert-from-l
 
     DOMAIN=COCKPIT.YOUR-DOMAIN.COM
 
-    echo "create /etc/systemd/system/cockpit.socket.d/listen.conf for rut it as daemon on port 443"
+    echo "create /etc/systemd/system/cockpit.socket.d/listen.conf for run it as daemon on port 443"
     cat <<EOF > /etc/systemd/system/cockpit.socket.d/listen.conf
     [Socket]
     ListenStream= 
