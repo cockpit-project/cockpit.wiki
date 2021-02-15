@@ -38,8 +38,9 @@ Objectives that support the high-level goal, in descending importance:
  1. A “no-change” PR becomes fully green with a 75% chance at the first attempt, and with a %95 chance after one retry
  2. Every individual test succeeds at least 90% of the time
  3. 95% of all PRs are merged without failed tests
- 4. Test results are available within 60 minutes in 95% of runs
- 5. Some queue runners are available 98% of the time (~ 1 h downtime/week)
+ 4. 95% of test runs take no more than 1 hour to execute.
+ 5. 95% of test runs spend no more than 5 minutes in the queue until they get assigned to a runner.
  6. 95% of scheduled tests run through to completion (all tests ran and status got reported to PR)
+ 7. Some queue runners are available 98% of the time (~ 1 h downtime/week)
 
 These are not very ambitious and need to be improved, but let’s start somewhere.
