@@ -35,7 +35,7 @@ At January 2021 this is brand new, and a goal that we do not currently meet.
 When the following objectives are fulfilled, we operate normally and happily. Once these drop below the mark (“exceeding error budget”), a part of the team (discussed in daily standups) stops feature development and non-urgent changes, and fixes our infrastructure and tests to get back into the agreed service level.
 
 Objectives that support the high-level goal, in descending importance:
- 1. A “no-change” PR becomes fully green with a 75% chance at the first attempt, and with a %95 chance after one retry
+ 1. A merged PR became fully green with a 75% chance at the first attempt, and with a %95 chance after one retry
  2. Every individual test succeeds at least 90% of the time
  3. 95% of all PRs are merged without failed tests
  4. 95% of test runs take no more than 1 hour to execute.
