@@ -41,6 +41,5 @@ Objectives that support the high-level goal, in descending importance:
  4. 95% of test runs take no more than 1 hour to execute.
  5. 95% of test runs spend no more than 5 minutes in the queue until they get assigned to a runner.
  6. 95% of scheduled tests run through to completion (all tests ran and status got reported to PR)
- 7. Some queue runners are available 98% of the time (~ 1 h downtime/week)
 
 These are not very ambitious and need to be improved, but let’s start somewhere.
