@@ -20,6 +20,7 @@
 **Team/Project guidelines**
  * [Release process](ReleaseProcess)
  * [Sprint pilot](SprintPilot)
+ * [SPUR – Super Picky UI Reviews](SPUR)
  * [Development principles](DevelopmentPrinciples)
 
 
