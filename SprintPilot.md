@@ -21,4 +21,4 @@ Pilot duty rotates between these team members:
  * [Marius](https://github.com/mvollmer)
  * [Simon](https://github.com/skobyda)
 
-The current pilot is mentioned in the `#cockpit` Freenode IRC channel topic.
+The current pilot is mentioned in the `#cockpit` libera.chat IRC channel topic.
