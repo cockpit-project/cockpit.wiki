@@ -62,4 +62,4 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
    kojiget cockpit-172-1.fc28
    rpm --freshen --verbose *.rpm
    ```
-   Make sure the update works, go through all the pages in Cockpit (make sure you disable your `~/.local/share/cockpit for this!), and report back on bodhi with a +1. After getting enough karma (usually after a day or two), the package should automatically be pushed to stable.
+   Make sure the update works, go through all the pages in Cockpit (make sure you disable your `~/.local/share/cockpit` for this!), and report back on bodhi with a +1. After getting enough karma (usually after a day or two), the package should automatically be pushed to stable.
