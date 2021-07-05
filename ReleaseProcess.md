@@ -54,6 +54,8 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
 1. Ask Martin to upload the new release to Debian. This step is not currently automated.
 
+1. Ask Martin or Garrett to announce the new release on [Twitter](https://twitter.com/CockpitProject/)
+
 1. Test the packages on bodhi on your machine:
    ```sh
    alias kojiget='koji download-build --arch=noarch --arch=x86_64'
