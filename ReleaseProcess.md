@@ -16,11 +16,11 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
    Let some native English speaker review the blog post for correct spelling, grammar, and legibility. Usually Garrett and Allison. Ask them to start reviewing the headings first (as that blocks the next step), and the contents later.
 
-1. Make sure you have your GPG added and verified in your [GitHub profile](https://github.com/settings/keys) so that the release actually appears as signed.
+1. If you have a GPG key, make sure it's added and verified in your [GitHub profile](https://github.com/settings/keys) so that the release actually appears as signed.
 
 1. The headings of the release notes become the "release news" summary which appears on the GitHub release page and downstream package changelogs. They are taken from the signed release tag.
 
-   Create that tag with: `git tag -s $((PREV + 1))`. As the tag description, use the format as documented in [cockpituous release](https://github.com/cockpit-project/cockpituous/tree/master/release#cockpituous-project-release-automation):
+   Create that tag with: `git tag -s $((PREV + 1))` (or `-a` if you don't have a GPG key). As the tag description, use the format as documented in [cockpituous release](https://github.com/cockpit-project/cockpituous/tree/master/release#cockpituous-project-release-automation):
 
     ```
     123
