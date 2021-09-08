@@ -1,5 +1,6 @@
 ### 2021
 * [Cockpit CI infrastructure overview](https://github.com/cockpit-project/cyborg-infra-seminar/) (Sanne Raymaekers and Martin Pitt, Cyborg Infrastructure Seminar)
+* [Using the new metrics page to debug performance issues](https://www.youtube.com/watch?v=8_NLoJBjay4&t=1s) (Matej Marusak)
 
 ### 2020
 * [Authenticate to Cockpit from anywhere](https://www.youtube.com/watch?v=m92Vl-FZdA8) ([slides](https://piware.de/docs/cockpit-auth-anywhere.pdf), [notes](https://piware.de/docs/cockpit-auth-anywhere-notes.pdf)) (Martin Pitt, DevConf.cz)
