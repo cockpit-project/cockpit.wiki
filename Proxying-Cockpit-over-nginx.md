@@ -131,7 +131,7 @@ server {
 
     location / {
         # Required to proxy the connection to Cockpit
-        proxy_pass https://127.0.0.1:9090;
+        proxy_pass https://192.168.10.15:9090;
 
         ...
     }
