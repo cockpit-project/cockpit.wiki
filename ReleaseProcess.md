@@ -36,9 +36,11 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
    Push it to cockpit's main: `git push origin $((PREV + 1))` (you might use a different origin name).
 
-1. This should trigger cockpituous release through the [release webhook](https://github.com/cockpit-project/cockpit/settings/hooks), which will call [cockpituous' release-runner](https://github.com/cockpit-project/cockpituous/tree/main/release#release-scripts) on cockpit's [release script](https://github.com/cockpit-project/cockpit/blob/main/bots/major-cockpit-release). This is a running [pod on CentOS CI](https://console.apps.ci.centos.org:8443/console/project/cockpit/browse/pods/release). It will inform about the release on IRC in #cockpit, and you can follow the release log on fedorapeople.org (link is in the IRC notification). You can watch the progress on [Actions page](https://github.com/cockpit-project/cockpit/actions/workflows/release.yml) If it does not start, or fails, ask Martin or Stef for troubleshooting.
+1. This should trigger cockpituous release through the [release workflow](https://github.com/cockpit-project/cockpit/blob/main/.github/workflows/release.yml), which will call [cockpituous' release-runner](https://github.com/cockpit-project/cockpituous/tree/main/release#release-scripts) on cockpit's [release script](https://github.com/cockpit-project/cockpit/blob/main/bots/major-cockpit-release).  You can watch the progress on [Actions page](https://github.com/cockpit-project/cockpit/actions/workflows/release.yml).
 
     Depending on how loaded the Fedora koji and COPR builders are, this can easily take an hour or two.
+
+1. Repeat the tagging for the other projects which should be released.
 
 1. Verify that the new version is:
 
