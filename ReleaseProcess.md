@@ -10,7 +10,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
 1. Look at [the list of closed issues with the release-note label](https://github.com/cockpit-project/cockpit/issues?q=label%3Arelease-note+is%3Aclosed) for likely inclusions into the release notes.  Review the changes since the previous release with `git shortlog $PREV..` and pick out other noteworthy bits. Stick to new features and ignore changes to bots/, tests, non-critical bug fixes.
 
-1. From that, draft a new release note blog post on the [cockpit-project.org repo](https://github.com/cockpit-project/cockpit-project.github.io/) in a pull request (from your own forked repo). Describe user-visible changes from a user's (not developer's) point of view. Include screencasts, screenshots, and thank external contributors. Use the `master` branch in your repository, then you get an automatically rendered page once you enable [GitHub pages](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/#enabling-github-pages-to-publish-your-site-from-master-or-gh-pages) for your cloned repo.  Remove the `release-note` label as you include items in the notes.
+1. From that, draft a new release note blog post on the [cockpit-project.org repo](https://github.com/cockpit-project/cockpit-project.github.io/) in a pull request (from your own forked repo). Describe user-visible changes from a user's (not developer's) point of view. Include screencasts, screenshots, and thank external contributors. Use the `main` branch in your repository, then you get an automatically rendered page once you enable [GitHub pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) for your cloned repo.  Remove the `release-note` label as you include items in the notes.
 
    As an example, look at the release notes of [Cockpit 169](https://cockpit-project.org/blog/cockpit-169.html) (with a video) which was done in [PR #177](https://github.com/cockpit-project/cockpit-project.github.io/pull/177), or [Cockpit 171](https://cockpit-project.org/blog/cockpit-171.html) (with external contributions) which was done in [PR #185](https://github.com/cockpit-project/cockpit-project.github.io/pull/185). Both PRs refer to the preview page.
 
@@ -20,7 +20,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
 1. The headings of the release notes become the "release news" summary which appears on the GitHub release page and downstream package changelogs. They are taken from the signed release tag.
 
-   Create that tag with: `git tag -s $((PREV + 1))` (or `-a` if you don't have a GPG key). As the tag description, use the format as documented in [cockpituous release](https://github.com/cockpit-project/cockpituous/tree/master/release#cockpituous-project-release-automation):
+   Create that tag with: `git tag -s $((PREV + 1))` (or `-a` if you don't have a GPG key). As the tag description, use the format as documented in [cockpituous release](https://github.com/cockpit-project/cockpituous/tree/main/release#cockpituous-project-release-automation):
 
     ```
     123
@@ -30,9 +30,9 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
     - Fix wrong color on the bikeshed
     ```
 
-   Push it to cockpit's master: `git push origin $((PREV + 1))` (you might use a different origin name).
+   Push it to cockpit's main: `git push origin $((PREV + 1))` (you might use a different origin name).
 
-1. This should trigger cockpituous release through the [release webhook](https://github.com/cockpit-project/cockpit/settings/hooks), which will call [cockpituous' release-runner](https://github.com/cockpit-project/cockpituous/tree/master/release#release-scripts) on cockpit's [release script](https://github.com/cockpit-project/cockpit/blob/master/bots/major-cockpit-release). This is a running [pod on CentOS CI](https://console.apps.ci.centos.org:8443/console/project/cockpit/browse/pods/release). It will inform about the release on IRC in #cockpit, and you can follow the release log on fedorapeople.org (link is in the IRC notification). You can watch the progress on [Actions page](https://github.com/cockpit-project/cockpit/actions/workflows/release.yml) If it does not start, or fails, ask Martin or Stef for troubleshooting.
+1. This should trigger cockpituous release through the [release webhook](https://github.com/cockpit-project/cockpit/settings/hooks), which will call [cockpituous' release-runner](https://github.com/cockpit-project/cockpituous/tree/main/release#release-scripts) on cockpit's [release script](https://github.com/cockpit-project/cockpit/blob/main/bots/major-cockpit-release). This is a running [pod on CentOS CI](https://console.apps.ci.centos.org:8443/console/project/cockpit/browse/pods/release). It will inform about the release on IRC in #cockpit, and you can follow the release log on fedorapeople.org (link is in the IRC notification). You can watch the progress on [Actions page](https://github.com/cockpit-project/cockpit/actions/workflows/release.yml) If it does not start, or fails, ask Martin or Stef for troubleshooting.
 
     Depending on how loaded the Fedora koji and COPR builders are, this can easily take an hour or two.
 
