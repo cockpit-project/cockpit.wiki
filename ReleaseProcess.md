@@ -20,7 +20,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
    Finally, remove the `release-note` label for the PRs which got included.
 
-1. If you have a GPG key, make sure it's added and verified in your [GitHub profile](https://github.com/settings/keys) so that the release actually appears as signed.
+1. If you have a GPG key, make sure it's added and verified in your [GitHub profile](https://github.com/settings/keys) so that the release actually appears as signed. If you don't have nor want one, ask someone else in the team to push the tag for you.
 
 1. The headings of the release notes become the "release news" summary which appears on the GitHub release page and downstream package changelogs. They are taken from the signed release tag.
 
