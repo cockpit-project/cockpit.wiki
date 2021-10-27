@@ -46,7 +46,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
    - current on the [cockpit documentation site](https://cockpit-project.org/guide/latest/).
    - present on [Fedora bodhi](https://bodhi.fedoraproject.org/updates/?packages=cockpit) for testing and landing.
 
-1. Land the pull request for the release announcement.
+1. Add the bodhi URLs to the release announcement blog post and merge it.
 
 1. Create a textual release announcement and send it to [cockpit-devel@lists.fedorahosted.org](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/) and CC: [server@lists.fedoraproject.org](https://lists.fedorahosted.org/archives/list/server@lists.fedoraproject.org/). Also BCC: two Red Hat internal mailing lists (ask Martin or Stef about these).
 
