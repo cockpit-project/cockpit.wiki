@@ -52,7 +52,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
 1. Add the bodhi URLs to the release announcement blog post and merge it.
 
-1. Create a textual release announcement and send it to [cockpit-devel@lists.fedorahosted.org](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/) and CC: [server@lists.fedoraproject.org](https://lists.fedorahosted.org/archives/list/server@lists.fedoraproject.org/). Also BCC: two Red Hat internal mailing lists (ask Martin or Stef about these).
+1. Create a textual release announcement and send it to [cockpit-devel@lists.fedorahosted.org](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/) and CC: [server@lists.fedoraproject.org](https://lists.fedorahosted.org/archives/list/server@lists.fedoraproject.org/) (requires mailing list membership). Also BCC: two Red Hat internal mailing lists (ask Martin or Stef about these).
 
    Use the header, footer, and formatting like in the [Cockpit 248 announcement](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/thread/GKF32MGGJIBEXODL7KDWFGYXTMFELB4D/).
 
