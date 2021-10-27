@@ -34,7 +34,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
     - Fix wrong color on the bikeshed
     ```
 
-   Push it to cockpit's main: `git push origin $((PREV + 1))` (you might use a different origin name).
+   Push it to cockpit's main: `git push origin $((${PREV%.*} + 1))` (you might use a different origin name).
 
 1. This should trigger cockpituous release through the [release workflow](https://github.com/cockpit-project/cockpit/blob/main/.github/workflows/release.yml), which will call [cockpituous' release-runner](https://github.com/cockpit-project/cockpituous/tree/main/release#release-scripts) on cockpit's [release script](https://github.com/cockpit-project/cockpit/blob/main/bots/major-cockpit-release).  You can watch the progress on [Actions page](https://github.com/cockpit-project/cockpit/actions/workflows/release.yml).
 
