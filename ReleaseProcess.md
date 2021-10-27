@@ -8,7 +8,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
 1. Find out the previous release: `PREV=$(git describe --abbrev=0 --tags); echo $PREV`
 
-1. Look at [the list of closed issues with the release-note label](https://github.com/cockpit-project/cockpit/issues?q=label%3Arelease-note+is%3Aclosed) for likely inclusions into the release notes.  Review the changes since the previous release with `git shortlog $PREV..` and pick out other noteworthy bits. Stick to new features and ignore changes to bots/, tests, non-critical bug fixes.
+1. Look at [the list of closed issues with the release-note label](https://github.com/cockpit-project/cockpit/issues?q=label%3Arelease-note+is%3Aclosed) for likely inclusions into the release notes.  Review the changes since the previous release with `git shortlog $PREV..` and pick out other noteworthy bits. Stick to new features and ignore changes to tests and bug fixes. Do the same for our other projects, in particular [cockpit-podman](https://github.com/cockpit-project/cockpit-podman/) and [cockpit-machines](https://github.com/cockpit-project/cockpit-machines/).
 
 1. From that, draft a new release note blog post on the [cockpit-project.org repo](https://github.com/cockpit-project/cockpit-project.github.io/) in a pull request (from your own forked repo). Describe user-visible changes from a user's (not developer's) point of view. Include screencasts, screenshots, and thank external contributors. Use the `main` branch in your repository, then you get an automatically rendered page once you enable [GitHub pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) for your cloned repo.  Remove the `release-note` label as you include items in the notes.
 
@@ -48,7 +48,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
 1. Create a textual release announcement and send it to [cockpit-devel@lists.fedorahosted.org](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/) and CC: [server@lists.fedoraproject.org](https://lists.fedorahosted.org/archives/list/server@lists.fedoraproject.org/). Also BCC: two Red Hat internal mailing lists (ask Martin or Stef about these).
 
-   Use the header, footer, and formatting like in the [Cockpit 174 announcement](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/thread/WLMB4GXN5D4AURMYGVF4PFKIO63DA36I/).
+   Use the header, footer, and formatting like in the [Cockpit 248 announcement](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/thread/GKF32MGGJIBEXODL7KDWFGYXTMFELB4D/).
 
 1. Ask Martin to upload the new release to Debian. This step is not currently automated.
 
