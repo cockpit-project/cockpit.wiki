@@ -16,6 +16,7 @@ Pilot duty rotates between these team members:
 
  * [Matej](https://github.com/marusak/)
  * [Martin](https://github.com/martinpitt)
+ * [Jelle](https://github.com/jelly)
  * [Katerina](https://github.com/kkoukiou)
  * [Lis](https://github.com/allisonkarlitskaya)
  * [Marius](https://github.com/mvollmer)
