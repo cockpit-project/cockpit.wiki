@@ -12,18 +12,22 @@ For the configuration with apache follow this guide: [Proxying Cockpit over Apac
 ## cockpit configuration
 Create `/etc/letsencrypt/deploy/update_cockpit_certificate.sh` and replace your domain:  
 
-    DOMAIN=COCKPIT.YOUR-DOMAIN.COM
+```sh
+DOMAIN=COCKPIT.YOUR-DOMAIN.COM
 
-    echo "Create cert for cockpit"
-    cat /etc/letsencrypt/live/$DOMAIN/fullchain.pem > /etc/cockpit/ws-certs.d/1-my-cert.cert
-    cat /etc/letsencrypt/live/$DOMAIN/privkey.pem >> /etc/cockpit/ws-certs.d/1-my-cert.cert
+echo "Create cert for cockpit"
+cat /etc/letsencrypt/live/$DOMAIN/fullchain.pem > /etc/cockpit/ws-certs.d/1-my-cert.cert
+cat /etc/letsencrypt/live/$DOMAIN/privkey.pem >> /etc/cockpit/ws-certs.d/1-my-cert.cert
 
-    echo "Restart Daemon:"
-    echo "systemctl daemon-reload && systemctl restart cockpit.socket"
-    systemctl daemon-reload && systemctl restart cockpit.socket
+echo "Restart Daemon:"
+echo "systemctl daemon-reload && systemctl restart cockpit.socket"
+systemctl daemon-reload && systemctl restart cockpit.socket
+```
 
 After that, ensure that the script is executable:
 
-    chmod a+x /etc/letsencrypt/deploy/update_cockpit_certificate.sh
+```sh
+chmod a+x /etc/letsencrypt/deploy/update_cockpit_certificate.sh
+```
 
 
