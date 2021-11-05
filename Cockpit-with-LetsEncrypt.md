@@ -3,15 +3,14 @@ Deploy the Cockpit with LetsEncrypt without a webserver. Cockpit will be run as 
 For the configuration with apache follow this guide: [Proxying Cockpit over Apache with LetsEncrypt](https://github.com/cockpit-project/cockpit/wiki/Proxying-Cockpit-over-Apache-with-LetsEncrypt)
 
 ## TLS/SSL certificate with Let's Encrypt
-Doku: https://certbot.eff.org/lets-encrypt/debianbuster-other  
-Install cerbot:  
-`sudo apt-get install certbot`  
-Get certificate, replace E-Mail and Domain with yours:  
-`sudo certbot certonly --standalone --agree-tos --email YOUR-EMAIL-ADDRESS -d COCKPIT.YOUR-DOMAIN.COM `  
-You don´t need a cronjob anymore. Cerbot package make it for you.  
+ - Documentation: https://certbot.eff.org/lets-encrypt/debianbuster-other  
+ - Install certbot: `sudo apt-get install certbot`  
+ - Get certificate, replace E-Mail and Domain with yours:  
+
+       sudo certbot certonly --standalone --agree-tos --email YOUR-EMAIL-ADDRESS -d COCKPIT.YOUR-DOMAIN.COM
 
 ## cockpit configuration
-Create somewhere this script and replace your domain: update-cockpit-cert-from-letsencrypt.sh  
+Create `/etc/letsencrypt/deploy/update_cockpit_certificate.sh` and replace your domain:  
 
     DOMAIN=COCKPIT.YOUR-DOMAIN.COM
 
@@ -33,13 +32,8 @@ Create somewhere this script and replace your domain: update-cockpit-cert-from-l
 
     echo "Check Cockpit https://$DOMAIN/" 
 
-You need to run this script as a cronjob. I´m not sure how the best method is. 
+After that, ensure that the script is executable:
 
-## ToDo
-It would be great, if you could define on the configuration to use the domain with the form from letsencrypt. 
-Maybe a empty file like "/etc/cockpit/ws-certs.d/letsencrypt-COCKPIT.YOUR-DOMAIN.COM" or similar. So it is not necessary to define a cronjob to update the configuration. 
+    chmod a+x /etc/letsencrypt/deploy/update_cockpit_certificate.sh
 
-Maybe replace the self-certificate with this solution as default. 
-
- 
 
