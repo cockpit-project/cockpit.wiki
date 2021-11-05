@@ -15,9 +15,9 @@ Create `/etc/letsencrypt/deploy/update_cockpit_certificate.sh` and replace your 
 ```sh
 DOMAIN=COCKPIT.YOUR-DOMAIN.COM
 
-echo "Create cert for cockpit"
-cat /etc/letsencrypt/live/$DOMAIN/fullchain.pem > /etc/cockpit/ws-certs.d/1-my-cert.cert
-cat /etc/letsencrypt/live/$DOMAIN/privkey.pem >> /etc/cockpit/ws-certs.d/1-my-cert.cert
+# Copy cert for cockpit
+install -m 644 /etc/letsencrypt/live/$DOMAIN/fullchain.pem /etc/cockpit/ws-certs.d/1-letsencrypt.cert
+install -m 640 -g cockpit-ws /etc/letsencrypt/live/$DOMAIN/privkey.pem /etc/cockpit/ws-certs.d/1-letsencrypt.key
 
 echo "Restart Daemon:"
 echo "systemctl daemon-reload && systemctl restart cockpit.socket"
