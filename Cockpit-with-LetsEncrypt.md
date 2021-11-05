@@ -19,9 +19,9 @@ DOMAIN=COCKPIT.YOUR-DOMAIN.COM
 install -m 644 /etc/letsencrypt/live/$DOMAIN/fullchain.pem /etc/cockpit/ws-certs.d/1-letsencrypt.cert
 install -m 640 -g cockpit-ws /etc/letsencrypt/live/$DOMAIN/privkey.pem /etc/cockpit/ws-certs.d/1-letsencrypt.key
 
-echo "Restart Daemon:"
-echo "systemctl daemon-reload && systemctl restart cockpit.socket"
-systemctl daemon-reload && systemctl restart cockpit.socket
+# force a restart to pick up new certificate; this will interrupt existing sessions!
+# if you don't do this, cockpit.service will idle-timeout a minute ,after the last session closed
+systemctl stop cockpit.service
 ```
 
 After that, ensure that the script is executable:
