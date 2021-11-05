@@ -14,14 +14,6 @@ Create `/etc/letsencrypt/deploy/update_cockpit_certificate.sh` and replace your 
 
     DOMAIN=COCKPIT.YOUR-DOMAIN.COM
 
-    echo "create /etc/systemd/system/cockpit.socket.d/listen.conf for run it as daemon on port 443"
-    cat <<EOF > /etc/systemd/system/cockpit.socket.d/listen.conf
-    [Socket]
-    ListenStream= 
-    ListenStream=9090 
-    ListenStream=443
-    EOF
-
     echo "Create cert for cockpit"
     cat /etc/letsencrypt/live/$DOMAIN/fullchain.pem > /etc/cockpit/ws-certs.d/1-my-cert.cert
     cat /etc/letsencrypt/live/$DOMAIN/privkey.pem >> /etc/cockpit/ws-certs.d/1-my-cert.cert
@@ -29,8 +21,6 @@ Create `/etc/letsencrypt/deploy/update_cockpit_certificate.sh` and replace your 
     echo "Restart Daemon:"
     echo "systemctl daemon-reload && systemctl restart cockpit.socket"
     systemctl daemon-reload && systemctl restart cockpit.socket
-
-    echo "Check Cockpit https://$DOMAIN/" 
 
 After that, ensure that the script is executable:
 
