@@ -22,7 +22,6 @@
 - [process](../ReleaseProcess) in principle: create tag, write blog post
 
 ## Our tests/CI Error Budget
-At January 2021 this is brand new, and a goal that we do not currently meet.
 
 ### High-level goal: What keeps our velocity and motivation?
  - PRs get validated in a reasonable time (queue + test run time)
@@ -41,5 +40,3 @@ Objectives that support the high-level goal, in descending importance:
  4. 95% of test runs take no more than 1 hour to execute.
  5. 95% of test runs spend no more than 5 minutes in the queue until they get assigned to a runner.
  6. 95% of scheduled tests run through to completion (all tests ran and status got reported to PR)
-
-These are not very ambitious and need to be improved, but let’s start somewhere.
