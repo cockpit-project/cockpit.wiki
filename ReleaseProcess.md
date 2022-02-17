@@ -46,7 +46,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
    - current and verified on the [GitHub project release page](https://github.com/cockpit-project/cockpit/releases/)
    - [built in COPR](https://copr.fedorainfracloud.org/coprs/g/cockpit/cockpit-preview/builds/)
-   - built on Dockerhub into a current [cockit/ws container](https://hub.docker.com/r/cockpit/ws/tags/)
+   - built on quay.io into a current [cockit/ws container](https://quay.io/repository/cockpit/ws?tab=tags)
    - current on the [cockpit documentation site](https://cockpit-project.org/guide/latest/).
    - present on [Fedora bodhi](https://bodhi.fedoraproject.org/updates/?packages=cockpit) for testing and landing.
 
