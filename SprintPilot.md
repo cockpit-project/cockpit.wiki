@@ -5,10 +5,11 @@ On each two-week sprint there is some designated Cockpit developer responsible f
 ## Tasks
  * [Image refreshes](https://github.com/cockpit-project/bots/pulls) and [image build failures](https://github.com/cockpit-project/bots/issues?q=is%3Aissue+is%3Aopen+label%3Abot): Investigate, debug, report, and work around/adjust/naughty regressions. There should not be any open PRs/issues that are open for longer than a few days.
  * Keep an eye on [pull requests](https://github.com/cockpit-project/cockpit/pulls), especially from outside contributors, and make sure they get responded to, get appropriate reviewers assigned, and don't get stuck on trivial things or negligence. Review PRs or ask someone to review them. Retry tests if needed.
- * Keep up with bots created PRs in all repos. These include npm-updates, po-refreshes and naughty-prune. Don't forget about cockpit-ostree, starter-kit or cockpit-podman.
+ * Keep up with bots created PRs in all repos. These include npm-updates, po-refreshes and naughty-prune: [cockpit](https://github.com/cockpit-project/cockpit/pulls?q=is%3Aopen+is%3Apr+label%3Abot), [c-podman](https://github.com/cockpit-project/cockpit-podman/pulls?q=is%3Aopen+is%3Apr+label%3Abot), [c-machines](https://github.com/cockpit-project/cockpit-machines/pulls?q=is%3Aopen+is%3Apr+label%3Abot), [c-ostree](https://github.com/cockpit-project/cockpit-ostree/pulls?q=is%3Aopen+is%3Apr+label%3Abot), [c-certificates](https://github.com/cockpit-project/cockpit-certificates/pulls?q=is%3Aopen+is%3Apr+label%3Abot), [starter-kit](https://github.com/cockpit-project/starter-kit/pulls?q=is%3Aopen+is%3Apr+label%3Abot) 
+.
  * While watching over PRs be aware of tests. Are there some stability issues? Is some test broken (report it or fix it)? Are tests slower?
  * At the end of the sprint, do the [releases](./ReleaseProcess) of all our projects that have significant changes.
- * Pilot is also a good time to invest time in improving bots and tests in general. Go wild :)
+ * Pilot is also a good time to invest time in improving bots and tests in general. Go wild 😀
 
 ## Roster
 
