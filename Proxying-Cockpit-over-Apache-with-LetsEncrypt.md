@@ -14,7 +14,7 @@ Run the following command to create an Apache virtual host file. Replace the dom
 
 Put the following text into the file.
 
-```
+```apacheconf
 <VirtualHost *:80>
  ServerName cockpit.your-domain.com
 </VirtualHost>
@@ -50,7 +50,7 @@ Now copy the certificates information into the cockpit certificate folder using 
 
 You will need to do this every time the certificate gets renewed (every 3 months).
 
-## Set up Apache Reverse Proxy
+## Set up Apache Reverse Proxy in a Subdomain
 
 To be able to proxy traffic using Apache, run the following commands to enable each of these Apache modules.
 
@@ -62,7 +62,7 @@ Then run the following command to edit the new virtual host file created by Letâ
 
 Change this file so it looks like the following.
 
-```
+```apacheconf
 <IfModule mod_ssl.c>
 <VirtualHost *:443>
   ServerName cockpit.your-domain.com
@@ -94,7 +94,7 @@ Save and close the file. Then restart Apache web server.
 
 Make sure you changed `/etc/cockpit/cockpit.conf` to include the following:
 
-```
+```ini
 [WebService]
 Origins = https://cockpit.your-domain.com http://127.0.0.1:9090
 ProtocolHeader = X-Forwarded-Proto
@@ -105,4 +105,66 @@ Restart cockpit
 
 `sudo systemctl restart cockpit.service`
 
-You can now log in to cockpit using your browser.
+You can now login to cockpit at the specified subdomain.
+
+## Set up Apache Reverse Proxy in a Subdirectory
+
+The following steps allow proxying traffic from a subdirectory of an existing Apache virtual host.  
+Important: `/cockpit/` and `/cockpit+/` are reserved. Do not use any reserved names [listed here](https://cockpit-project.org/guide/latest/cockpit.conf.5). This example will use /UrlRoot/.  
+
+Run the following command to enable all the required Apache modules.  
+
+`sudo a2enmod proxy proxy_wstunnel proxy_http ssl rewrite`  
+
+Then run the following command to edit the new virtual host file created by Letâ€™s Encrypt (certbot) client.  
+
+`sudo nano /etc/apache2/sites-enabled/cockpit.your-domain.com-le-ssl.conf`  
+
+If you are not using certbot, an example file normally exists at the following:  
+
+`sudo nano /etc/apache2/sites-available/default-ssl.conf`  
+
+Otherwise, consult your man pages/packager for the correct filepath, or follow the prior certbot tutorial, or create a site manually.
+
+Assuming you followed the prior LetsEncrypt strategy, are using the common default file, or have an existing virtual host such that the file starts with `<IfModule mod_ssl.c> <VirtualHost *:443>` and has the appropriate directives for TLS/SSL, append the following to your virtual host, replacing `UrlRoot` with your desired subdirectory name.  
+
+```apacheconf
+                SSLProxyEngine          On  # required module
+                RewriteEngine           On  # required module
+                ProxyPreserveHost       On  # required
+                ProxyRequests           Off # RECOMMENDED, disables forwarding, see https://httpd.apache.org/docs/2.4/mod/mod_proxy.html#proxyrequests
+                ProxyErrorOverride      Off # if possible, present cockpit's error pages instead of apache's
+                SSLProxyVerify          optional_no_ca # cockpit has a self-signed cert by default, therefore no CA
+                SSLProxyCheckPeerCN     Off # SSL error without this
+                SSLProxyCheckPeerName   Off # SSL error without this
+                SSLProxyCheckPeerExpire Off # recommended since potential SSL error without this
+                RequestHeader set "X-Forwarded-Proto" "https" # required by cockpit.conf
+                RewriteCond %{HTTP:Upgrade} websocket [NC] # adapted from https://httpd.apache.org/docs/2.4/mod/mod_proxy_wstunnel.html
+                RewriteCond %{HTTP:Connection} upgrade [NC]                                # when websocket in upgrade AND
+                RewriteRule "^/UrlRoot/(.*)" "wss://127.0.0.1:9090/UrlRoot/$1" [P,L]   # within UrlRoot, rewrite proxy with wss://
+                RewriteCond ${HTTP:Upgrade} !=websocket [NC]                               # when no websocket upgrade AND
+                RewriteRule "^/UrlRoot/(.*)" "https://127.0.0.1:9090/UrlRoot/$1" [P,L] # within UrlRoot, rewrite proxy with https://
+        </VirtualHost>
+</IfModule>
+```
+
+Save and close the file. Then restart Apache web server.
+
+`sudo systemctl restart apache2`
+
+Lastly, change the `/etc/cockpit/cockpit.conf` to include the following:
+
+```ini
+[WebService]
+Origins = https://your-domain.com http://127.0.0.1:9090
+ProtocolHeader = X-Forwarded-Proto
+UrlRoot = /UrlRoot/
+```
+Replace `/UrlRoot/` with your choice of subdirectory, though keep the enclosing `/`.  
+This method does not require you to disable encryption (`AllowUnencrypted = true`) since the self-signed certificate is allowed.  
+
+Restart cockpit
+
+`sudo systemctl restart cockpit.service`
+
+You can now login to cockpit at `https://your-domain.com/UrlRoot/`.
