@@ -129,21 +129,36 @@ Otherwise, consult your man pages/packager for the correct filepath, or follow t
 Assuming you followed the prior LetsEncrypt strategy, are using the common default file, or have an existing virtual host such that the file starts with `<IfModule mod_ssl.c> <VirtualHost *:443>` and has the appropriate directives for TLS/SSL, append the following to your virtual host, replacing `UrlRoot` with your desired subdirectory name.  
 
 ```apacheconf
-                SSLProxyEngine          On  # required module
-                RewriteEngine           On  # required module
-                ProxyPreserveHost       On  # required
-                ProxyRequests           Off # RECOMMENDED, disables forwarding, see https://httpd.apache.org/docs/2.4/mod/mod_proxy.html#proxyrequests
-                ProxyErrorOverride      Off # if possible, present cockpit's error pages instead of apache's
-                SSLProxyVerify          optional_no_ca # cockpit has a self-signed cert by default, therefore no CA
-                SSLProxyCheckPeerCN     Off # SSL error without this
-                SSLProxyCheckPeerName   Off # SSL error without this
-                SSLProxyCheckPeerExpire Off # recommended since potential SSL error without this
-                RequestHeader set "X-Forwarded-Proto" "https" # required by cockpit.conf
-                RewriteCond %{HTTP:Upgrade} websocket [NC] # adapted from https://httpd.apache.org/docs/2.4/mod/mod_proxy_wstunnel.html
-                RewriteCond %{HTTP:Connection} upgrade [NC]                                # when websocket in upgrade AND
-                RewriteRule "^/UrlRoot/(.*)" "wss://127.0.0.1:9090/UrlRoot/$1" [P,L]   # within UrlRoot, rewrite proxy with wss://
-                RewriteCond ${HTTP:Upgrade} !=websocket [NC]                               # when no websocket upgrade AND
-                RewriteRule "^/UrlRoot/(.*)" "https://127.0.0.1:9090/UrlRoot/$1" [P,L] # within UrlRoot, rewrite proxy with https://
+                SSLProxyEngine          On
+                # required module
+                RewriteEngine           On
+                # required module
+                ProxyPreserveHost       On
+                # required
+                ProxyRequests           Off
+                # RECOMMENDED, disables forwarding, see https://httpd.apache.org/docs/2.4/mod/mod_proxy.html#proxyrequests
+                ProxyErrorOverride      Off
+                # if possible, present cockpit's error pages instead of apache's
+                SSLProxyVerify optional_no_ca
+                # cockpit has a self-signed cert by default, therefore no CA
+                SSLProxyCheckPeerCN Off
+                # SSL error without this
+                SSLProxyCheckPeerName Off
+                # SSL error without this
+                SSLProxyCheckPeerExpire Off
+                # recommended since potential SSL error without this
+                RequestHeader set "X-Forwarded-Proto" "https"
+                # required by cockpit.conf
+                # following is adapted from https://httpd.apache.org/docs/2.4/mod/mod_proxy_wstunnel.html
+                RewriteCond %{HTTP:Upgrade} websocket [NC]
+                RewriteCond %{HTTP:Connection} upgrade [NC]
+                RewriteRule "^/UrlRoot/(.*)" "wss://127.0.0.1:9090/UrlRoot/$1" [P,L]
+                # when websocket in upgrade AND
+                # within UrlRoot, rewrite proxy with wss://
+                RewriteCond ${HTTP:Upgrade} !=websocket [NC]
+                RewriteRule "^/UrlRoot/(.*)" "https://127.0.0.1:9090/UrlRoot/$1" [P,L]
+                # when no websocket upgrade AND
+                # within UrlRoot, rewrite proxy with https://
         </VirtualHost>
 </IfModule>
 ```
