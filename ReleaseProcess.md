@@ -1,10 +1,10 @@
 # Release Process
 
-We are using the [Cockpituous](https://github.com/cockpit-project/cockpituous) continuous delivery tools for Cockpit. Contact Martin or the Cockpit team for help if you need to use it or something broke with it.
+Our releases are highly automated. Contact Martin, Allison, or ask on IRC for help if you need to use it or something broke with it.
 
-We release every other Wednesday, at the end of each agile Sprint. Detailled release procedure:
+We release every other Wednesday. Detailed release procedure:
 
-1. Issues and PRs that are urgent for the next release should have a [release-blocker label](https://github.com/cockpit-project/cockpit/labels/release-blocker). Review the list, and ask team members if they still have anything for the current release.
+1. Issues and PRs that are urgent for the next release should have a [release-blocker label](https://github.com/cockpit-project/cockpit/labels/release-blocker). Review the list, and ask team members if they still have anything for the current release. Check [cockpit-machines](https://github.com/cockpit-project/cockpit-machines/labels/release-blocker) and [cockpit-podman](https://github.com/cockpit-project/cockpit-podman/labels/release-blocker) as well.
 
 1. Find out the previous release: `PREV=$(git describe --abbrev=0 --tags); echo $PREV`
 
@@ -36,9 +36,9 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 
    Push it to cockpit's main: `git push origin $((${PREV%.*} + 1))` (you might use a different origin name).
 
-1. This should trigger cockpituous release through the [release workflow](https://github.com/cockpit-project/cockpit/blob/main/.github/workflows/release.yml), which will call [cockpituous' release-runner](https://github.com/cockpit-project/cockpituous/tree/main/release#release-scripts) on cockpit's [release script](https://github.com/cockpit-project/cockpit/blob/main/bots/major-cockpit-release).  You can watch the progress on [Actions page](https://github.com/cockpit-project/cockpit/actions/workflows/release.yml).
+1. This triggers the [GitHub release workflow](https://github.com/cockpit-project/cockpit/blob/main/.github/workflows/release.yml), which does the upstream GitHub release, updates the guide on the website, and prepares a [Cockpit Client](https://flathub.org/apps/details/org.cockpit_project.CockpitClient) [Flathub](https://flathub.org/) release. It also triggers [Packit](https://packit.dev/) to do the Fedora and our [COPR](https://copr.fedorainfracloud.org/coprs/g/cockpit/cockpit-preview/builds/) releases, controlled through [packit.yaml](https://github.com/cockpit-project/cockpit/blob/main/packit.yaml).
 
-    Depending on how loaded the Fedora koji and COPR builders are, this can easily take an hour or two.
+   The best way to watch the progress and review failure logs is to start on the [Cockpit releases page](https://github.com/cockpit-project/cockpit/releases). Click on the tagged commit (7 hex numbers), then click on the Statuses icon to the left of the commit subject (✅, ❌, or 🟡), and click on a "propose-downstream" or "rpm-build" Details link. This gets you to a `https://github.com/cockpit-project/cockpit/runs/...` page with all the relevant logs and links.
 
 1. Repeat the tagging for the other projects which should be released.
 
@@ -67,7 +67,7 @@ We release every other Wednesday, at the end of each agile Sprint. Detailled rel
 1. Test the packages on bodhi on your machine:
    ```sh
    alias kojiget='koji download-build --arch=noarch --arch=x86_64'
-   kojiget cockpit-172-1.fc28
+   kojiget cockpit-172-1.fc36
    rpm --freshen --verbose *.rpm
    ```
    Make sure the update works, go through all the pages in Cockpit (make sure you disable your `~/.local/share/cockpit` for this!), and report back on bodhi with a +1. After getting enough karma (usually after a day or two), the package should automatically be pushed to stable.
