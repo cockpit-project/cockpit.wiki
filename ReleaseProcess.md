@@ -40,6 +40,18 @@ We release every other Wednesday. Detailed release procedure:
 
    The best way to watch the progress and review failure logs is to start on the [Cockpit releases page](https://github.com/cockpit-project/cockpit/releases). Click on the tagged commit (7 hex numbers), then click on the Statuses icon to the left of the commit subject (✅, ❌, or 🟡), and click on a "propose-downstream" or "rpm-build" Details link. This gets you to a `https://github.com/cockpit-project/cockpit/runs/...` page with all the relevant logs and links.
 
+1. Packit will generate [Fedora dist-git pull requests](https://src.fedoraproject.org/rpms/cockpit/pull-requests) for Rawhide and currently supported releases. Wait for them to appear and pass the scratch build and integration test, and merge them. This step is not currently automated, but work is underway to use [osbuild fedora-bot](https://github.com/osbuild/fedora-bot). You can use it manually like this:
+
+   ```
+   git clone https://github.com/osbuild/fedora-bot
+   cd fedora-bot
+   podman run -it --rm -v .:/bot:ro ghcr.io/osbuild/fedora-bot /bot/fedora_bot.py -c cockpit:2 --apikey YOURPAGUREAPIKEY
+   ```
+
+   You can also run this without an API key for "check mode" only, or generate an API key [here](https://src.fedoraproject.org/settings#nav-api-tab).
+
+   Landing the PR will then trigger a corresponding koji build and bodhi update automatically through Packit.
+
 1. Repeat the tagging for the other projects which should be released.
 
 1. Verify that the new version is:
