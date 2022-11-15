@@ -21,5 +21,6 @@ Pilot duty rotates between these team members:
  * [Lis](https://github.com/allisonkarlitskaya)
  * [Marius](https://github.com/mvollmer)
  * [Simon](https://github.com/skobyda)
+ * [Katerina](https://github.com/kkoukiou)
 
 The current pilot is mentioned in the `#cockpit` libera.chat IRC channel topic.
