@@ -6,9 +6,29 @@ VBox support in cockpit Virtual Machines plugin
 -----------------------------------------------
 
 “Cockpit Machines,” is a plugin which interacts with libvirtd and lets users create and manage Virtual Machines. It currently only supports QEMU/KVM hypervisor driver.
-Libvirt itself has support for other virtualization drivers, including VirtualBox.
+Libvirt itself has support for other hypervisor drivers, including VirtualBox.
 
 This project is about extending cockpit-machines codebase to include support for VirtualBox driver.
+
+<details>
+  <summary>
+    Read more to get some idea of the tasks for this project:
+  </summary>
+
+* Eliminate hard-coded APIs and parameterize the hypervisor selection while keeping hardcoded Dbus paths, virsh connections APIs etc [separately ](https://github.com/cockpit-project/cockpit-machines/blob/main/src/config.js)
+
+```bash
+[kkoukiou@sequioa cockpit-machines]$ git grep -e '/org/libvirt/QEMU' -e 'qemu:///' | wc -l
+79
+```
+
+* Use [Patternfly](https://www.patternfly.org/v4/components/context-selector/) to introduce in the UI a driver selection component and let the user switch between hypervisors
+
+* Identify which APIs are supported by libvirt by each hypervisor and hide the unsupported operations from the UI
+
+It's desired approach to start conservatively by introducing a minimal set of features for the new driver and incrementally enable features while extending the test suite.
+
+</details>
 
 Technologies used: Javascript, React, python
 Knowledge of virtualization technologies is a plus
