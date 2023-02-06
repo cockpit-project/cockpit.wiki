@@ -24,7 +24,7 @@ This project is about extending cockpit-machines codebase to include support for
 
 * Use [Patternfly](https://www.patternfly.org/v4/components/context-selector/) to introduce in the UI a driver selection component and let the user switch between hypervisors
 
-* Identify which APIs are supported by libvirt by each hypervisor and hide the unsupported operations from the UI
+* Identify which APIs are supported by libvirt for each hypervisor and hide the unsupported operations from the UI
 
 It's desired approach to start conservatively by introducing a minimal set of features for the new driver and incrementally enable features while extending the test suite.
 
