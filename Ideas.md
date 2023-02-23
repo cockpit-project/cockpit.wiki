@@ -8,8 +8,6 @@ More concrete plans typically show up as [feature pages](https://github.com/cock
 
 **Set System Keyboard** Cockpit should let admins configure the keyboard layout that are used on the virtual consoles and eventually running X servers. -- @nphilipp -- [original issue #640](../issues/640)
 
-**org.freedesktop.Problems support** org.freedesktop.Problems D-Bus interface [1] has been designed for management of application failures. Currently only ABRT implements this interface, however, it would be nice if cockpit could display the detected problems. The interface has not yet been standardized thus any changes needed will be immediately included and implemented in ABRT. -- @jfilak -- [original issue #95](../issues/95)
-
 **Easy way to install firmware** An easy way to install firmware could be implemented using the fwupd daemon  https://github.com/hughsie/fwupd/blob/master/README.md -- @andreasn -- [original issue #1922](../issues/1922)
 
 **Cockpit could build and run without systemd** Some people seem to want to build and use cockpit without systemd. This would help with running on RHEL 6 for instance. Lots of work here -- @stefwalter -- [original issue #1583](../issues/1583)
