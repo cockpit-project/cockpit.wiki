@@ -2,6 +2,17 @@
 
 Here are some ideas for the GSoC program in 2023.
 
+
+Navigator plugin modernization
+------------------------------
+"[Cockpit navigator](https://github.com/45Drives/cockpit-navigator/)" is a featureful File System Browser for Cockpit - remotely browse, manage, edit, upload, and download files on your server through your web browser. 
+
+The project is about modernizing this plugin by following some new designs and rewrite the codebase it to follow the standards specified by https://github.com/cockpit-project/starter-kit/. This involves porting to to React, add tests and much more.
+
+A more detailed description of the expectation can be found [here](https://docs.google.com/document/d/1PLf4ZO1qgc_yZL1aHkWGmvg9QKGaaMmyzBkG1SbJrKA/edit?usp=sharing).
+
+
+
 VBox support in cockpit Virtual Machines plugin
 -----------------------------------------------
 
