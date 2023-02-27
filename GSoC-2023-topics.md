@@ -49,3 +49,13 @@ Technologies used: Javascript, React, python
 Related discussion: 
 https://github.com/cockpit-project/cockpit/issues/14083, 
 https://github.com/cockpit-project/cockpit/issues/8787
+
+***
+
+### Extra requirements for applicants
+A linux development environment is a must for GSoC candidate students
+
+### Contact
+The members of the cockpit team are during working hours available for answering questions at #cockpit channel on [libera IRC chat.](https://web.libera.chat/gamja/)
+
+
