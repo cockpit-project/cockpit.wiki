@@ -11,7 +11,8 @@ The project is about modernizing this plugin by following some new designs and r
 
 A more detailed description of the expectation can be found [here](https://docs.google.com/document/d/1PLf4ZO1qgc_yZL1aHkWGmvg9QKGaaMmyzBkG1SbJrKA/edit?usp=sharing).
 
-
+Size: Medium size
+Difficulty: Hard
 
 VBox support in cockpit Virtual Machines plugin
 -----------------------------------------------
@@ -47,6 +48,10 @@ Knowledge of virtualization technologies is a plus
 Related discussion: 
 https://github.com/cockpit-project/cockpit/issues/11711
 
+
+Size: Medium size
+Difficulty: Hard
+
 Disk usage analyzer new plugin
 ------------------------------
 We want to provide users with an easy way to review the use of their server's storage space. This new plugin should be able to:
@@ -61,7 +66,15 @@ Related discussion:
 https://github.com/cockpit-project/cockpit/issues/14083, 
 https://github.com/cockpit-project/cockpit/issues/8787
 
+
+Size: Medium size
+Difficulty: Hard
+
 ***
+
+### How to start contributing?
+
+https://github.com/cockpit-project/cockpit/wiki/Contributing
 
 ### Extra requirements for applicants
 A linux development environment is a must for GSoC candidate students
