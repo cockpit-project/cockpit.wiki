@@ -12,6 +12,7 @@ The project is about modernizing this plugin by following some new designs and r
 A more detailed description of the expectation can be found [here](https://docs.google.com/document/d/1PLf4ZO1qgc_yZL1aHkWGmvg9QKGaaMmyzBkG1SbJrKA/edit?usp=sharing).
 
 Size: Medium size
+
 Difficulty: Hard
 
 VBox support in cockpit Virtual Machines plugin
@@ -50,6 +51,7 @@ https://github.com/cockpit-project/cockpit/issues/11711
 
 
 Size: Medium size
+
 Difficulty: Hard
 
 Disk usage analyzer new plugin
@@ -68,6 +70,7 @@ https://github.com/cockpit-project/cockpit/issues/8787
 
 
 Size: Medium size
+
 Difficulty: Hard
 
 ***
