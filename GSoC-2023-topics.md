@@ -96,6 +96,6 @@ https://github.com/cockpit-project/cockpit/wiki/Contributing
 A linux development environment is a must for GSoC candidate students
 
 ### Contact
-The members of the cockpit team are during working hours (~8:00 - 16:00 UTC) available for answering questions at #cockpit channel on [libera IRC chat.](https://web.libera.chat/gamja/)
+The members of the cockpit team are during working hours (~8:00 - 16:00 UTC) available for answering questions at #cockpit channel on [matrix fedora chat.](https://chat.fedoraproject.org/#/room/#cockpit:fedoraproject.org)
 
 
