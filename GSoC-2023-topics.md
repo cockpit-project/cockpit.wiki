@@ -20,7 +20,8 @@ VPN support in cockpit Network plugin
 
 This project is about extending the network page to include support for VPN. It could include WireGuard and/or OpenVPN.
 
-Related discussion: https://github.com/gil-obradors/cockpit/tree/VPNSupport
+Related discussion: https://github.com/cockpit-project/cockpit/issues/16992
+Existing WIP: https://github.com/gil-obradors/cockpit/tree/VPNSupport
 
 Size: Big size
 
