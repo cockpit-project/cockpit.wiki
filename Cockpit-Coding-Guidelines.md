@@ -7,7 +7,7 @@
 * [C](#cstyle)
 * [JavaScript](#jsstyle)
 * [CSS/HTML](#cssstyle)
-* [Python](#pythonstyle) (only for testing, not a runtime or build dependency of Cockpit)
+* [Python](#pythonstyle)
 
 <a name="cstyle"/>
 
