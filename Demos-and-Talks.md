@@ -1,5 +1,6 @@
 ### 2022
  * [Tame your CI with Error Budgets](https://www.youtube.com/watch?v=yFbNCkB4SuM) (Stef Walter and Martin Pitt); [DevConf.cz](https://devconfcz2022.sched.com/event/c4b8ec3b2553b64f514a4b022c9ca949) page with slides and notes links
+ * [(Mostly) Self-testing infrastructure updates](https://github.com/cockpit-project/presentations/tree/main/cyborg-infra-seminar-2022-02) (Martin Pitt, Cyborg Infrastructure Seminar)
 
 ### 2021
 * [Cockpit CI infrastructure overview](https://github.com/cockpit-project/presentations/tree/main/cyborg-infra-seminar-2021-02) (Sanne Raymaekers and Martin Pitt, Cyborg Infrastructure Seminar)
