@@ -22,6 +22,3 @@
 * [Cockpit: A Linux Session In Your Browser](https://www.youtube.com/watch?v=KJ3JkEdi14c) (Peter Volpe, FOSDEM)
 * [What's new and what's next](https://www.youtube.com/watch?v=zdm4rsnVobw) (Peter Volpe, Dominik Perpeet, DevConf.cz)
 
-### 2015
-* [Hackfest Devconf Brno](Hackfest)
-* [Demo Talk](Demo-Talk) (slides)
