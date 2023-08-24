@@ -1,6 +1,6 @@
 # Release Process
 
-Our releases are highly automated. Contact Martin, Allison, or ask on IRC for help if you need to use it or something broke with it.
+Our releases are highly automated. Contact Martin, Allison, or ask on Matrix for help if you need to use it or something broke with it.
 
 We release every other Wednesday. Detailed release procedure:
 
