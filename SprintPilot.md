@@ -15,7 +15,7 @@ On each two-week sprint there is some designated Cockpit developer responsible f
 
 Pilot duty rotates between these team members:
 
- * [Matej](https://github.com/marusak/)
+ * [Tomas](https://github.com/tomasmatus/)
  * [Martin](https://github.com/martinpitt)
  * [Jelle](https://github.com/jelly)
  * [Lis](https://github.com/allisonkarlitskaya)
