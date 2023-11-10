@@ -37,5 +37,5 @@ Objectives that support the high-level goal, in descending importance:
  1. A merged PR became fully green with a 75% chance at the first attempt, and with a 95% chance after one retry
  2. Every individual test succeeds at least 90% of the time
  3. 95% of all PRs are merged without failed tests
- 4. 95% of test runs take no more than 1 hour between pushingi a PR and getting all results
+ 4. 95% of test runs take no more than 1 hour between pushing a PR and getting all results
  6. 95% of scheduled tests run through to completion (all tests ran and status got reported to PR)
