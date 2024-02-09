@@ -11,11 +11,6 @@
  * [Dialogs](https://github.com/cockpit-project/cockpit/wiki/HIG:-Dialogs)
  * [Product Integration](https://github.com/cockpit-project/cockpit/wiki/Product-Integration)
 
-**Features**
- * [Open](Features)
- * [Done](Done-Features)
- * [Template](New-Features)
-
 **Team/Project guidelines**
  * [Release process](ReleaseProcess)
  * [Sprint pilot](SprintPilot)
