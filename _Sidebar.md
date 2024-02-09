@@ -9,7 +9,6 @@
 **Design Guidelines**
  * [Interface Styleguide](https://github.com/cockpit-project/cockpit/wiki/Interface-Styleguide)
  * [Dialogs](https://github.com/cockpit-project/cockpit/wiki/HIG:-Dialogs)
- * [Grammar](https://github.com/cockpit-project/cockpit/wiki/Grammar)
  * [Product Integration](https://github.com/cockpit-project/cockpit/wiki/Product-Integration)
 
 **Features**
@@ -25,4 +24,3 @@
 
 
 [**User Experience Research**](https://github.com/cockpit-project/cockpit/wiki/User-Experience-Research)
-[**Report Abuse**](https://discord.com/users/1174751416829608046) 
