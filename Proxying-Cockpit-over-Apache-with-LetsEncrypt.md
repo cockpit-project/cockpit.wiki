@@ -106,6 +106,7 @@ Make sure you changed `/etc/cockpit/cockpit.conf` to include the following:
 [WebService]
 Origins = https://cockpit.your-domain.com http://127.0.0.1:9090
 ProtocolHeader = X-Forwarded-Proto
+ForwardedForHeader = X-Forwarded-For
 AllowUnencrypted = true
 ```
 
