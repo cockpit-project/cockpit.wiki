@@ -4,7 +4,7 @@ Our releases are highly automated. Contact Martin, Allison, or ask on Matrix for
 
 We release every other Wednesday. Detailed release procedure:
 
-1. Issues and PRs that are urgent for the next release should have a [release-blocker label](https://github.com/cockpit-project/cockpit/labels/release-blocker). Review the list, and ask team members if they still have anything for the current release. Check [cockpit-machines](https://github.com/cockpit-project/cockpit-machines/labels/release-blocker) and [cockpit-podman](https://github.com/cockpit-project/cockpit-podman/labels/release-blocker) as well.
+1. Issues and PRs that are urgent for the next release should have a [release-blocker label](https://github.com/cockpit-project/cockpit/labels/release-blocker). Review the list, and ask team members if they still have anything for the current release. Check [cockpit-machines](https://github.com/cockpit-project/cockpit-machines/labels/release-blocker), [cockpit-files](https://github.com/cockpit-project/cockpit-files/labels/release-blocker) and [cockpit-podman](https://github.com/cockpit-project/cockpit-podman/labels/release-blocker) as well.
 
 1. Find out the previous release: `PREV=$(git describe --abbrev=0 --tags); echo $PREV`
 
