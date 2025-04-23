@@ -63,7 +63,7 @@ We release every other Wednesday. Detailed release procedure:
 
 1. After COPR is built, run Cockpit's [build-ws-container](https://github.com/cockpit-project/cockpit/actions/workflows/build-ws-container.yml) workflow to update the [quay.io/cockpit/ws container](https://quay.io/repository/cockpit/ws?tab=tags). (This step needs to be automated)
 
-1. Add the bodhi URLs to the release announcement blog post and merge it.
+1. Merge the release blog post.
 
 1. Create a textual release announcement and send it to [cockpit-devel@lists.fedorahosted.org](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/) and CC: [server@lists.fedoraproject.org](https://lists.fedorahosted.org/archives/list/server@lists.fedoraproject.org/) (requires mailing list membership). Also BCC: two Red Hat internal mailing lists (ask Martin about these).
 
