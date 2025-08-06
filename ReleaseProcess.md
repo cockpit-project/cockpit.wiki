@@ -6,7 +6,9 @@ We release every other Wednesday. Detailed release procedure:
 
 1. Issues and PRs that are urgent for the next release should have a [release-blocker label](https://github.com/cockpit-project/cockpit/labels/release-blocker). Review the list, and ask team members if they still have anything for the current release. Check [cockpit-machines](https://github.com/cockpit-project/cockpit-machines/labels/release-blocker), [cockpit-files](https://github.com/cockpit-project/cockpit-files/labels/release-blocker) and [cockpit-podman](https://github.com/cockpit-project/cockpit-podman/labels/release-blocker) as well.
 
-1. Find out the previous release: `PREV=$(git describe --abbrev=0 --tags); echo $PREV`
+1. Find out the previous release: 
+    - bash/zsh: `PREV=$(git describe --abbrev=0 --tags); echo $PREV`
+    - fish: `set PREV $(git describe --abbrev=0 --tags); echo $PREV`
 
 1. Look at [the list of closed issues with the release-note label](https://github.com/cockpit-project/cockpit/issues?q=label%3Arelease-note+is%3Aclosed) for likely inclusions into the release notes.  Review the changes since the previous release with `git shortlog $PREV..` and pick out other noteworthy bits. Stick to new features and ignore changes to tests and bug fixes. Do the same for our other projects, in particular [cockpit-podman](https://github.com/cockpit-project/cockpit-podman/), [cockpit-files](https://github.com/cockpit-project/cockpit-files/) and [cockpit-machines](https://github.com/cockpit-project/cockpit-machines/).
 
