@@ -4,6 +4,9 @@ Our releases are highly automated. Contact Martin, Allison, Jelle, or ask on Mat
 
 We release every other Wednesday. Detailed release procedure:
 
+> [!IMPORTANT]
+> Remember to release/tag for other repos first and do cockpit repo last.
+
 1. Issues and PRs that are urgent for the next release should have a [`release-blocker`](https://github.com/search?q=org%3Acockpit-project%20sort%3Aupdated-desc%20is%3Aopen%20label%3Arelease-blocker&type=issues) label. Review the list, and ask team members if they still have anything for the current release.
 
 1. Find out the previous release: 
@@ -38,7 +41,7 @@ We release every other Wednesday. Detailed release procedure:
     - Fix wrong color on the bikeshed
     ```
 
-   Push it to cockpit's main: `git push origin $((${PREV%.*} + 1))` (you might use a different origin name).
+   Push it to the repo's main branch: `git push origin $((${PREV%.*} + 1))` (you might use a different remote/origin name).
 
 1. This triggers the [GitHub release workflow](https://github.com/cockpit-project/cockpit/blob/main/.github/workflows/release.yml), which does the upstream GitHub release, updates the guide on the website, and prepares a [Cockpit Client](https://flathub.org/apps/details/org.cockpit_project.CockpitClient) [Flathub](https://flathub.org/) release. It also triggers [Packit](https://packit.dev/) to do the Fedora and our [COPR](https://copr.fedorainfracloud.org/coprs/g/cockpit/cockpit-preview/builds/) releases, controlled through [packit.yaml](https://github.com/cockpit-project/cockpit/blob/main/packit.yaml).
 
