@@ -17,9 +17,9 @@ Pilot duty rotates between these team members:
 
  * [Martin](https://github.com/martinpitt)
  * [Jelle](https://github.com/jelly)
- * [Lis](https://github.com/allisonkarlitskaya)
  * [Marius](https://github.com/mvollmer)
- * [Tomas](https://github.com/tomasmatus)
+ * [Lis](https://github.com/allisonkarlitskaya)
  * [Freya](https://github.com/Venefilyn)
+ * [Tomas](https://github.com/tomasmatus)
 
 The current pilot is mentioned in the [cockpit Matrix channel topic](https://chat.fedoraproject.org/#/room/#cockpit:fedoraproject.org)
