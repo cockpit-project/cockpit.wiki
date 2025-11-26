@@ -13,7 +13,7 @@ We release every other Wednesday. Detailed release procedure:
     - bash/zsh: `PREV=$(git describe --abbrev=0 --tags); echo $PREV`
     - fish: `set PREV $(git describe --abbrev=0 --tags); echo $PREV`
 
-1. Look at [the list of closed issues with the release-note label](https://github.com/search?q=org%3Acockpit-project%20sort%3Aupdated-desc%20label%3Arelease-note%20is%3Aclosed&type=issues) for likely inclusions into the release notes.  Review the changes since the previous release with `git shortlog $PREV..` and pick out other noteworthy bits. Stick to new features and ignore changes to tests and bug fixes.
+1. Look at [the list of closed issues with the release-note label](https://github.com/search?q=org%3Acockpit-project+sort%3Aupdated-desc+label%3Arelease-note+is%3Aclosed+is%3Apr&type=pullrequests) for likely inclusions into the release notes. Review the changes since the previous release with `git shortlog $PREV..` and pick out other noteworthy bits. Stick to new features and ignore changes to tests and bug fixes.
 
 1. From that, draft a new release note blog post on the [cockpit-project.org repo](https://github.com/cockpit-project/cockpit-project.github.io/) in a pull request (from your own forked repo). Describe user-visible changes from a user's (not developer's) point of view. Include screencasts, screenshots, and thank external contributors. Use the `main` branch in your repository, then you get an automatically rendered page once you enable [GitHub pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) for your cloned repo.  
 
