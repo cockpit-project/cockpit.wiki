@@ -23,7 +23,7 @@ We release every other Wednesday. Detailed release procedure:
 
    Let some native English speaker review the blog post for correct spelling, grammar, and legibility. Usually Garrett and Allison. Ask them to start reviewing the headings first (as that blocks the next step), and the contents later.
 
-   Finally, remove the `release-note` label for the PRs which got included.
+   **Finally, remove the `release-note` label for the PRs which got included.**
 
 1. If you have a GPG key, make sure it's added and verified in your [GitHub profile](https://github.com/settings/keys) so that the release actually appears as signed. If you don't have nor want one, ask someone else in the team to push the tag for you.
 
