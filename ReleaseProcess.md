@@ -84,7 +84,7 @@ We release every other Wednesday. Detailed release procedure:
 
 1. Ask Lis or Freya/Venefilyn to upload the new release to Flathub.  This step is not currently automated.
 
-1. Ask Martin to announce the new release on [Mastodon](https://fosstodon.org/@Cockpit)
+1. Ask Martin or Freya/Venefilyn to announce the new release on [Mastodon](https://fosstodon.org/@Cockpit)
 
 1. Test the packages on bodhi on your machine:
    ```sh
