@@ -6,6 +6,10 @@ Cockpit runs tests against many distribution test images. This document collects
 * `fedora-rawhide`: image used for debugging Testing Farm rawhide builds, rolling release.
 * `fedora-$RELEASE`: (e.g. `fedora-44`): We support andd release to the latest two branched/stable releases at the same time. We switch to a new Fedora when the Beta/RC release is out and drop the oldest Fedora image. This happens both in the test maps as well as in `packit.yaml` release policies.
 
+## RHEL
+
+* `rhel-X-Y`: We support all current RHEL major releases, with their current Y stream. Additionally, since RHEL also has long-term support for even Y streams, we have older images for these as well. Currently only subscription-manager-cockpit actually uses these, though.
+
 ## Debian
 
 * `debian-testing`: rolling release image tracking Debian's testing repository.
