@@ -59,7 +59,7 @@ We release every other Wednesday. Detailed release procedure:
 
    Landing the PR will then trigger a corresponding koji build and bodhi update automatically through Packit.
 
-   If you need to re-run failed tests on fedora dist-git you need to add a comment with `[citest]` to the dist-git pull request.
+   If you need to re-run failed tests on fedora dist-git follow the [Packit documentation](https://packit.dev/fedora-ci/retriggering).
 
 1. Repeat the tagging for the other projects which should be released.
 
