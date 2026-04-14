@@ -31,4 +31,4 @@ Cockpit runs tests against many distribution test images. This document collects
 
 ## OpenSUSE
 
-* Tumbleweed: rolling release image, maintained by the OpenSUSE team
+* `Tumbleweed`: rolling release image, maintained by the OpenSUSE team.
