@@ -10,3 +10,8 @@ Cockpit runs tests against many distribution test images. This document collects
 
 * `debian-testing`: rolling release image tracking Debian's testing repository.
 * `debian-$CODENAME`: (for example `debian-trixie`) - tracks Debian's latest release, see [Debian release lifecycle](https://www.debian.org/releases/)
+
+## Ubuntu
+
+* `ubuntu-YYMM`: We support the current and previous LTS (which is nice for beiboot support). Once the next LTS arrives, we drop support for the oldest one.
+* `ubuntu-stable`: The latest release (with short 9 month support). Not really for users, but good to spot problems early on before they hit LTS. We often update that to the development release after the feature freeze, to spot problems even earlier.
