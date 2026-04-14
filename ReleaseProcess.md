@@ -53,6 +53,8 @@ We release every other Wednesday. Detailed release procedure:
 
    If you need to re-run failed tests on fedora dist-git follow the [Packit documentation](https://packit.dev/fedora-ci/retriggering).
 
+   If Packit's proposed update is broken and needs manual fixing a Fedora Packager can clone Packit's fork and force push to the proposed updates branch (for example `rawhide-update-propose_downstream`).
+
 1. Repeat the tagging for the other projects which should be released.
 
 1. Verify that the new version is:
