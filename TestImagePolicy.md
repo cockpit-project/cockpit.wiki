@@ -8,7 +8,7 @@ Cockpit runs tests against many distribution test images. This document collects
 
 ## RHEL
 
-* `rhel-X-Y`: We support all current RHEL major releases, with their current Y stream. Additionally, since RHEL also has long-term support for even Y streams, we have older images for these as well. Currently only subscription-manager-cockpit actually uses these, though.
+* `rhel-X-Y`: We support all current RHEL major releases. The latest Y stream is built from the nightly development composes, i.e. that is the one that will be released in the future (in the next 6 months). Additionally, since RHEL also has long-term support for even Y streams, we have older images for these as well. Currently only subscription-manager-cockpit actually uses these, though.
 
 ## CentOS
 
