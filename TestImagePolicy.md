@@ -10,6 +10,11 @@ Cockpit runs tests against many distribution test images. This document collects
 
 * `rhel-X-Y`: We support all current RHEL major releases, with their current Y stream. Additionally, since RHEL also has long-term support for even Y streams, we have older images for these as well. Currently only subscription-manager-cockpit actually uses these, though.
 
+## CentOS
+
+* `centos-X`: We support all current CentOS major releases, they are rolling.
+* `centos-X-bootc`: Corresponding bootc variants.
+
 ## Debian
 
 * `debian-testing`: rolling release image tracking Debian's testing repository.
