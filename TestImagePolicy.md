@@ -1,0 +1,1 @@
+Cockpit runs tests against several distribution test images, this document documents the lifecycle of the images.
