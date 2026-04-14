@@ -16,6 +16,7 @@
  * [Sprint pilot](SprintPilot)
  * [SPUR – Super Picky UI Reviews](SPUR)
  * [Development principles](DevelopmentPrinciples)
+ * [Test Image Policy](TestImagePolicy)
 
 
 [**User Experience Research**](https://github.com/cockpit-project/cockpit/wiki/User-Experience-Research)
