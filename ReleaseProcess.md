@@ -72,6 +72,8 @@ We release every other Wednesday. Detailed release procedure:
 
    Use the header, footer, and formatting like in the [Cockpit 248 announcement](https://lists.fedorahosted.org/archives/list/cockpit-devel@lists.fedorahosted.org/thread/GKF32MGGJIBEXODL7KDWFGYXTMFELB4D/).
 
+1. Continue with downstream release to CentOS/RHEL, follow the guide on cockpit internal [confluence page](https://redhat.atlassian.net/wiki/x/xYj3Fw).
+
 1. Ask Martin to upload the new release to Debian. This step is not currently automated.
 
 1. Ask Jelle to upload the new release to Arch Linux. This step is not currently automated.
