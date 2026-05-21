@@ -2,6 +2,12 @@
 
 ## Setting up a new backport target
 
+When we want to backport security fixes or critical bugs to an older RHEL release we maintain, we setup a backport branch.
+
+* Create a new branch based on latest tag which was packaged into the RHEL release
+* Setup a bots testmap for CI to run on the backport branch, see [this commit](https://github.com/cockpit-project/bots/commit/b3f1d8f244cd30d2a70fa353ab8bd8cd09d17911) for RHEL 9.8/10.2
+* Drop .github workflows and Packit builds/tests which are not needed see 53714076f19f5052cefaf247b1cb0df8c23fb494 and e9d2aa23fe7314eb4789ea4ef0038f7984d312bc
+
 ## Backporting procedure
 
 We maintain backport branches for issues which should be fixed in older RHEL releases. Backports should only be done via an JIRA issue (critical bug or CVE).
