@@ -1,1 +1,1 @@
-[Home](Home) / [About](About) / [Contributing](Contributing) / [Cockpit project website](http://cockpit-project.org/)
+[Home](Home) / [About](About) / [Contributing](Contributing) / [Cockpit project website](https://cockpit-project.org/)
