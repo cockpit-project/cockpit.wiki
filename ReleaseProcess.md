@@ -31,7 +31,7 @@ We release every other Wednesday. Detailed release procedure:
 
 1. The headings of the release notes become the "release news" summary which appears on the GitHub release page and downstream package changelogs. They are taken from the signed release tag.
 
-   Create that tag with: `git tag -s $((${PREV%.*} + 1))` (or `-a` if you don't have a GPG key). As the tag description, use the format as shown below. When fixing a CVE, RHEL or Fedora issue mention it in brackets. (That way it automatically propagates into the changelog of the spec file, see for example Cockpit tag [354](https://github.com/cockpit-project/cockpit/releases/tag/354) and the [packit proposed update](https://src.fedoraproject.org/rpms/cockpit/pull-request/393#_3__68)):
+   Create that tag with: `git tag -s $((${PREV%.*} + 1))` (or `-a` if you don't have a GPG key). As the tag description, use the format as shown below. When fixing a CVE, RHEL or Fedora issue mention it in brackets. That way it automatically propagates into the changelog of the spec file, see for example Cockpit tag [354](https://github.com/cockpit-project/cockpit/releases/tag/354) and the [packit proposed update](https://src.fedoraproject.org/rpms/cockpit/pull-request/393#_3__68):
 
     ```
     123
