@@ -1,4 +1,4 @@
-The [ideals of Cockpit](http://cockpit-project.org/ideals.html) says that "Users of Cockpit should feel they are interacting with the underlying Server OS, not with Cockpit." so Cockpit should only be used as a project name, and not visible to the end user.
+The [ideals of Cockpit](https://cockpit-project.org/ideals.html) says that "Users of Cockpit should feel they are interacting with the underlying Server OS, not with Cockpit." so Cockpit should only be used as a project name, and not visible to the end user.
 
 Hence, when integrating with Cockpit from another management UI, that has the ability to access a Cockpit session, it should not be called Cockpit there either.
 

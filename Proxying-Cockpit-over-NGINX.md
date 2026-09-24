@@ -12,7 +12,7 @@ For the purposes of this example we will assume:
 
 For security Cockpit will be unable to serve requests from origins it is unfamiliar with due to [cross domain limitations](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing). In our example, Cockpit will see the origin as cockpit.domain.tld however it will believe it's running on 127.0.0.1 and therefore be unable to serve the request.
 
-To make Cockpit proxy aware, you will need to modify the [Cockpit config file](http://cockpit-project.org/guide/latest/cockpit.conf.5.html) located at /etc/cockpit/cockpit.conf. This file may not exist and if it doesn't you should create it.
+To make Cockpit proxy aware, you will need to modify the [Cockpit config file](https://cockpit-project.org/guide/latest/cockpit.conf.5.html) located at /etc/cockpit/cockpit.conf. This file may not exist and if it doesn't you should create it.
 
 ```
 [WebService]

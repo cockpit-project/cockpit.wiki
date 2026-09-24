@@ -6,7 +6,7 @@ Since you're considering contributing, you are likely already using Cockpit. If 
 
 ### Getting Started
  * Check out the [git repo](https://github.com/cockpit-project/cockpit), learn how to build it and run it. Change a string in the code somewhere and make sure you can see the change in the browser. See [HACKING.md](https://github.com/cockpit-project/cockpit/blob/master/HACKING.md) for details.
- * Keep in mind the [project ideals](http://cockpit-project.org/ideals.html)
+ * Keep in mind the [project ideals](https://cockpit-project.org/ideals.html)
  * If you are looking for someplace to start developing, issues are marked [with a good-first-issue label](https://github.com/cockpit-project/cockpit/issues?q=is%3Aopen+is%3Aissue+label%3Agood-first-issue) when they are a good introduction to Cockpit and of limited scope.
  * [Documentation](https://cockpit-project.org/guide/latest/) (be aware: possible version differences)
  * [Set up integration tests](https://github.com/cockpit-project/cockpit/blob/master/test/README.md). Automated tests are an important part of Cockpit and every new feature should be accompanied by its tests.
@@ -40,7 +40,7 @@ Designs are made with open source software, including [Inkscape](https://inkscap
 
 ### Further reading
  * [Create plugins for the user interface](https://cockpit-project.org/blog/creating-plugins-for-the-cockpit-user-interface.html)
- * [Starter Kit - the turn-key template for your own pages](http://cockpit-project.org/blog/cockpit-starter-kit.html)
- * [Make your Cockpit page easily installable](http://cockpit-project.org/blog/making-a-cockpit-application.html)
+ * [Starter Kit - the turn-key template for your own pages](https://cockpit-project.org/blog/cockpit-starter-kit.html)
+ * [Make your Cockpit page easily installable](https://cockpit-project.org/blog/making-a-cockpit-application.html)
  * [Use DBUS from javascript in Cockpit](https://cockpit-project.org/blog/using-dbus-from-javascript-in-cockpit.html)
  * [Protocol for web access to system APIs](https://cockpit-project.org/blog/protocol-for-web-access-to-system-apis.html)

@@ -1,11 +1,11 @@
-### [Cockpit project homepage](http://cockpit-project.org/)
+### [Cockpit project homepage](https://cockpit-project.org/)
 
 Cockpit is a server manager that makes it easy to administer your GNU/Linux servers via a web browser.
 
 ***
 
 ### Project ideals
-The [ideals of Cockpit are described here](http://cockpit-project.org/ideals.html).
+The [ideals of Cockpit are described here](https://cockpit-project.org/ideals.html).
 
 ***
 

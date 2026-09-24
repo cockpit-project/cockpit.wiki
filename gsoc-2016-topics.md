@@ -17,7 +17,7 @@ Bonus Skills:
 * Experience working in Linux distributions
 
 Libraries and Software:
-* cockpit (http://cockpit-project.org/)
+* cockpit (https://cockpit-project.org/)
 
 Difficulty Level:
 * Beginner to intermediate
@@ -42,7 +42,7 @@ Bonus Skills:
 * Experience working in Linux distributions
 
 Libraries and Software:
-* cockpit (http://cockpit-project.org/)
+* cockpit (https://cockpit-project.org/)
 * rpm-ostree (https://github.com/projectatomic/rpm-ostree)
 
 Difficulty Level:
@@ -67,7 +67,7 @@ Bonus Skills:
 * Experience working in Linux distributions
 
 Libraries and Software:
-* cockpit (http://cockpit-project.org/)
+* cockpit (https://cockpit-project.org/)
 * rpm-ostree (https://github.com/projectatomic/rpm-ostree)
 
 Difficulty Level:
@@ -98,7 +98,7 @@ Bonus Skills:
 * Domain or directory experience
 
 Libraries and Software:
-* cockpit (http://cockpit-project.org/)
+* cockpit (https://cockpit-project.org/)
 * FreeIPA (https://www.freeipa.org/page/Main_Page)
 * Rolekit (https://fedorahosted.org/rolekit/)
 

@@ -14,7 +14,7 @@ PCP is used for both live and historical data.
 
 Without PCP, Cockpit only displays while it is running. When PCP is installed, statistics may be pulled from before Cockpit has been signed into.
 
-[This is already implemented](http://cockpit-project.org/guide/latest/feature-pcp) to some extent.
+[This is already implemented](https://cockpit-project.org/guide/latest/feature-pcp) to some extent.
 
 However, there are a few issues currently:
 - It is not obvious when PCP is installed and active versus standard charts in Cockpit

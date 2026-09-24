@@ -30,7 +30,7 @@ We should implement as many solutions as we can. Some of these will work in some
 ### To-be-implemented
 
 1. Better documentation
-   - The website should have a quick start page, linked and/or included from [the running page](http://cockpit-project.org/running.html)
+   - The website should have a quick start page, linked and/or included from [the running page](https://cockpit-project.org/running.html)
    - Mentioned from within Cockpit (see point #3)
    - Mentioned (& linked?) at the Cockpit log in screen
 2. Cockpit-based UI to add certificates (letsencrypt / upload)
