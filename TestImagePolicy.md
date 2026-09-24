@@ -23,7 +23,6 @@ Cockpit runs tests against many distribution test images. This document collects
 ## Ubuntu
 
 * `ubuntu-YYMM`: We support the current and previous LTS (which is nice for beiboot support). Once the next LTS arrives, we drop support for the oldest one. See the [Ubuntu release lifecycle](https://ubuntu.com/about/release-cycle)
-* `ubuntu-stable`: The latest release (with short 9 month support). Not really for users, but good to spot problems early on before they hit LTS. We often update that to the development release after the feature freeze, to spot problems even earlier.
 
 ## Arch Linux
 
