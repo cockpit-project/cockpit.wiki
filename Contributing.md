@@ -23,7 +23,7 @@ Modify the project in your own fork and issue a pull request once you want other
 ### Source code
 Cockpit encompasses different languages and is developed by multiple developers. When contributing, please adhere to the [coding style guidelines](Cockpit-Coding-Guidelines).
 
-Here is a detailed description of the [commit workflow](Workflow) (including [review criteria](https://github.com/cockpit-project/cockpit/wiki/Workflow#review-criteria)) and as an example, [how @mvollmer merges pull requests](How-@mvollmer-merges-pull-requests).
+Here is a detailed description of the [commit workflow](Workflow) (including [review criteria](https://github.com/cockpit-project/cockpit/wiki/Workflow#review-criteria)).
 
 ### Contact the developers
 
