@@ -8,7 +8,7 @@ Since you're considering contributing, you are likely already using Cockpit. If 
  * Check out the [git repo](https://github.com/cockpit-project/cockpit), learn how to build it and run it. Change a string in the code somewhere and make sure you can see the change in the browser. See [HACKING.md](https://github.com/cockpit-project/cockpit/blob/master/HACKING.md) for details.
  * Keep in mind the [project ideals](https://cockpit-project.org/ideals.html)
  * If you are looking for someplace to start developing, issues are marked [with a good-first-issue label](https://github.com/cockpit-project/cockpit/issues?q=is%3Aopen+is%3Aissue+label%3Agood-first-issue) when they are a good introduction to Cockpit and of limited scope.
- * [Documentation](https://cockpit-project.org/guide/latest/) (be aware: possible version differences)
+ * [Documentation](https://docs.cockpit-project.org/cockpit-guide/latest/guide/index.html)
  * [Set up integration tests](https://github.com/cockpit-project/cockpit/blob/master/test/README.md). Automated tests are an important part of Cockpit and every new feature should be accompanied by its tests.
  * Join the project's [GitHub Discussions page](https://github.com/cockpit-project/cockpit/discussions) to connect with the community, ask questions, and participate in discussions about the project's development and features.
 
